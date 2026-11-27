@@ -1,0 +1,40 @@
+name: Run research agent
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many apps to research"
+        default: "3"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+      REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+      LIMIT: ${{ inputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python test_offline.py
+      # Start fresh (including old human scores) so the run proves the agent works end to end.
+      - run: rm -rf results
+      - run: python check_setup.py
+      - run: python research.py --limit "$LIMIT"
+      # Later steps still run if a few apps failed, so partial results can be inspected.
+      - run: python verify.py --limit "$LIMIT"
+        if: ${{ !cancelled() }}
+      - run: python report.py
+        if: ${{ !cancelled() }}
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: report
+          path: |
+            docs/
+            results/pass1/
+            results/pass2/
