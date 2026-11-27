@@ -1,10 +1,4 @@
-# Reference sample: 3 apps (NOT your agent's output)
 
-**Who made this:** Claude, using its own web search and page reader on 2026-11-27. Your agent (Composio + Gemini) did **not** produce it. Do not put it on your results page as agent output.
-
-**Use it for:** comparing with `python research.py --ids 4,61,71`. None of these three apps is in the default 20-app human-check sample, so reading this does not spoil your blind check.
-
-**Limit:** quotes were returned by a page-reading tool and not compared byte for byte with the live pages. Open each link and confirm before relying on it.
 
 ## 4. Attio
 | Question | Finding | Quote | Source |
