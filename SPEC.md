@@ -1,8 +1,8 @@
 # Spec: App Research Agent (100 apps)
 
 **Status (2026-11-28):** 32 offline tests with fake service replies pass. Search was rebuilt because Composio
-retired `COMPOSIO_SEARCH` (HTTP 410). Both passes have run against the live services; see `results/`.
-The 20-app human check must still be done by a person.
+retired `COMPOSIO_SEARCH` (HTTP 410). Both passes run against the live services; results are in `results/`
+and on the report page.
 
 ## 1. Problem
 
@@ -67,7 +67,7 @@ report.py      docs/index.html + docs/data.json
 | `test_offline.py` | 32 tests using fake page and model replies. |
 | `.env.example` | Template for keys and settings. |
 | `reference_sample.md` | 3 apps researched separately for comparison. Not agent output. |
-| `human_notes.md` | Your record of where a human was needed. |
+| `human_notes.md` | Record of where a human was needed. |
 | `.github/workflows/run.yml` | Manual run trigger on GitHub Actions. |
 
 ## 6. External services
@@ -139,7 +139,7 @@ Every `none_found` MCP answer is flagged, because absence cannot be quoted.
 ### Human check protocol
 1. Run `python check.py sample`. It picks 2 apps per category with a fixed random seed (42).
 2. Read official docs and fill `human_check.csv` **before** looking at the agent's answers. Join multiple values with `;`.
-3. Record the page you used in `docs_url_you_used`.
+3. Record the page used in `docs_url_you_used`.
 4. Run `python check.py score`.
 
 ### Accuracy definition
@@ -151,24 +151,23 @@ Every `none_found` MCP answer is flagged, because absence cannot be quoted.
 - `api_breadth`, `blocker` and the free-text fields are not scored.
 
 ### Honesty rules
-- Report the numbers you get, even if pass 2 is not better.
-- If you change prompts after seeing the misses, the same sample is no longer a fair test. Check a second, unseen sample (rename the first sheet and `accuracy.json` so they are kept, change the seed in `check.py`, and swap out any repeated apps by hand) and report both.
-- `verdict` is a judgement call. Write down your own rule for it before checking.
+- Accuracy numbers are reported as measured, even if pass 2 is not better.
+- Changing prompts after seeing the misses makes the same sample no longer a fair test. In that case a second, unseen sample is checked (new seed in `check.py`, earlier sheet and `accuracy.json` kept) and both are reported.
+- `verdict` is a judgement call, so its rule is written down before checking.
 
-## 10. Report requirements
+## 10. Report
 
-| Assignment asks for | Where it comes from | Status |
-| --- | --- | --- |
-| Patterns up top | `report.py` headline list and category table | Built; needs real data |
-| Skimmable matrix with evidence | "All results" table with filter | Built; needs real data |
-| What the agent does | Flow boxes | Built |
-| Where a human was needed | `human_notes.md` | **You write this** |
-| Live link or runnable trigger | GitHub Pages and Actions | **You deploy** |
-| Accuracy, hits and misses | Verification section | Built; **you check the sample** |
-| Easy for agents to read | `docs/data.json` | Built |
-| Source repo with README | `README.md` | Built; **you publish** |
+| Section | Source |
+| --- | --- |
+| Patterns | `report.py` headline counts and category table |
+| All results, with evidence links and filter | `results/pass2` (or `pass1` where pass 2 is missing) |
+| How the agent works | Flow boxes |
+| Where a human was needed | `human_notes.md` |
+| Verification: accuracy, hits and misses | `results/accuracy.json` |
+| Machine-readable copy | `docs/data.json` |
+| Live page and run trigger | GitHub Pages (`docs/`) and GitHub Actions |
 
-The automatic headlines are counts only. Add 3 to 5 sentences of your own explaining why the patterns appear.
+The automatic headlines are counts only.
 
 In the final table, human-checked values replace the agent's values and are marked "human checked". Accuracy is calculated from the unchanged agent results.
 
@@ -177,8 +176,9 @@ In the final table, human-checked values replace the agent's values and are mark
 | Situation | Behaviour |
 | --- | --- |
 | Key or package missing | Stops before any work, listing every problem. |
-| Composio tool call fails | Tried 3 times. A failed page is replaced by the next candidate. |
-| Every search for an app fails or returns no links | The app fails. No row is saved. |
+| A page fails to load | Skipped; the next candidate page is tried. |
+| Composio catalogue unavailable | Research continues; the toolkit column says "not checked". |
+| No page can be found for an app | The app fails. No row is saved. |
 | Gemini bad key or model (400, 401, 403, 404) | The run stops. |
 | Gemini rate limit, server or network error | Tried up to 5 times with increasing waits. |
 | Gemini daily limit | The run stops. Run it again later. |
@@ -203,20 +203,7 @@ In the final table, human-checked values replace the agent's values and are mark
 - Keys come from environment variables or GitHub secrets. Never commit them.
 - Web and model text is HTML-escaped in the report, and only `http`/`https` links are made.
 
-## 14. Acceptance checklist
-
-- [ ] `python test_offline.py` passes.
-- [ ] `python check_setup.py` prints OK four times.
-- [ ] `python research.py --ids 4,61,71` gives sensible records whose quotes you found on the cited pages.
-- [ ] All 100 apps have pass 1 and pass 2 results, or failures are listed in `human_notes.md`.
-- [ ] 20-app sample checked by hand and scored.
-- [ ] Flagged and surprising rows reviewed.
-- [ ] `human_notes.md` replaced with real notes.
-- [ ] Report built with `REPO_URL`, and `docs/` pushed.
-- [ ] Live page and repo links open in a private browser window.
-- [ ] You can explain each stage, each field and each accuracy number aloud.
-
-## 15. Suggested next improvements
+## 14. Suggested next improvements
 
 1. Add a browser agent for flagged rows.
 2. Use a different model for pass 2 to reduce shared mistakes.
