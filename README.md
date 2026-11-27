@@ -72,7 +72,8 @@ check the answers. Compare with `reference_sample.md`. Only then run all 100:
     python report.py
 
 Fill `human_check.csv` **before** reading the agent's answers for those 20 apps.
-Write `human_notes.md`, set `REPO_URL` in `.env`, then run `python report.py` again.
+Write `human_notes.md` (where a human was needed) and `insights.md` (why the patterns appear), set `REPO_URL`
+in `.env`, then run `python report.py` again. Both files are shown on the page.
 
 ## When something fails
 | Message | What to do |
