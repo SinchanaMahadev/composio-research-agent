@@ -34,7 +34,7 @@ def collect():
     acc = read_json(acc_file) if acc_file.exists() else None
     rows = []
     for app in load_apps():
-        for stage in ("pass2", "pass1"):
+        for stage in ("pass3", "pass2", "pass1"):
             f = RESULTS / stage / f"{app['id']}.json"
             if f.exists():
                 r = read_json(f)
@@ -158,9 +158,10 @@ def tiles(s, acc):
          (pct(s["mcp"]["official"], n), "official MCP", f"{s['mcp']['official']} apps"),
          (pct(s["quoted"], s["checked"]), "answers with a verified quote", f"{s['quoted']}/{s['checked']}")]
     if acc:
-        p1, p2 = acc["passes"]["pass1"], acc["passes"]["pass2"]
-        t.append((f"{pct(p1['right'], p1['total'])} → {pct(p2['right'], p2['total'])}", "accuracy, pass 1 → 2",
-                  f"{acc['apps_checked']} apps hand-checked"))
+        names = list(acc["passes"])
+        first, last = acc["passes"][names[0]], acc["passes"][names[-1]]
+        t.append((f"{pct(first['right'], first['total'])} → {pct(last['right'], last['total'])}",
+                  f"accuracy, pass 1 → {names[-1][-1]}", f"{acc['apps_checked']} apps hand-checked"))
     else:
         t.append(("—", "accuracy", "Not yet measured"))
     return '<div class="tiles">' + "".join(
@@ -204,10 +205,10 @@ def workflow():
                                         "'no MCP' while a page mentions MCP, OAuth2 vs Composio's toolkit."),
              ("agent", "4. Pass 2: skeptic", "A fact-checker prompt re-reads cited pages plus new ones, is told the flags, "
                                              "and corrects the draft. Code checks run again."),
-             ("human", "5. Human check", "20 apps (2 per category, fixed seed) filled from official docs before seeing "
-                                         "the agent's answers, then both passes are scored."),
-             ("code", "6. This page", "report.py builds the page and data.json. No AI. Human values replace agent "
-                                      "values where checked.")]
+             ("agent", "5. Pass 3: recovery", "Rows with warning signs (unknown, no MCP, failed quote) get a search "
+                                              "beyond the hint's domain; every row is re-checked with strict field rules."),
+             ("human", "6. Human check", "20 apps (2 per category, fixed seed) filled from official docs before seeing "
+                                         "the agent's answers; every pass is scored against them.")]
     boxes = "".join(f'<div class="step {k}"><span class="who">{e({"agent": "AI", "code": "code", "human": "human"}[k])}'
                     f'</span><b>{e(t)}</b><p>{e(d)}</p></div>' for k, t, d in steps)
     return f'<div class="flow">{boxes}</div>'
@@ -218,7 +219,7 @@ def flags_before_after(rows):
     before = after = 0
     for r in rows:
         f1 = RESULTS / "pass1" / f"{r['id']}.json"
-        if r["stage"] == "pass2" and f1.exists():
+        if r["stage"] != "pass1" and f1.exists():
             before += len(read_json(f1)["problems"])
             after += len(r["problems"])
     return before, after
@@ -226,20 +227,30 @@ def flags_before_after(rows):
 
 def accuracy(acc, rows, s):
     flags = Counter(flag_kind(p) for r in rows for p in r["problems"])
-    changed = Counter(f for r in rows for f in r.get("changed", []))
     before, after = flags_before_after(rows)
-    verified = sum(r["stage"] == "pass2" for r in rows)
-    loops = (f"<div class='cards'><div class='card'><h4>Loop 1: code quote check</h4><p><b>{s['quoted']}/{s['checked']}</b> "
-             f"answers ({pct(s['quoted'], s['checked'])}) are backed by a quote found word-for-word on the cited page.</p></div>"
-             f"<div class='card'><h4>Loop 2: skeptical second pass</h4><p>Changed at least one answer in "
-             f"<b>{sum(bool(r.get('changed')) for r in rows)}</b> apps"
-             + (": " + e(", ".join(f"{k} {v}" for k, v in changed.most_common())) if changed else "")
-             + (f". Automatic flags on these {verified} apps: <b>{before}</b> after pass 1 → <b>{after}</b> after pass 2"
-                if verified else "")
-             + f".</p></div><div class='card'><h4>Loop 3: human sample</h4><p>"
-             + (f"<b>{acc['apps_checked']}</b> apps checked by hand against official docs." if acc else
-                "Not yet measured. Fill in human_check.csv, then run check.py score.")
-             + "</p></div></div>")
+    later = [r for r in rows if r["stage"] != "pass1"]
+    stage_rows = lambda st: [read_json(RESULTS / st / f"{r['id']}.json") for r in rows
+                             if (RESULTS / st / f"{r['id']}.json").exists()]
+    p2rows, p3rows = stage_rows("pass2"), stage_rows("pass3")
+    changes = lambda rs: (f"changed at least one answer in <b>{sum(bool(r.get('changed')) for r in rs)}</b> of {len(rs)} apps"
+                          + (" (" + e(", ".join(f"{k} {v}" for k, v in Counter(
+                              f for r in rs for f in r.get("changed", [])).most_common())) + ")"
+                             if any(r.get("changed") for r in rs) else ""))
+    cards = [("Loop 1: code quote check", f"<b>{s['quoted']}/{s['checked']}</b> answers ({pct(s['quoted'], s['checked'])}) "
+                                         "are backed by a quote found word-for-word on the cited page.")]
+    if p2rows:
+        cards.append(("Loop 2: skeptical second pass", f"A fact-checker prompt {changes(p2rows)}."))
+    if p3rows:
+        rec = [r for r in p3rows if r.get("recovery_reasons")]
+        cards.append(("Loop 3: recovery + strict rules",
+                      f"{len(rec)} rows had warning signs and got a wider search "
+                      f"({sum(bool(r.get('recovered_pages')) for r in rec)} found new pages); the final check {changes(p3rows)}."))
+    if later:
+        cards.append(("Automatic flags", f"On the same {len(later)} apps: <b>{before}</b> after pass 1 → "
+                                         f"<b>{after}</b> after the last pass."))
+    cards.append(("Human sample", f"<b>{acc['apps_checked']}</b> apps checked by hand against official docs." if acc else
+                  "Not yet measured. Fill in human_check.csv, then run check.py score."))
+    loops = "<div class='cards'>" + "".join(f"<div class='card'><h4>{t}</h4><p>{b}</p></div>" for t, b in cards) + "</div>"
     flagged = sum(bool(r["problems"]) for r in rows)
     flag_table = (f"<details><summary>{sum(flags.values())} open flags on {flagged} of {len(rows)} rows "
                   f"(click to see by type)</summary>"
@@ -247,28 +258,37 @@ def accuracy(acc, rows, s):
                   + "</details>") if flags else "<p>No open flags.</p>"
     if not acc:
         return loops + "<h3>Open automatic flags</h3>" + flag_table
-    p1, p2 = acc["passes"]["pass1"], acc["passes"]["pass2"]
-    fields = list(p1["per_field"])
+    names = list(acc["passes"])
+    passes = [acc["passes"][n] for n in names]
+    first, last, last_name = passes[0], passes[-1], names[-1][-1]
+    fields = [f for f in first["per_field"] if first["per_field"][f][1]]
+    unscored = [f for f in first["per_field"] if not first["per_field"][f][1]]
     bars = "".join(
-        f'<div class="arow"><span>{e(f)}</span><div class="pair">'
-        f'<div class="abar p1" style="width:{100 * p1["per_field"][f][0] / max(p1["per_field"][f][1], 1):.0f}%">'
-        f'{p1["per_field"][f][0]}/{p1["per_field"][f][1]}</div>'
-        f'<div class="abar p2" style="width:{100 * p2["per_field"][f][0] / max(p2["per_field"][f][1], 1):.0f}%">'
-        f'{p2["per_field"][f][0]}/{p2["per_field"][f][1]}</div></div></div>' for f in fields)
+        f'<div class="arow"><span>{e(f)}</span><div class="pair">' + "".join(
+            f'<div class="abar p{n[-1]}" style="width:{100 * p["per_field"][f][0] / p["per_field"][f][1]:.0f}%">'
+            f'{p["per_field"][f][0]}/{p["per_field"][f][1]}</div>' for n, p in zip(names, passes))
+        + "</div></div>" for f in fields)
     key = lambda m: (m["app"], m["field"])
-    m1, m2 = {key(m): m for m in p1["misses"]}, {key(m): m for m in p2["misses"]}
-    fixed = [m1[k] for k in m1 if k not in m2]
-    broke = [m2[k] for k in m2 if k not in m1]
-    still = [m2[k] for k in m2 if k in m1]
+    m1, mz = {key(m): m for m in first["misses"]}, {key(m): m for m in last["misses"]}
+    fixed = [m1[k] for k in m1 if k not in mz]
+    broke = [mz[k] for k in mz if k not in m1]
+    still = [mz[k] for k in mz if k in m1]
     miss_table = lambda ms: table(["App", "Field", "Agent said", "Docs say (human)"],
                                   [[e(m["app"]), e(m["field"]), e(label(m["agent"])), e(label(m["human"]))] for m in ms])
-    out = loops + (f"<p class='big-acc'>Pass 1: <b>{pct(p1['right'], p1['total'])}</b> ({p1['right']}/{p1['total']}) → "
-                   f"after verification: <b>{pct(p2['right'], p2['total'])}</b> ({p2['right']}/{p2['total']}) "
-                   f"on {acc['apps_checked']} hand-checked apps.</p>"
-                   f"<p class='legend'><span class='seg p1'></span>pass 1 <span class='seg p2'></span>pass 2</p>{bars}")
-    for title, ms, open_ in ((f"Fixed by pass 2 ({len(fixed)})", fixed, True),
-                             (f"Still wrong after pass 2 ({len(still)})", still, True),
-                             (f"Broken by pass 2 ({len(broke)})", broke, bool(broke))):
+    trail = " → ".join(f"pass {n[-1]}: <b>{pct(p['right'], p['total'])}</b> ({p['right']}/{p['total']})"
+                       for n, p in zip(names, passes))
+    out = loops + (f"<p class='big-acc'>Accuracy on {acc['apps_checked']} hand-checked apps: {trail}.</p>"
+                   "<p class='legend'>" + "".join(f"<span class='seg p{n[-1]}'></span>pass {n[-1]} " for n in names)
+                   + f"</p>{bars}")
+    if unscored:
+        out += f"<p class='warn'>Not scored (no human answers in the sample): {e(', '.join(unscored))}.</p>"
+    if "pass3" in names:
+        out += ("<p class='warn'>Honesty note: pass 3's stricter field rules were written after reading the pass 1-2 misses "
+                "on this same sample, so pass 3's score here is optimistic. The recovery search itself is triggered only "
+                "by the agent's own warning signs, never by the human answers.</p>")
+    for title, ms, open_ in ((f"Fixed between pass 1 and pass {last_name} ({len(fixed)})", fixed, True),
+                             (f"Still wrong after pass {last_name} ({len(still)})", still, True),
+                             (f"Right in pass 1 but wrong in pass {last_name} ({len(broke)})", broke, bool(broke))):
         out += f"<details{' open' if open_ and ms else ''}><summary>{title}</summary>{miss_table(ms) if ms else '<p>None.</p>'}</details>"
     return out + "<p>Percentages describe the sample only. Rows outside it are less certain; their flags are listed below.</p>" + \
         "<h3>Open automatic flags</h3>" + flag_table
@@ -322,7 +342,7 @@ td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertic
 .bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line);min-width:120px;margin:3px 0}
 .seg{display:inline-block;height:100%}.legend .seg{width:12px;height:12px;border-radius:3px;vertical-align:middle;margin:0 4px 0 10px}
 .good{background:var(--good)}.warn{background:var(--warn)}.bad{background:var(--bad)}.none{background:var(--none)}.accent{background:var(--accent)}
-.p1{background:var(--p1)}.p2{background:var(--accent)}
+.p1{background:var(--p1)}.p2{background:#9775fa}.p3{background:var(--accent)}
 .pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;white-space:nowrap;background:var(--line)}
 .pill.good{background:var(--goodbg);color:var(--fg)}.pill.warn{background:var(--warnpill);color:var(--fg)}.pill.bad{background:var(--badbg);color:var(--fg)}
 .drow{display:grid;grid-template-columns:140px 1fr 32px;gap:8px;align-items:center;font-size:13px}
@@ -351,7 +371,7 @@ def main():
     repo = os.getenv("REPO_URL", "")
     run = (f"{link(repo, 'Source code and README')} · {link(repo.rstrip('/') + '/actions', 'Run the agent (GitHub Actions)')} · "
            if repo else "")
-    verified = sum(r["stage"] == "pass2" for r in rows)
+    verified = sum(r["stage"] != "pass1" for r in rows)
     models = ", ".join(sorted({r.get("model", "unrecorded") for r in rows})) or "none yet"
     done = {r["id"] for r in rows}
     missing = [a["app"] for a in load_apps() if a["id"] not in done]
@@ -367,7 +387,7 @@ def main():
 <small>Case study · App research agent</small>
 <h1>Can these 100 apps become agent toolkits?</h1>
 <p class="lead">An AI agent researched {s['n']} of 100 apps: auth, self-serve vs gated access, API surface, MCP and
-buildability, each key answer backed by a quote from a real page. {verified} went through a second, skeptical pass.
+buildability, each key answer backed by a quote from a real page. {verified} also went through the skeptical and recovery passes.
 Code checks every quote; a human checks a sample.</p>
 <nav>{run}<a href="data.json">data.json (for agents)</a> · <a href="#patterns">Patterns</a> · <a href="#agent">Agent</a> ·
 <a href="#verification">Verification</a> · <a href="#results">All results</a></nav>{gap}
@@ -384,7 +404,7 @@ engine; Composio's SDK supplies the toolkit catalogue used as a cross-check.</sm
 <h2 id="results">All results</h2><p><small>Click an evidence link to see the source page. Rows with flags need a human look.</small></p>
 <input id="q" placeholder="Filter: app, category, oauth2, partner, official..." aria-label="Filter results">
 {results_table(rows)}
-<p><small>{s['n']} of 100 apps · {verified} through the second pass · built by report.py (no AI)</small></p>
+<p><small>{s['n']} of 100 apps · {verified} through the verification passes · built by report.py (no AI)</small></p>
 <script>document.getElementById('q').oninput=function(){{var q=this.value.toLowerCase();
 document.querySelectorAll('#all tbody tr').forEach(function(t){{t.hidden=t.textContent.toLowerCase().indexOf(q)<0}})}}</script>
 </main></body></html>"""

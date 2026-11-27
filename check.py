@@ -52,7 +52,9 @@ def score():
     if not ids:
         sys.exit("None of your checked apps has both pass 1 and pass 2 results yet.")
     report = {"apps_checked": len(ids), "skipped_ids": skipped, "truth": {i: truth[i] for i in ids}, "passes": {}}
-    for p in ("pass1", "pass2"):
+    # Pass 3 (recover.py) is scored too once every checked app has one.
+    stages = ["pass1", "pass2"] + (["pass3"] if all((RESULTS / "pass3" / f"{i}.json").exists() for i in ids) else [])
+    for p in stages:
         per = {k: [0, 0] for k in FIELDS}
         misses = []
         for i in ids:

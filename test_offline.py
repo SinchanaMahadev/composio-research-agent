@@ -13,7 +13,7 @@ TMP = Path(tempfile.mkdtemp())
 for f in [*HERE.glob("*.py"), HERE / "apps.csv"]:
     shutil.copy(f, TMP)
 sys.path.insert(0, str(TMP))
-import common, research, verify, check, report, check_setup  # noqa: E402
+import common, research, verify, recover, check, report, check_setup  # noqa: E402
 
 common.PAUSE = 0
 QUOTE = "Authenticate every request with an API key from your free account settings"
@@ -353,6 +353,23 @@ class Pipeline(Base):
             with self.assertRaisesRegex(SystemExit, "3 apps failed"):
                 self.run_main(research)
         self.assertEqual(llm.call_count, 3)
+
+    def test_recovery_pass(self):
+        self.run_main(research, "--limit", "2")
+        self.run_main(verify, "--limit", "2")
+        rec = common.read_json(TMP / "results/pass2/1.json")
+        # fake_llm answers mcp none_found and a made-up api_type quote: both are warning signs
+        self.assertEqual(recover.reasons(rec), ["api", "mcp"])
+        clean_rec = dict(rec, mcp="official", problems=[], auth_methods=["oauth2"])
+        self.assertEqual(recover.reasons(clean_rec), [])
+        with mock.patch.object(recover, "preflight", lambda: None), mock.patch.object(recover, "ask_llm", fake_llm):
+            self.run_main(recover, "--limit", "2")
+        out = common.read_json(TMP / "results/pass3/1.json")
+        self.assertEqual(out["recovery_reasons"], ["api", "mcp"])
+        self.assertIn("changed", out)
+        with self.assertRaisesRegex(SystemExit, "no pass 2"):
+            with mock.patch.object(recover, "preflight", lambda: None):
+                self.run_main(recover, "--limit", "3")
 
     def test_verify_without_pass1_is_an_error(self):
         with self.assertRaisesRegex(SystemExit, "no pass 1"):

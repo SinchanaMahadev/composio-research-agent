@@ -13,8 +13,11 @@ Details are in `SPEC.md`.
    "official" MCP server whose repository is not owned by the vendor, "no MCP" when a page mentions MCP,
    and login methods that disagree with Composio's existing toolkit for the app.
 3. `verify.py` - a second, skeptical pass re-searches and challenges every answer.
-4. `check.py` - a human checks a 20-app sample (2 per category) and scores both passes.
-5. `report.py` - builds `docs/index.html` and `docs/data.json`.
+4. `recover.py` - a third pass. Rows with warning signs (an "unknown" answer, a failed quote, "no MCP" or
+   "community MCP") get a wider search beyond the hint's domain, and every row is re-checked with strict
+   field rules (one label per credential, SDKs are not `cli_or_library`, MCP login is not API auth).
+5. `check.py` - a human checks a 20-app sample (2 per category) and scores every pass.
+6. `report.py` - builds `docs/index.html` and `docs/data.json`.
 
 ### Why not Composio search?
 Composio retired its `COMPOSIO_SEARCH` toolkit: every call returns HTTP 410 (checked 2026-11-28). Its other
@@ -67,6 +70,7 @@ check the answers. Compare with `reference_sample.md`. Only then run all 100:
 
     python research.py
     python verify.py
+    python recover.py
     python check.py sample                   # fill human_check.csv from official docs
     python check.py score
     python report.py

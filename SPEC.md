@@ -47,7 +47,11 @@ verify.py      Pass 2: up to 5 new pages + pages cited in pass 1 + pass 1's MCP 
    |           -> skeptical LLM prompt corrects the draft -> code checks again
 results/pass2/<id>.json
    |
-check.py       Human fills a 20-app sample blind -> score both passes
+recover.py     Pass 3: rows with warning signs (unknown, failed quote, no/community MCP) get a wider search
+   |           beyond the hint's domain -> every row re-checked with strict field rules -> code checks again
+results/pass3/<id>.json
+   |
+check.py       Human fills a 20-app sample blind -> score every pass
 results/accuracy.json
    |
 report.py      docs/index.html + docs/data.json
@@ -61,6 +65,7 @@ report.py      docs/index.html + docs/data.json
 | `common.py` | Page finding and reading, Composio catalogue, Gemini calls, allowed values, checks. |
 | `research.py` | Pass 1. |
 | `verify.py` | Pass 2. |
+| `recover.py` | Pass 3: recovery search and strict field rules. |
 | `check.py` | Creates the human sample and scores it. |
 | `report.py` | Builds the HTML page and JSON. Uses no AI. |
 | `check_setup.py` | One real call to Composio, a docs page, the MCP listings and Gemini, to find setup faults. |
@@ -152,7 +157,9 @@ Every `none_found` MCP answer is flagged, because absence cannot be quoted.
 
 ### Honesty rules
 - Accuracy numbers are reported as measured, even if pass 2 is not better.
-- Changing prompts after seeing the misses makes the same sample no longer a fair test. In that case a second, unseen sample is checked (new seed in `check.py`, earlier sheet and `accuracy.json` kept) and both are reported.
+- Changing prompts after seeing the misses makes the same sample no longer a fair test. This happened once:
+  the auth_methods and api_type rules used in pass 3 were tightened after the pass 1-2 misses were read, and
+  the page says so next to the pass 3 score. In that case a second, unseen sample is checked (new seed in `check.py`, earlier sheet and `accuracy.json` kept) and both are reported.
 - `verdict` is a judgement call, so its rule is written down before checking.
 
 ## 10. Report
