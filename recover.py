@@ -12,7 +12,8 @@ The triggers use the agent's own output only, never the human check.
 Usage: python recover.py            (run after verify.py)
        python recover.py --ids 14,60
 """
-import json, re, sys, urllib.parse
+import json, os, re, sys, urllib.parse
+import common
 from common import (CHOICES, EVIDENCE_FIELDS, RESULTS, RULES, Stop, _fetch_raw, _html_to_text, ask_llm,
                     base_domain, check_evidence, clean, composio_auth_note, format_pages, hint_urls, parse_args,
                     preflight, read_json, run_stage, schema_text, site_links)
@@ -127,6 +128,9 @@ DRAFT:
 def main():
     apps = parse_args("Pass 3: recovery loop and strict field rules")
     preflight()
+    # The final check uses a different (stronger) model from passes 1-2, so the passes share fewer mistakes.
+    # It also has its own free daily quota.
+    common.MODEL = os.getenv("PASS3_MODEL") or "gemini-3.5-flash"
     ready = [a for a in apps if (RESULTS / "pass2" / f"{a['id']}.json").exists()]
     run_stage("pass3", ready, lambda a: recheck(a, read_json(RESULTS / "pass2" / f"{a['id']}.json")))
     if len(ready) < len(apps):

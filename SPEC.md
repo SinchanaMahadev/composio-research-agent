@@ -93,6 +93,7 @@ Optional settings:
 | --- | --- | --- |
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Change the model. |
 | `GITHUB_TOKEN` | empty | Raises GitHub search limits. |
+| `PASS3_MODEL` | `gemini-3.5-flash` | Model for pass 3; different from passes 1-2 so they share fewer mistakes. |
 | `LLM_PAUSE_SECONDS` | `5` | Delay before each model call. |
 | `REPO_URL` | empty | Adds source and run links to the report. |
 

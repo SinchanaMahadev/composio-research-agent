@@ -206,7 +206,7 @@ def workflow():
              ("agent", "4. Pass 2: skeptic", "A fact-checker prompt re-reads cited pages plus new ones, is told the flags, "
                                              "and corrects the draft. Code checks run again."),
              ("agent", "5. Pass 3: recovery", "Rows with warning signs (unknown, no MCP, failed quote) get a search "
-                                              "beyond the hint's domain; every row is re-checked with strict field rules."),
+                                              "beyond the hint's domain; a stronger model re-checks every row with strict field rules."),
              ("human", "6. Human check", "20 apps (2 per category, fixed seed) filled from official docs before seeing "
                                          "the agent's answers; every pass is scored against them.")]
     boxes = "".join(f'<div class="step {k}"><span class="who">{e({"agent": "AI", "code": "code", "human": "human"}[k])}'
