@@ -128,9 +128,10 @@ DRAFT:
 def main():
     apps = parse_args("Pass 3: recovery loop and strict field rules")
     preflight()
-    # The final check uses a different (stronger) model from passes 1-2, so the passes share fewer mistakes.
-    # It also has its own free daily quota.
-    common.MODEL = os.getenv("PASS3_MODEL") or "gemini-3.5-flash"
+    # PASS3_MODEL can give the final check a different (stronger) model from passes 1-2, so the passes share
+    # fewer mistakes. Default: the same model, because on the free tier only gemini-3.5-flash-lite has enough
+    # daily quota for 100 apps (gemini-3.5-flash and gemini-2.5-flash stopped after 13 and 24 apps).
+    common.MODEL = os.getenv("PASS3_MODEL") or common.MODEL
     ready = [a for a in apps if (RESULTS / "pass2" / f"{a['id']}.json").exists()]
     run_stage("pass3", ready, lambda a: recheck(a, read_json(RESULTS / "pass2" / f"{a['id']}.json")))
     if len(ready) < len(apps):

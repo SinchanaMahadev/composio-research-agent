@@ -207,7 +207,7 @@ def workflow():
              ("agent", "4. Pass 2: skeptic", "A fact-checker prompt re-reads cited pages plus new ones, is told the flags, "
                                              "and corrects the draft. Code checks run again."),
              ("agent", "5. Pass 3: recovery", "Rows with warning signs (unknown, no MCP, failed quote) get a search "
-                                              "beyond the hint's domain; a stronger model re-checks every row with strict field rules."),
+                                              "beyond the hint's domain; every row is re-checked with strict field rules."),
              ("human", "6. Human check", "20 apps (2 per category, fixed seed) filled from official docs before seeing "
                                          "the agent's answers; every pass is scored against them.")]
     boxes = "".join(f'<div class="step {k}"><span class="who">{e({"agent": "AI", "code": "code", "human": "human"}[k])}'
@@ -357,6 +357,10 @@ td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertic
 .abar{color:#fff;font-size:11px;padding:1px 6px;border-radius:4px;min-width:42px;white-space:nowrap}.big-acc{font-size:18px}
 details summary{cursor:pointer;margin:6px 0}input{padding:9px 12px;width:100%;max-width:420px;margin:8px 0;border:1px solid var(--line);
 border-radius:8px;background:var(--card);color:var(--fg)}pre{white-space:pre-wrap}
+@media print{:root{--bg:#fff;--fg:#111;--muted:#555;--card:#fff;--line:#ddd;--accent:#3b5bdb;--warnbg:#fff4d6;--goodbg:#e6f4ea;--badbg:#fdeaea;--warnpill:#fff1cc;--p1:#adb5bd}
+body{font-size:11px}main{max-width:none;padding:0}.scroll{overflow:visible;border:0}table{font-size:8.5px}td,th{padding:3px 4px}
+th{position:static}.results td:nth-child(2),.results td:nth-child(9){min-width:0}input{display:none}
+tr,.card,.tile,.step{break-inside:avoid}h2{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 """
 
 
