@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "basic",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://neo4j.com/docs/operations-manual/current/authentication-authorization/",
+      "quote": "Native auth provider Neo4j provides a native auth provider that stores user and role information in the system database."
+    },
+    "access": {
+      "url": "https://neo4j.com/pricing/",
+      "quote": "AuraDB Free Free Learn and Explore Graphs $0 Start learning No credit card or other payment method required"
+    },
+    "api_type": {
+      "url": "https://neo4j.com/docs/mcp/current",
+      "quote": "Neo4j MCP implements the Model Context Protocol (MCP), an open standard that lets applications connect to external data sources and tools."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Neo4j%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository neo4j/mcp (owner neo4j, account type Organization, 309 stars): Neo4j official MCP Server."
+    }
+  },
+  "one_liner": "Neo4j is a graph database and analytics platform that can act as a knowledge layer and toolkit for AI agents.",
+  "blocker_note": "none",
+  "id": "66",
+  "app": "Neo4j",
+  "hint": "neo4j.com/docs/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "neo4j",
+    "auth_schemes": [
+      "OAUTH2",
+      "BASIC",
+      "API_KEY",
+      "S2S_OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: quote not found on cited page",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://neo4j.com/docs/operations-manual/current/authentication-authorization/",
+    "https://neo4j.com/pricing/",
+    "https://neo4j.com/docs/aura/auradb/security/token-access/",
+    "https://neo4j.com/docs/http-api/current/",
+    "https://neo4j.com/cloud/platform/aura-graph-database/",
+    "https://neo4j.com/docs/mcp/current",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Neo4j&limit=50",
+    "https://api.github.com/search/repositories?q=Neo4j%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/neo4j-contrib/mcp-neo4j"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:27:50+00:00"
+}

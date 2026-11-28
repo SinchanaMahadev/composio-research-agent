@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://transcriptapi.com",
+      "quote": "curl \"https://transcriptapi.com/api/v2/youtube/transcript?video_url=dQw4w9WgXcQ\" \\\n  -H \"Authorization: Bearer API_KEY\""
+    },
+    "access": {
+      "url": "https://transcriptapi.com",
+      "quote": "Sign up to get 100 free credits (no card required), then copy a key from the API Keys dashboard"
+    },
+    "api_type": {
+      "url": "https://transcriptapi.com",
+      "quote": "extract playlists via REST API or YouTube MCP — at scale."
+    },
+    "mcp": {
+      "url": "https://transcriptapi.com",
+      "quote": "TranscriptAPI runs an MCP server at https://transcriptapi.com/mcp."
+    }
+  },
+  "one_liner": "A hosted REST API and Model Context Protocol (MCP) server that provides reliable YouTube transcripts, video search, channel browsing, and playlist extraction at scale.",
+  "blocker_note": "none",
+  "id": "99",
+  "app": "YouTube Transcript",
+  "hint": "transcriptapi.com",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "youtube_transcript",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote not found on cited page",
+    "access: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://transcriptapi.com",
+    "https://transcriptapi.com/docs/getting-started/python/",
+    "https://transcriptapi.com/docs/mcp/chatgpt/",
+    "https://transcriptapi.com/docs/api/",
+    "https://transcriptapi.com/docs/getting-started/javascript/",
+    "https://transcriptapi.com/docs/getting-started/curl/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=YouTube%20Transcript&limit=50",
+    "https://api.github.com/search/repositories?q=YouTube%20Transcript%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:40:30+00:00"
+}

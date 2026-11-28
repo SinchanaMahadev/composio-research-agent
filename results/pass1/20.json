@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "basic"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Gladly API uses token-based Basic Authentication . API tokens are associated with designated Gladly users."
+    },
+    "access": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Gladly Administrators can set API permissions on an agent-by-agent basis. We'll discuss how this maps to API access in the section on authentication below."
+    },
+    "api_type": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Clients can access the REST API via HTTPS at your organization's Gladly domain"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Gladly&limit=50",
+      "quote": "Server dev.cotlet/gladly: Conversations, customer profiles, topics and tasks in Gladly, worked by your agent."
+    }
+  },
+  "one_liner": "Gladly is an agentic commerce platform and customer service solution that provides REST APIs and chat SDKs for managing customer profiles, conversations, and support workflows.",
+  "blocker_note": "API access requires admin configuration of permissions and token generation, but is fully documented and buildable.",
+  "id": "20",
+  "app": "Gladly",
+  "hint": "gladly.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://gladly.com",
+    "https://developer.gladly.com",
+    "https://developer.gladly.com/rest/",
+    "https://developer.gladly.com/chat/",
+    "https://developer.gladly.com/ios-sdk/",
+    "https://developer.gladly.com/android-sdk/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gladly&limit=50",
+    "https://api.github.com/search/repositories?q=Gladly%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:09:05+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.bigcommerce.com/developer/docs/getting-started/becoming-a-partner/introduction",
+      "quote": "Implementing OAuth Handling callbacks Supporting multiple users"
+    },
+    "access": {
+      "url": "https://developer.bigcommerce.com",
+      "quote": "Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data."
+    },
+    "api_type": {
+      "url": "https://developer.bigcommerce.com",
+      "quote": "Use REST and GraphQL APIs to manage products, orders, customers, and store settings programmatically."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=BigCommerce&limit=50",
+      "quote": "Server io.github.mrfentmen/bigcommerce-mcp: MCP server for BigCommerce: products, orders. Needs store API credentials."
+    }
+  },
+  "one_liner": "BigCommerce provides robust REST and GraphQL APIs and developer tools that empower you to build, customize, and scale ecommerce apps, stores, and headless solutions.",
+  "blocker_note": "APIs and community MCP servers are publicly available with self-serve sandbox creation.",
+  "id": "43",
+  "app": "BigCommerce",
+  "hint": "developer.bigcommerce.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "bigcommerce",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: cited page was never fetched"
+  ],
+  "pages_read": [
+    "https://developer.bigcommerce.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=BigCommerce&limit=50",
+    "https://api.github.com/search/repositories?q=BigCommerce%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.bigcommerce.com/developer/docs/overview/quick-start",
+    "https://docs.bigcommerce.com/developer/api-reference/mcp/webmcp",
+    "https://developer.bigcommerce.com/developer/learn/overview",
+    "https://developer.bigcommerce.com/developer/docs/storefront/guides/customer-authentication/passwordless",
+    "https://developer.bigcommerce.com/developer/docs/storefront/guides/customer-authentication/password-reset"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:58:24+00:00"
+}

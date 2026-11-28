@@ -1,0 +1,58 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "moderate",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "This addon lets you generate an API key that allows you to send messages, reactions, and more via simple HTTP requests."
+    },
+    "access": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "Available on all plans By using the Pumble API addon, you can interact with Pumble’s API documentation without using any complex authentication processes."
+    },
+    "api_type": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "This addon lets you generate an API key that allows you to send messages, reactions, and more via simple HTTP requests."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Pumble%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository infralayers/pumble-mcp (owner infralayers, account type User, 3 stars): Open-source Model Context Protocol (MCP) server published on npm"
+    }
+  },
+  "one_liner": "Pumble is a team communication and collaboration app that provides messaging, video calls, file sharing, and AI agent integration via API and MCP.",
+  "blocker_note": "Pumble offers a free tier, API keys, and community-built MCP servers that allow integration with AI agents.",
+  "id": "25",
+  "app": "Pumble",
+  "hint": "pumble.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pumble",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://pumble.com",
+    "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "https://pumble.com/pricing",
+    "https://pumble.com/mcp",
+    "https://pumble.com/features/notification-preferences",
+    "https://pumble.com/pro-plan",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pumble&limit=50",
+    "https://api.github.com/search/repositories?q=Pumble%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:11:07+00:00"
+}

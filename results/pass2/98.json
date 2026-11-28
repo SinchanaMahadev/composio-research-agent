@@ -1,0 +1,56 @@
+{
+  "auth_methods": [
+    "none"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library"
+  ],
+  "api_breadth": "narrow",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "quote": "This is a command-line interface (CLI) for mermaid . It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output."
+    },
+    "access": {
+      "url": "https://github.com/mermaid-js/mermaid-cli/blob/master/package.json",
+      "quote": "\"license\": \"MIT\""
+    },
+    "api_type": {
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "quote": "It's possible to call mermaid-cli via a Node.JS API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Mermaid%20CLI%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository andrewginns/mermaid-mcp-server (owner andrewginns, account type User, 11 stars): Python MCP Server abstracting the official mermaid-cli for ease of use."
+    }
+  },
+  "one_liner": "Command-line interface and library for generating SVG, PNG, or PDF diagrams from Mermaid definition files.",
+  "blocker_note": "Mermaid CLI is an open-source tool that can be executed directly as a command-line utility or via its Node.js API without requiring authentication or paid access.",
+  "id": "98",
+  "app": "Mermaid CLI",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "access: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://github.com/mermaid-js/mermaid-cli",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Mermaid%20CLI&limit=50",
+    "https://api.github.com/search/repositories?q=Mermaid%20CLI%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/mermaid-js/mermaid-cli#readme",
+    "https://github.com/mermaid-js/mermaid-cli/blob/master/README.md",
+    "https://github.com/mermaid-js/mermaid-cli/blob/master/package.json"
+  ],
+  "changed": [
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:22:38+00:00"
+}

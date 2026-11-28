@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.atlassian.com/developer-guide/auth/",
+      "quote": "Basic authentication The app’s access level is the same as the user who generated the token ."
+    },
+    "access": {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rate-limiting/",
+      "quote": "Tier Free Standard Premium Enterprise Tier 1 – Global Pool 65,000 points/hour"
+    },
+    "api_type": {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rate-limiting/",
+      "quote": "Consistent model: The same points system applies to both REST and GraphQL APIs."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Jira%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository atlassian/atlassian-mcp-server (owner atlassian, account type Organization, 1194 stars): Official remote MCP server for Atlassian."
+    }
+  },
+  "one_liner": "Jira provides issue tracking, project management, and developer tools with REST and GraphQL APIs and an official Atlassian MCP server.",
+  "blocker_note": "none",
+  "id": "74",
+  "app": "Jira",
+  "hint": "developer.atlassian.com",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "jira",
+    "auth_schemes": [
+      "OAUTH2",
+      "S2S_OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.atlassian.com/developer-guide/auth/",
+    "https://developer.atlassian.com/cloud/jira/platform/rate-limiting/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Jira&limit=50",
+    "https://api.github.com/search/repositories?q=Jira%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.atlassian.com/cloud/jira/platform/jira-expressions-type-reference/",
+    "https://developer.atlassian.com/cloud/jira/platform/getting-started-with-forge/",
+    "https://developer.atlassian.com/cloud/jira/software/jira-expressions-type-reference/",
+    "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+    "https://developer.atlassian.com/cloud/jira/software/basic-auth-for-rest-apis/"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:08:31+00:00"
+}

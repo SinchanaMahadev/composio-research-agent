@@ -129,13 +129,28 @@ def composio_toolkit(app):
     name = simple(app["app"])
     seeds = hint_urls(app["hint"])
     domain = base_domain(seeds[0]) if seeds else ""
-    by_name = [t for t in catalogue if name in (simple(t["slug"]), simple(t["name"]))]
+
+    def same_name(t):
+        # 'Monday.com' ~ monday, 'MongoDB Atlas' ~ mongodb, 'GoHighLevel' ~ highlevel_agency, 'Netlify' ~ netlify_mcp.
+        # Only filler words may differ, so 'Salesforce Commerce Cloud' does not match salesforce.
+        for base in {simple(re.sub(r"_(mcp|agency|location)$", "", t["slug"])), simple(t["name"])}:
+            if len(base) < 4:
+                continue
+            if name == base or (name.startswith(base) and name[len(base):] in NAME_FILLERS) \
+                    or (name.endswith(base) and name[:-len(base)] in ("go", "get", "use", "try")):
+                return True
+        return False
+
+    by_name = sorted((t for t in catalogue if same_name(t)), key=lambda t: t["slug"].endswith("_mcp"))
     by_domain = [t for t in catalogue if domain and domain not in SHARED_HOSTS
                  and base_domain(urllib.parse.urlparse(t["app_url"]).hostname or "") == domain]
     if by_name or len(by_domain) == 1:      # several toolkits on one domain: too ambiguous to pick
         t = (by_name or by_domain)[0]
         return {"status": "exists", "slug": t["slug"], "auth_schemes": t["auth_schemes"]}
     return {"status": "none_found"}
+
+
+NAME_FILLERS = {"com", "io", "ai", "app", "hq", "crm", "atlas", "business", "meta", "larksuite"}
 
 
 def composio_auth_note(record, toolkit):

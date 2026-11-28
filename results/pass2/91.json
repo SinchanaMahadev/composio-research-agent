@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.google.com/workspace/guides/auth-overview",
+      "quote": "Google supports these authentication credentials: API key, OAuth 2.0 Client ID, and service accounts."
+    },
+    "access": {
+      "url": "https://cloud.google.com/gemini",
+      "quote": "Enterprise customers and developers can experience Google's largest and most capable AI models through the Gemini API in Gemini platform ."
+    },
+    "api_type": {
+      "url": "https://cloud.google.com/gemini/enterprise/docs/authentication",
+      "quote": "REST reference overview Authenticate to Gemini Enterprise Client libraries Overview C# reference Go reference Java reference Node.js Reference PHP reference Python reference Ruby reference"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=NotebookLM&limit=50",
+      "quote": "Server dev.cotlet/notebooklm: Notebooks, sources, chat and Audio Overviews in your NotebookLM."
+    }
+  },
+  "one_liner": "Google Cloud offers Gemini platform, a unified development platform for building AI agents and integrating generative AI applications.",
+  "blocker_note": "API access requires paid or cloud credit plans, and the official MCP is community-maintained.",
+  "id": "91",
+  "app": "NotebookLM",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "notebook_lm",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://cloud.google.com/gemini",
+    "https://cloud.google.com/gemini/enterprise/docs/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=NotebookLM&limit=50",
+    "https://api.github.com/search/repositories?q=NotebookLM%20mcp%20server&sort=stars&per_page=8",
+    "https://cloud.google.com/sdk/gcloud/reference/gemini/data-sharing-with-google-settings/setting-bindings/list",
+    "https://developers.google.com/workspace/guides/auth-overview",
+    "https://cloud.google.com/gemini/enterprise/docs/reference/rest/v1alpha/projects.locations.collections.dataStores.siteSearchEngine.operations",
+    "https://cloud.google.com/gemini/enterprise/docs/reference/rest/v1alpha/projects.locations.collections.dataStores.siteSearchEngine.operations?hl=id",
+    "https://cloud.google.com/gemini/enterprise/docs/reference/rest/v1/projects.locations.collections.dataConnector/mcp"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:20:22+00:00"
+}

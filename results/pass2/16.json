@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://liveagent.com/features/mcp-server/",
+      "quote": "It uses an access token you generate in your own profile, or an OAuth 2.1 sign-in with a consent screen"
+    },
+    "access": {
+      "url": "https://liveagent.com/pricing/",
+      "quote": "AI MCP server for your own AI tools"
+    },
+    "api_type": {
+      "url": "https://liveagent.com/features/mcp-server/",
+      "quote": "See LiveAgent's REST API"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=LiveAgent%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository QualityUnit/liveagent-mcp-server (owner QualityUnit, account type Organization, 1 stars): LiveAgent MCP Server to automate tasks in your helpdesk."
+    }
+  },
+  "one_liner": "LiveAgent is cloud help desk and customer support software that combines email, live chat, phone, and social media into a shared universal inbox.",
+  "blocker_note": "LiveAgent provides an official MCP server on paid plans (Business and Enterprise), alongside OAuth 2.1 and personal access tokens.",
+  "id": "16",
+  "app": "LiveAgent",
+  "hint": "liveagent.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://liveagent.com/pricing/",
+    "https://liveagent.com/features/mcp-server/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=LiveAgent&limit=50",
+    "https://api.github.com/search/repositories?q=LiveAgent%20mcp%20server&sort=stars&per_page=8",
+    "https://www.liveagent.com/pricing/",
+    "https://github.com/LiveAgent",
+    "https://www.liveagent.com/features/mcp-server/"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:46:30+00:00"
+}

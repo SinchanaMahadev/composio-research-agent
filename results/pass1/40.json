@@ -1,0 +1,58 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.sendgrid.com/for-developers/sending-email/authentication",
+      "quote": "Twilio SendGrid supports API keys delivered via Bearer token or Basic authentication, depending on the Twilio SendGrid functionality you are using."
+    },
+    "access": {
+      "url": "https://sendgrid.com",
+      "quote": "Sign up for a free trial—no credit card required."
+    },
+    "api_type": {
+      "url": "https://docs.sendgrid.com",
+      "quote": "Get started with the Twilio SendGrid Mail Send API and the open-source SDKs."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=SendGrid&limit=50",
+      "quote": "Server io.github.Neschadin/sendgrid-mcp: SendGrid transactional email: preflight send, templates, and delivery diagnostics."
+    }
+  },
+  "one_liner": "SendGrid provides transactional and marketing email solutions with a scalable API and SMTP service.",
+  "blocker_note": "",
+  "id": "40",
+  "app": "SendGrid",
+  "hint": "sendgrid.com",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "sendgrid",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://sendgrid.com",
+    "https://docs.sendgrid.com",
+    "https://docs.sendgrid.com/for-developers/sending-email/authentication",
+    "https://docs.sendgrid.com/ui/account-and-settings/api-keys",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=SendGrid&limit=50",
+    "https://api.github.com/search/repositories?q=SendGrid%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:18:31+00:00"
+}

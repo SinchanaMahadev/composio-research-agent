@@ -1,0 +1,68 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_with_caveats",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.aircall.io/docs/authentication/",
+      "quote": "Aircall supports two ways to authenticate with the REST API: Basic Authentication and OAuth."
+    },
+    "access": {
+      "url": "https://aircall.io/pricing/",
+      "quote": "Full API access Enterprise INCLUDES AI VOICE AGENTS For organizations to operate with scalability, control, and security."
+    },
+    "api_type": {
+      "url": "https://developers.aircall.io/api-references",
+      "quote": "Aircall Public API is a classic REST API. It can be used with any programming languages"
+    },
+    "mcp": {
+      "url": "https://developer.aircall.io/docs/how-to-register",
+      "quote": "Registering an MCP with Aircall makes your tools and resources available to every Aircall AI customer"
+    }
+  },
+  "one_liner": "Aircall is an AI-powered customer communications platform providing a business phone system, voice agents, and integrations.",
+  "blocker_note": "Full API access requires an Enterprise plan, while standard documentation describes authentication via Basic Auth and OAuth.",
+  "id": "29",
+  "app": "Aircall",
+  "hint": "aircall.io",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "aircall",
+    "auth_schemes": [
+      "OAUTH2",
+      "BASIC"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://aircall.io/pricing/",
+    "https://developers.aircall.io/api-references",
+    "https://developer.aircall.io/docs/authentication/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Aircall&limit=50",
+    "https://api.github.com/search/repositories?q=Aircall%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.aircall.io",
+    "https://aircall.io/integrations/",
+    "https://help.aircall.io/hc/en-us/articles/360001555577-How-to-generate-an-API-Key",
+    "https://developer.aircall.io/docs/embed",
+    "https://developer.aircall.io/docs/how-to-register"
+  ],
+  "changed": [
+    "mcp",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:51:44+00:00"
+}

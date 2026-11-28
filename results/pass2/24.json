@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "none_found",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/larksuite/oapi-sdk-python",
+      "quote": "ClientAssertion Keyless Mode For self-built apps and eligible ISV apps that use an external signing service, the SDK can fetch tenant tokens with client_assertion instead of app_secret ."
+    },
+    "access": {
+      "url": "https://github.com/larksuite/oapi-sdk-go",
+      "quote": "Feishu Open Platform offers a series of server-side atomic APIs to achieve diverse functionalities."
+    },
+    "api_type": {
+      "url": "https://github.com/larksuite/oapi-sdk-python",
+      "quote": "The Feishu Open Platform provides server-side APIs for messaging, contacts, approval, sheets, Base, and many other product capabilities."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Lark%20%28Larksuite%29&limit=50",
+      "quote": "Official MCP Registry search for Lark (Larksuite): 0 matching servers."
+    }
+  },
+  "one_liner": "Lark (Larksuite) provides server-side atomic APIs and SDKs for messaging, contacts, approval, sheets, Base, and other enterprise collaboration features.",
+  "blocker_note": "none",
+  "id": "24",
+  "app": "Lark (Larksuite)",
+  "hint": "open.larksuite.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "lark",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "mcp: absence needs a human check"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Lark%20%28Larksuite%29&limit=50",
+    "https://api.github.com/search/repositories?q=Lark%20%28Larksuite%29%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/larksuite/oapi-sdk-python",
+    "https://github.com/larksuite/oapi-sdk-go"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "api_type",
+    "api_breadth",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:49:50+00:00"
+}

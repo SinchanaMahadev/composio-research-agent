@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "quote": "HubSpot MCP server supports OAuth 2.0. Later in 2025, we will align with MCP specification requirements for OAuth 2.1 support."
+    },
+    "access": {
+      "url": "https://developers.hubspot.com",
+      "quote": "Create developer account with a HubSpot Developer account Create tomorrow's solutions today on HubSpot's Developer Platform"
+    },
+    "api_type": {
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "quote": "The setup experience for the CLI-based Developer MCP server just requires having the latest version of the HubSpot CLI installed"
+    },
+    "mcp": {
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "quote": "HubSpot offers two distinct MCP (Model Context Protocol) servers — one for connecting any MCP-compatible AI tool or agent to your CRM"
+    }
+  },
+  "one_liner": "HubSpot is an AI-powered customer platform offering CRM, marketing, sales, and service tools with native Model Context Protocol (MCP) servers.",
+  "blocker_note": "HubSpot provides official Model Context Protocol (MCP) servers, robust developer documentation, and free account creation for getting API credentials.",
+  "id": "2",
+  "app": "HubSpot",
+  "hint": "hubspot.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "hubspot",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://hubspot.com",
+    "https://developers.hubspot.com",
+    "https://www.hubspot.com/products/marketing",
+    "https://developers.hubspot.com/ai-tools/mcp",
+    "https://www.hubspot.com/products/sales",
+    "https://www.hubspot.com/products/service",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=HubSpot&limit=50",
+    "https://api.github.com/search/repositories?q=HubSpot%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/HubSpot/mcp-server"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:02:43+00:00"
+}

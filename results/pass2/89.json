@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "unknown",
+  "blocker": "unknown",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.ramp.com",
+      "quote": "Ramp API Documentation This page uses JavaScript rendering and the HTML response is a shell, not the documentation content."
+    },
+    "access": {
+      "url": "https://docs.ramp.com",
+      "quote": "Ramp API Documentation This page uses JavaScript rendering and the HTML response is a shell, not the documentation content."
+    },
+    "api_type": {
+      "url": "https://docs.ramp.com",
+      "quote": "Ramp API Documentation This page uses JavaScript rendering and the HTML response is a shell, not the documentation content."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Ramp&limit=50",
+      "quote": "Server com.mcparmory/ramp: Manage expenses, corporate cards, accounts payable, and accounting integrations"
+    }
+  },
+  "one_liner": "Ramp provides financial operations software including corporate cards, expense management, bill pay, and accounting automation.",
+  "blocker_note": "The provided pages do not contain documentation for the Ramp API auth methods, access requirements, or API types because they returned JavaScript shells pointing to alternative endpoints.",
+  "id": "89",
+  "app": "Ramp",
+  "hint": "docs.ramp.com",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "ramp",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://docs.ramp.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Ramp&limit=50",
+    "https://api.github.com/search/repositories?q=Ramp%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.ramp.com/developer-api/v1/authorization"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:19:09+00:00"
+}

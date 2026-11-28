@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://clickup.com/api",
+      "quote": "OAuth Let people sign into their ClickUp account."
+    },
+    "access": {
+      "url": "https://clickup.com/api",
+      "quote": "Build integrations and apps with our Public API."
+    },
+    "api_type": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ClickUp&limit=50",
+      "quote": "ClickUp MCP — wraps the ClickUp REST API v2 (BYO API key)"
+    },
+    "mcp": {
+      "url": "https://clickup.com/api",
+      "quote": "Connect your AI with ClickUp using our MCP Server."
+    }
+  },
+  "one_liner": "ClickUp is a project management platform that provides task tracking, docs, goals, and an official MCP server for AI integration.",
+  "blocker_note": "none",
+  "id": "77",
+  "app": "ClickUp",
+  "hint": "clickup.com/api",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "clickup",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://clickup.com/api",
+    "https://feedback.clickup.com/public-api/",
+    "https://clickup.com/zapier",
+    "https://feedback.clickup.com/public-api/?category=authorization",
+    "https://feedback.clickup.com/public-api/p/clickup-mcp-high-token-usage",
+    "https://feedback.clickup.com/public-api/p/time-estimate-per-day",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=ClickUp&limit=50",
+    "https://api.github.com/search/repositories?q=ClickUp%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:31:58+00:00"
+}

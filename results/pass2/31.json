@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+      "quote": "Google Ads API utilizes the OAuth 2.0 protocol for authentication and authorization, allowing your app to access user accounts without handling login information. In addition to OAuth 2.0 credentials, a developer token is also required to make Google Ads API calls."
+    },
+    "access": {
+      "url": "https://developers.google.com/google-ads/api/docs/get-started/make-first-call",
+      "quote": "A developer token is required to make API calls to the Google Ads API and its access level controls the number of daily calls and environments."
+    },
+    "api_type": {
+      "url": "https://developers.google.com/google-ads/api/docs/client-libs/python",
+      "quote": "The Python client library is hosted on GitHub , and the package is available on PyPI ."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Google%20Ads%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository irinabuht12-oss/google-ads-meta-ads-mcp (owner irinabuht12-oss, account type User, 8360 stars): Google Ads MCP server + Meta Ads MCP"
+    }
+  },
+  "one_liner": "The Google Ads API is a programmatic interface for managing Google Ads accounts and campaigns, suitable for large or complex setups.",
+  "blocker_note": "API access is available for free self-service setup (Test access level / developer token), but third-party MCP servers must be used since there is no official vendor-published MCP server.",
+  "id": "31",
+  "app": "Google Ads",
+  "hint": "developers.google.com/google-ads",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "googleads",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.google.com/google-ads/api/docs/oauth/overview",
+    "https://developers.google.com/google-ads/api/docs/client-libs/python",
+    "https://developers.google.com/google-ads/api/docs/get-started/make-first-call",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Google%20Ads&limit=50",
+    "https://api.github.com/search/repositories?q=Google%20Ads%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.google.com/google-ads/api/docs/oauth/cloud-project",
+    "https://developers.google.com/google-ads/api/docs/first-call/overview",
+    "https://developers.google.com/google-ads/api/docs/billing/overview",
+    "https://developers.google.com/google-ads/api/reference/rpc",
+    "https://developers.google.com/google-ads/api/performance-max/getting-started"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:53:16+00:00"
+}

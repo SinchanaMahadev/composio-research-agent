@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "unknown",
+  "blocker": "unknown",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://zoho.com/cliq",
+      "quote": "Try for free Anchor Point UCaas Solution ISG Research 2023: Must have for Modern Communication"
+    },
+    "access": {
+      "url": "https://zoho.com/cliq",
+      "quote": "Start your 15-day free trial Brands using Zoho Cliq Uninterrupted Work Learn more"
+    },
+    "api_type": {
+      "url": "https://zoho.com/cliq",
+      "quote": "Build and deploy software with Zoho Cliq’s built-in developer tools."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Zoho%20Cliq%20mcp%20server&sort=stars&per_page=8",
+      "quote": "The-Luminous-Group/cliq-api-integration (owner The-Luminous-Group, account type Organization, 0 stars): MCP server for Zoho Cliq"
+    }
+  },
+  "one_liner": "Zoho Cliq is a team chat and communication software that streamlines business communication through organization, automation, and AI.",
+  "blocker_note": "unknown",
+  "id": "23",
+  "app": "Zoho Cliq",
+  "hint": "zoho.com/cliq",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "zoho_cliq",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://zoho.com/cliq",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Zoho%20Cliq&limit=50",
+    "https://api.github.com/search/repositories?q=Zoho%20Cliq%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "changed": [
+    "access",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:49:13+00:00"
+}

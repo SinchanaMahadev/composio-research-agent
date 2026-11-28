@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://smartsheet.com/developers",
+      "quote": "Explore API docs, connect to our MCP server, develop faster on SDKs, and join a thriving community building on Smartsheet."
+    },
+    "access": {
+      "url": "https://www.smartsheet.com/pricing",
+      "quote": "Try for free Pricing by plan type Currency AUD (Australian Dollar)"
+    },
+    "api_type": {
+      "url": "https://smartsheet.com/developers",
+      "quote": "C# (smartsheet-csharp-sdk) Java (smartsheet-java-sdk) Node.js (smartsheet-javascript-sdk) Python (smartsheet-python-sdk)"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Smartsheet%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository smartsheet-platform/smar-mcp (owner smartsheet-platform, account type Organization, 26 stars): Smartsheet MCP Server."
+    }
+  },
+  "one_liner": "Smartsheet is a work management platform with APIs, SDKs, and an official MCP server for building AI tools and automations.",
+  "blocker_note": "",
+  "id": "79",
+  "app": "Smartsheet",
+  "hint": "smartsheet.com/developers",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "smartsheet",
+    "auth_schemes": [
+      "OAUTH2",
+      "BEARER_TOKEN"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://smartsheet.com/developers",
+    "https://www.smartsheet.com/content-center/sign-bridge-smartsheet-authentication",
+    "https://www.smartsheet.com/pricing",
+    "https://www.smartsheet.com/content-center/required-slack-integration-re-authentication",
+    "https://www.smartsheet.com/pricing-lists-sheets-templates",
+    "https://www.smartsheet.com/content-center/authenticator-app-mfa-non-sso-login-now-generally-available",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Smartsheet&limit=50",
+    "https://api.github.com/search/repositories?q=Smartsheet%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/smartsheet-platform/smar-mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:32:49+00:00"
+}

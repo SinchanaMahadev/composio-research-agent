@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.consensus.app/consensus-mcp",
+      "quote": "Authentication OAuth 2.0 Type Dynamic Discovery"
+    },
+    "access": {
+      "url": "https://docs.consensus.app/api-get-started",
+      "quote": "Every plan includes API access, and the Free plan includes 30 calls a month."
+    },
+    "api_type": {
+      "url": "https://docs.consensus.app/api-get-started",
+      "quote": "Search over 400 million scholarly articles, including 350 million peer-reviewed research papers, with the Consensus REST API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Consensus%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Official Consensus MCP server. Semantic search over 400M+ research papers, including all of PubMed, for Claude, ChatGPT, Cursor and any MCP client."
+    }
+  },
+  "one_liner": "Consensus is an AI search engine and research platform that allows users to search, analyze, and retrieve information from over 400 million scholarly articles and peer-reviewed research papers.",
+  "blocker_note": "Consensus provides a public REST API with self-serve free tiers and official MCP server support for AI agents.",
+  "id": "94",
+  "app": "Consensus",
+  "hint": "consensus.app (OAuth requested)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "consensus",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.consensus.app/consensus-mcp",
+    "https://docs.consensus.app/api-get-started",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Consensus&limit=50",
+    "https://api.github.com/search/repositories?q=Consensus%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.consensus.app/core-features/mcp",
+    "https://docs.consensus.app/enterprise/connection-reference",
+    "https://docs.consensus.app/api-quickstart-threads",
+    "https://docs.consensus.app/mcp-tools/search",
+    "https://docs.consensus.app/mcp-tools/quickstart"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:21:17+00:00"
+}

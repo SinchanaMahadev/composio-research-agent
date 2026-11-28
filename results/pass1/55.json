@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.apify.com/agents/quickstart",
+      "quote": "To get an API token, go to Settings > API & Integrations in Apify Console, select Create a new token"
+    },
+    "access": {
+      "url": "https://docs.apify.com/agents/quickstart",
+      "quote": "The free plan includes monthly platform usage credits with no credit card required."
+    },
+    "api_type": {
+      "url": "https://docs.apify.com",
+      "quote": "Interact with the Apify platform from your applications. API client for JavaScript API client for Python API reference"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Apify&limit=50",
+      "quote": "Server com.apify/apify-mcp-server: Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store"
+    }
+  },
+  "one_liner": "Apify enables AI agents to discover, run, and build web scraping, data extraction, and browser automation tools using thousands of ready-made Actors and an official Model Context Protocol (MCP) server.",
+  "blocker_note": "none",
+  "id": "55",
+  "app": "Apify",
+  "hint": "docs.apify.com",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "apify",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.apify.com",
+    "https://docs.apify.com/account/two-factor-authentication",
+    "https://docs.apify.com/agents/quickstart",
+    "https://docs.apify.com/mcp",
+    "https://docs.apify.com/sdk/js/reference",
+    "https://docs.apify.com/api/v2/actor-runtime-api-key-value-stores",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Apify&limit=50",
+    "https://api.github.com/search/repositories?q=Apify%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/apify/apify-mcp-server"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:24:37+00:00"
+}

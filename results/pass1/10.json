@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.docs.dealcloud.com/docs/token",
+      "quote": "DealCloud uses the OAuth2 Client Credentials flow to generate a bearer token, which is then used in the HTTP Authentication header for API requests."
+    },
+    "access": {
+      "url": "https://api.docs.dealcloud.com/docs/apikeys",
+      "quote": "Navigate to Admin > User Management , select the relevant user group, go to Capabilities > Site Areas , and enable \"API\"."
+    },
+    "api_type": {
+      "url": "https://api.docs.dealcloud.com/docs",
+      "quote": "This site provides a comprehensive overview of our REST APIs, their capabilities, and available endpoints."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=DealCloud%20mcp%20server&sort=stars&per_page=8",
+      "quote": "GitHub repository search for 'DealCloud mcp server', most stars first. Owner shows who publishes each repository. Repository jstewartrr/infra-20251230-mcp-dealcloud (owner jstewartrr, account type User, 0 stars): DealCloud MCP Server for Sovereign Mind."
+    }
+  },
+  "one_liner": "DealCloud provides a comprehensive REST API and MCP server to manage deal pipeline data, relationship intelligence, user management, and backups.",
+  "blocker_note": "API access can be enabled directly via site admin or user group capabilities, and an official Model Context Protocol (MCP) server concept is referenced in the documentation along with community implementations.",
+  "id": "10",
+  "app": "DealCloud",
+  "hint": "api.docs.dealcloud.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://api.docs.dealcloud.com",
+    "https://api.docs.dealcloud.com/docs/apikeys",
+    "https://api.docs.dealcloud.com/docs/limits",
+    "https://api.docs.dealcloud.com/mcp",
+    "https://api.docs.dealcloud.com/docs",
+    "https://api.docs.dealcloud.com/docs/token",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=DealCloud&limit=50",
+    "https://api.github.com/search/repositories?q=DealCloud%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:05:27+00:00"
+}

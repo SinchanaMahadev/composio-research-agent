@@ -1,0 +1,1129 @@
+{
+  "apps_checked": 20,
+  "skipped_ids": [],
+  "truth": {
+    "1": {
+      "auth_methods": [
+        "oauth2"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "2": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "14": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_trial",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "15": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "paid_plan",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_with_caveats"
+    },
+    "23": {
+      "auth_methods": [
+        "oauth2"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "24": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "32": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "admin_approval",
+      "api_type": [
+        "graphql"
+      ],
+      "mcp": "community",
+      "verdict": "buildable_with_caveats"
+    },
+    "39": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "admin_approval",
+      "api_type": [
+        "graphql"
+      ],
+      "mcp": "none_found",
+      "verdict": "buildable_with_caveats"
+    },
+    "42": {
+      "auth_methods": [
+        "basic",
+        "other"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "47": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "none_found",
+      "verdict": "buildable_now"
+    },
+    "51": {
+      "auth_methods": [
+        "basic"
+      ],
+      "access": "self_serve_trial",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "60": {
+      "auth_methods": [
+        "api_key",
+        "oauth2"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "cli_or_library",
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_with_caveats"
+    },
+    "62": {
+      "auth_methods": [
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "64": {
+      "auth_methods": [
+        "api_key",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "74": {
+      "auth_methods": [
+        "basic",
+        "oauth2",
+        "token"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "79": {
+      "auth_methods": [
+        "api_key",
+        "oauth2",
+        "token"
+      ],
+      "access": "paid_plan",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_with_caveats"
+    },
+    "81": {
+      "auth_methods": [
+        "api_key",
+        "oauth2"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "90": {
+      "auth_methods": [
+        "api_key",
+        "token"
+      ],
+      "access": "partner_gated",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "none_found",
+      "verdict": "needs_outreach"
+    },
+    "94": {
+      "auth_methods": [
+        "api_key",
+        "oauth2"
+      ],
+      "access": "self_serve_free",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    },
+    "99": {
+      "auth_methods": [
+        "api_key"
+      ],
+      "access": "self_serve_trial",
+      "api_type": [
+        "rest"
+      ],
+      "mcp": "official",
+      "verdict": "buildable_now"
+    }
+  },
+  "passes": {
+    "pass1": {
+      "right": 50,
+      "total": 100,
+      "per_field": {
+        "auth_methods": [
+          6,
+          20
+        ],
+        "access": [
+          10,
+          20
+        ],
+        "api_type": [
+          7,
+          20
+        ],
+        "mcp": [
+          13,
+          20
+        ],
+        "verdict": [
+          14,
+          20
+        ]
+      },
+      "misses": [
+        {
+          "app": "Salesforce",
+          "field": "auth_methods",
+          "agent": [
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Salesforce",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "HubSpot",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Front",
+          "field": "auth_methods",
+          "agent": [
+            "token"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Front",
+          "field": "access",
+          "agent": "unknown",
+          "human": "self_serve_trial"
+        },
+        {
+          "app": "Front",
+          "field": "mcp",
+          "agent": "none_found",
+          "human": "official"
+        },
+        {
+          "app": "Pylon",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "paid_plan"
+        },
+        {
+          "app": "Pylon",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "api_type",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "mcp",
+          "agent": "community",
+          "human": "official"
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "verdict",
+          "agent": "buildable_with_caveats",
+          "human": "buildable_now"
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "access",
+          "agent": "unknown",
+          "human": "self_serve_free"
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "api_type",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "mcp",
+          "agent": "none_found",
+          "human": "official"
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "verdict",
+          "agent": "unknown",
+          "human": "buildable_now"
+        },
+        {
+          "app": "Meta Ads",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "admin_approval"
+        },
+        {
+          "app": "Meta Ads",
+          "field": "api_type",
+          "agent": [
+            "rest"
+          ],
+          "human": [
+            "graphql"
+          ]
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "admin_approval"
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "api_type",
+          "agent": [
+            "rest"
+          ],
+          "human": [
+            "graphql"
+          ]
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "WooCommerce",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "basic",
+            "token"
+          ],
+          "human": [
+            "basic",
+            "other"
+          ]
+        },
+        {
+          "app": "Ecwid",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Ecwid",
+          "field": "access",
+          "agent": "unknown",
+          "human": "self_serve_free"
+        },
+        {
+          "app": "Ecwid",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "Ecwid",
+          "field": "verdict",
+          "agent": "buildable_with_caveats",
+          "human": "buildable_now"
+        },
+        {
+          "app": "DataForSEO",
+          "field": "auth_methods",
+          "agent": [
+            "basic",
+            "oauth2"
+          ],
+          "human": [
+            "basic"
+          ]
+        },
+        {
+          "app": "DataForSEO",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "self_serve_trial"
+        },
+        {
+          "app": "Clay",
+          "field": "auth_methods",
+          "agent": [
+            "api_key"
+          ],
+          "human": [
+            "api_key",
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Clay",
+          "field": "api_type",
+          "agent": [
+            "rest"
+          ],
+          "human": [
+            "cli_or_library",
+            "rest"
+          ]
+        },
+        {
+          "app": "Clay",
+          "field": "mcp",
+          "agent": "community",
+          "human": "official"
+        },
+        {
+          "app": "Clay",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Vercel",
+          "field": "auth_methods",
+          "agent": [
+            "token"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Vercel",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Cloudflare",
+          "field": "auth_methods",
+          "agent": [
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "token"
+          ]
+        },
+        {
+          "app": "Cloudflare",
+          "field": "api_type",
+          "agent": [
+            "graphql",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Jira",
+          "field": "api_type",
+          "agent": [
+            "other",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "api_key",
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "paid_plan"
+        },
+        {
+          "app": "Smartsheet",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Stripe",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "basic",
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "oauth2"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "api_key",
+            "token"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "access",
+          "agent": "unknown",
+          "human": "partner_gated"
+        },
+        {
+          "app": "PitchBook",
+          "field": "api_type",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "YouTube Transcript",
+          "field": "auth_methods",
+          "agent": [
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "api_key"
+          ]
+        },
+        {
+          "app": "YouTube Transcript",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "self_serve_trial"
+        },
+        {
+          "app": "YouTube Transcript",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    "pass2": {
+      "right": 56,
+      "total": 100,
+      "per_field": {
+        "auth_methods": [
+          8,
+          20
+        ],
+        "access": [
+          12,
+          20
+        ],
+        "api_type": [
+          8,
+          20
+        ],
+        "mcp": [
+          13,
+          20
+        ],
+        "verdict": [
+          15,
+          20
+        ]
+      },
+      "misses": [
+        {
+          "app": "Salesforce",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "HubSpot",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "HubSpot",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Front",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "self_serve_trial"
+        },
+        {
+          "app": "Front",
+          "field": "mcp",
+          "agent": "none_found",
+          "human": "official"
+        },
+        {
+          "app": "Pylon",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "access",
+          "agent": "unknown",
+          "human": "self_serve_free"
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "api_type",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "mcp",
+          "agent": "community",
+          "human": "official"
+        },
+        {
+          "app": "Zoho Cliq",
+          "field": "verdict",
+          "agent": "unknown",
+          "human": "buildable_now"
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Lark (Larksuite)",
+          "field": "mcp",
+          "agent": "none_found",
+          "human": "official"
+        },
+        {
+          "app": "Meta Ads",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "admin_approval"
+        },
+        {
+          "app": "Meta Ads",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "graphql"
+          ]
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "admin_approval"
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "api_type",
+          "agent": [
+            "rest"
+          ],
+          "human": [
+            "graphql"
+          ]
+        },
+        {
+          "app": "Threads (Meta)",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "WooCommerce",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "basic",
+            "token"
+          ],
+          "human": [
+            "basic",
+            "other"
+          ]
+        },
+        {
+          "app": "Ecwid",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Ecwid",
+          "field": "access",
+          "agent": "unknown",
+          "human": "self_serve_free"
+        },
+        {
+          "app": "Ecwid",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "Ecwid",
+          "field": "verdict",
+          "agent": "buildable_with_caveats",
+          "human": "buildable_now"
+        },
+        {
+          "app": "DataForSEO",
+          "field": "auth_methods",
+          "agent": [
+            "basic",
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "basic"
+          ]
+        },
+        {
+          "app": "DataForSEO",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "self_serve_trial"
+        },
+        {
+          "app": "Clay",
+          "field": "auth_methods",
+          "agent": [
+            "api_key"
+          ],
+          "human": [
+            "api_key",
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Clay",
+          "field": "mcp",
+          "agent": "none_found",
+          "human": "official"
+        },
+        {
+          "app": "Clay",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Vercel",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Cloudflare",
+          "field": "auth_methods",
+          "agent": [
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "token"
+          ]
+        },
+        {
+          "app": "Cloudflare",
+          "field": "api_type",
+          "agent": [
+            "graphql",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Jira",
+          "field": "api_type",
+          "agent": [
+            "graphql",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "auth_methods",
+          "agent": [
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "oauth2",
+            "token"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "Smartsheet",
+          "field": "verdict",
+          "agent": "buildable_now",
+          "human": "buildable_with_caveats"
+        },
+        {
+          "app": "Stripe",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "basic",
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "oauth2"
+          ]
+        },
+        {
+          "app": "Stripe",
+          "field": "api_type",
+          "agent": [
+            "cli_or_library",
+            "rest"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "auth_methods",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "api_key",
+            "token"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "access",
+          "agent": "unknown",
+          "human": "partner_gated"
+        },
+        {
+          "app": "PitchBook",
+          "field": "api_type",
+          "agent": [
+            "unknown"
+          ],
+          "human": [
+            "rest"
+          ]
+        },
+        {
+          "app": "PitchBook",
+          "field": "mcp",
+          "agent": "community",
+          "human": "none_found"
+        },
+        {
+          "app": "Consensus",
+          "field": "auth_methods",
+          "agent": [
+            "api_key",
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "api_key",
+            "oauth2"
+          ]
+        },
+        {
+          "app": "YouTube Transcript",
+          "field": "auth_methods",
+          "agent": [
+            "oauth2",
+            "token"
+          ],
+          "human": [
+            "api_key"
+          ]
+        },
+        {
+          "app": "YouTube Transcript",
+          "field": "access",
+          "agent": "self_serve_free",
+          "human": "self_serve_trial"
+        }
+      ]
+    }
+  }
+}

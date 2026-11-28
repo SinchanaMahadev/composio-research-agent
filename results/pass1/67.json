@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+      "quote": "Authenticating Snowflake REST APIs with Snowflake using either of the following: Using key pair authentication Using OAuth Using a programmatic access token (PAT) Using workload identity federation"
+    },
+    "access": {
+      "url": "https://docs.snowflake.com/en/user-guide-getting-started",
+      "quote": "Editions Learn about the different editions provided by Snowflake and the features and levels of service offered with each edition."
+    },
+    "api_type": {
+      "url": "https://docs.snowflake.com/en/developer",
+      "quote": "Using the Snowflake RESTful SQL API, you can access and update data over HTTPS and REST."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Snowflake&limit=50",
+      "quote": "Server io.github.Snowflake-Labs/mcp: MCP Server for Snowflake from Snowflake Labs"
+    }
+  },
+  "one_liner": "Snowflake is a cloud-based data platform providing SQL and REST APIs, Python/Snowpark development capabilities, and Cortex AI features to manage data and build AI applications.",
+  "blocker_note": "none",
+  "id": "67",
+  "app": "Snowflake",
+  "hint": "docs.snowflake.com",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "snowflake",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://docs.snowflake.com",
+    "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+    "https://docs.snowflake.com/en/user-guide-getting-started",
+    "https://docs.snowflake.com/en/developer-guide/native-apps/agents-mcp-servers",
+    "https://docs.snowflake.com/en/developer",
+    "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Snowflake&limit=50",
+    "https://api.github.com/search/repositories?q=Snowflake%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/Snowflake-Labs/mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:28:16+00:00"
+}

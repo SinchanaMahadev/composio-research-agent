@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v2/oauth-overview.html",
+      "quote": "The Zoho CRM API uses the OAuth2.0 protocol for authentication."
+    },
+    "access": {
+      "url": "https://zoho.com/crm",
+      "quote": "Zoho CRM's freemium edition supports up to 3 users and comes with the essentials like leads, documents, and mobile apps"
+    },
+    "api_type": {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v2/modules-api.html",
+      "quote": "Using Zoho CRM REST API, you can retrieve the list of available modules through the Get List of Modules API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Zoho%20CRM%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository Officehub-Tech-LLC/MCP-Server (owner Officehub-Tech-LLC, account type Organization, 14 stars): MCP Server Integration with Zoho CRM."
+    }
+  },
+  "one_liner": "Zoho CRM is a sales CRM software that offers workflow automation, pipeline tracking, and customizable teamspaces with built-in AI.",
+  "blocker_note": "",
+  "id": "7",
+  "app": "Zoho CRM",
+  "hint": "zoho.com/crm",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "zoho",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://zoho.com/crm",
+    "https://www.zoho.com/crm/developer/docs/api/v2/oauth-overview.html",
+    "https://www.zoho.com/crm/developer/docs/api/v2/multi-dc.html",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Zoho%20CRM&limit=50",
+    "https://api.github.com/search/repositories?q=Zoho%20CRM%20mcp%20server&sort=stars&per_page=8",
+    "https://www.zoho.com/crm/pricing.html",
+    "https://www.zoho.com/developer/terms.html",
+    "https://www.zoho.com/crm/developer/docs/api/v2/modules-api.html",
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:43:38+00:00"
+}

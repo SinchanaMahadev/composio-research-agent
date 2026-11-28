@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "unknown",
+  "blocker": "unknown",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.github.com/search/repositories?q=QuickBooks%20mcp%20server&sort=stars&per_page=8",
+      "quote": "QuickBooks Online MCP server rebuilt on Cloudflare Workers with OAuth 2.0, typed Zod schemas"
+    },
+    "access": {
+      "url": "https://api.github.com/search/repositories?q=QuickBooks%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository intuit/quickbooks-online-mcp-server (owner intuit, account type Organization, 462 stars)"
+    },
+    "api_type": {
+      "url": "https://api.github.com/search/repositories?q=QuickBooks%20mcp%20server&sort=stars&per_page=8",
+      "quote": "The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=QuickBooks%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository Scottcjn/qb-auto (owner Scottcjn, account type User, 46 stars): QuickBooks Online MCP server for Claude Code"
+    }
+  },
+  "one_liner": "QuickBooks provides financial and accounting management software with APIs and community-built MCP servers for integration.",
+  "blocker_note": "unknown",
+  "id": "86",
+  "app": "QuickBooks",
+  "hint": "developer.intuit.com",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "quickbooks",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=QuickBooks&limit=50",
+    "https://api.github.com/search/repositories?q=QuickBooks%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "api_type",
+    "api_breadth",
+    "mcp",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:18:01+00:00"
+}

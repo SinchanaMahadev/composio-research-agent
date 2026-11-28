@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://helpscout.com/pricing/",
+      "quote": "Webhooks & OAuth apps Support"
+    },
+    "access": {
+      "url": "https://helpscout.com/pricing/",
+      "quote": "API access Read/write data and connect more key systems with Help Scout."
+    },
+    "api_type": {
+      "url": "https://docs.helpscout.com",
+      "quote": "Build custom apps and integrations using Help Scout's API and apps tools"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Help%20Scout%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository drewburchfield/help-scout-mcp-server (owner drewburchfield, account type User, 46 stars): MCP server for Help Scout"
+    }
+  },
+  "one_liner": "Help Scout is an AI-driven support platform providing shared inboxes, help desks, knowledge bases, and automation tools for customer-first brands.",
+  "blocker_note": "API access is available on paid plans (Standard, Plus, and Pro), and official MCP servers are not provided by the vendor.",
+  "id": "18",
+  "app": "Help Scout",
+  "hint": "helpscout.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "help_scout",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://helpscout.com",
+    "https://docs.helpscout.com",
+    "https://docs.helpscout.com/article/907-set-up-two-factor-authentication",
+    "https://helpscout.com/pricing/",
+    "https://docs.helpscout.com/article/1542-google-and-yahoo-email-authentication-requirements",
+    "https://docs.helpscout.com/article/726-use-google-oauth-to-send-from-help-scout",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Help%20Scout&limit=50",
+    "https://api.github.com/search/repositories?q=Help%20Scout%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:08:24+00:00"
+}

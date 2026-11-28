@@ -1,0 +1,57 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.adobe.com/commerce",
+      "quote": "Build your commerce vision Adobe provides developers with software, tools, and services to customize and extend Adobe Commerce"
+    },
+    "access": {
+      "url": "https://developer.adobe.com/commerce",
+      "quote": "Build your commerce vision Adobe provides developers with software, tools, and services to customize and extend Adobe Commerce"
+    },
+    "api_type": {
+      "url": "https://developer.adobe.com/commerce/docs",
+      "quote": "Use our GraphQL APIs to send data to and from the storefront. Our REST APIs integrate with third-party software."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Magento%20%28Adobe%20Commerce%29%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository magendooro/magemcp (owner magendooro, account type Organization, 9 stars): MageMCP — MCP server connecting AI agents to Magento 2 / Adobe Commerce."
+    }
+  },
+  "one_liner": "Adobe Commerce provides developers with software, tools, and services to customize and extend Adobe Commerce to support multichannel commerce.",
+  "blocker_note": "Community MCP servers exist for Adobe Commerce, and official documentation covers GraphQL and REST APIs.",
+  "id": "45",
+  "app": "Magento (Adobe Commerce)",
+  "hint": "developer.adobe.com/commerce",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found"
+  ],
+  "pages_read": [
+    "https://developer.adobe.com/commerce",
+    "https://developer.adobe.com/commerce/php/module-reference/module-authorization",
+    "https://developer.adobe.com/commerce/testing/functional-testing-framework/getting-started",
+    "https://developer.adobe.com/commerce/docs",
+    "https://developer.adobe.com/commerce/testing/functional-testing-framework/two-factor-authentication",
+    "https://developer.adobe.com/commerce/php/development/security/authorization",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Magento%20%28Adobe%20Commerce%29&limit=50",
+    "https://api.github.com/search/repositories?q=Magento%20%28Adobe%20Commerce%29%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:20:34+00:00"
+}

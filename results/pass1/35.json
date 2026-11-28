@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+      "quote": "Authenticate with an API key or OAuth 2 token"
+    },
+    "access": {
+      "url": "https://mailchimp.com/developer/transactional/guides/quick-start",
+      "quote": "If you don’t have a Mailchimp Transactional account, you’ll need to create one in order to get started using the API."
+    },
+    "api_type": {
+      "url": "https://mailchimp.com/developer/marketing/api/authorized-apps/get",
+      "quote": "GET https://api.mailchimp.com / 3.0 / authorized-apps / : app_id"
+    },
+    "mcp": {
+      "url": "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp",
+      "quote": "The MCP server URL is https://mandrillapp.com/mcp ."
+    }
+  },
+  "one_liner": "Mailchimp provides developer tools, Marketing API, and Transactional messaging to integrate custom data and automate email and SMS campaigns.",
+  "blocker_note": "none",
+  "id": "35",
+  "app": "Mailchimp",
+  "hint": "mailchimp.com/developer",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "mailchimp",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://mailchimp.com/developer",
+    "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+    "https://mailchimp.com/developer/transactional/guides/quick-start",
+    "https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp",
+    "https://mailchimp.com/developer/transactional/docs/authentication-delivery",
+    "https://mailchimp.com/developer/marketing/api/authorized-apps/get",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Mailchimp&limit=50",
+    "https://api.github.com/search/repositories?q=Mailchimp%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:15:40+00:00"
+}

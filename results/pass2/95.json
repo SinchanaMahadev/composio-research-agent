@@ -1,0 +1,58 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.reducto.ai/quickstart",
+      "quote": "export REDUCTO_API_KEY = \"your-api-key\"\n$env:REDUCTO_API_KEY = \"your-api-key\""
+    },
+    "access": {
+      "url": "https://reducto.ai",
+      "quote": "You can get API access right away by starting off on our Standard tier, pay-as-you-go plan."
+    },
+    "api_type": {
+      "url": "https://docs.reducto.ai",
+      "quote": "Available in Python, Node.js, Go, and REST, with Studio for visual pipeline building."
+    },
+    "mcp": {
+      "url": "https://docs.reducto.ai",
+      "quote": "MCP Server Give agents Reducto tools directly in Claude Code, Codex, Cursor, and other MCP clients."
+    }
+  },
+  "one_liner": "Reducto is an agentic document processing platform that provides flexible APIs and SDKs to parse, extract, split, and edit complex documents like PDFs, spreadsheets, and Word files for AI workflows.",
+  "blocker_note": "Reducto offers self-serve free API key creation, official MCP server support, and comprehensive SDKs and REST APIs for document processing.",
+  "id": "95",
+  "app": "Reducto",
+  "hint": "reducto.ai (document parsing)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://reducto.ai",
+    "https://docs.reducto.ai",
+    "https://docs.reducto.ai/quickstart",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Reducto&limit=50",
+    "https://api.github.com/search/repositories?q=Reducto%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.reducto.ai/api-reference/authentication",
+    "https://docs.reducto.ai/contextual-schema-optimization/reducto-beta",
+    "https://docs.reducto.ai/workflows/chaining-endpoints",
+    "https://docs.reducto.ai/reference/rate-limits",
+    "https://docs.reducto.ai/reference/credit-usage"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:21:34+00:00"
+}

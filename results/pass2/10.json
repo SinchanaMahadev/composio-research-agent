@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.docs.dealcloud.com/docs/token",
+      "quote": "DealCloud uses the OAuth2 Client Credentials flow to generate a bearer token, which is then used in the HTTP Authentication header for API requests."
+    },
+    "access": {
+      "url": "https://api.docs.dealcloud.com/docs/apikeys",
+      "quote": "Navigate to Admin > User Management , select the relevant user group, go to Capabilities > Site Areas , and enable \"API\"."
+    },
+    "api_type": {
+      "url": "https://api.docs.dealcloud.com/docs",
+      "quote": "This site provides a comprehensive overview of our REST APIs, their capabilities, and available endpoints."
+    },
+    "mcp": {
+      "url": "https://api.docs.dealcloud.com/mcp/connections",
+      "quote": "DealCloud MCP can connect with Claude, ChatGPT, Microsoft Copilot Studio, Cursor, local agents such as Claude Code and Codex CLI, and other compatible AI clients."
+    }
+  },
+  "one_liner": "DealCloud provides a comprehensive REST API and MCP server to manage deal pipeline data, relationship intelligence, user management, and backups.",
+  "blocker_note": "API and MCP access require workspace admin permissions or account manager enablement, but are fully documented and buildable once enabled.",
+  "id": "10",
+  "app": "DealCloud",
+  "hint": "api.docs.dealcloud.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://api.docs.dealcloud.com/docs/apikeys",
+    "https://api.docs.dealcloud.com/docs",
+    "https://api.docs.dealcloud.com/docs/token",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=DealCloud&limit=50",
+    "https://api.github.com/search/repositories?q=DealCloud%20mcp%20server&sort=stars&per_page=8",
+    "https://api.docs.dealcloud.com/docs/publications/getting_started",
+    "https://api.docs.dealcloud.com/mcp/connections",
+    "https://api.docs.dealcloud.com/sdk",
+    "https://api.docs.dealcloud.com/mcp/authentication",
+    "https://api.docs.dealcloud.com/sdk/python-1.X/configuration/authentication"
+  ],
+  "changed": [
+    "api_type",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:44:34+00:00"
+}

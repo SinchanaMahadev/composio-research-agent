@@ -1,0 +1,58 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.facebook.com/docs/facebook-login/access-tokens",
+      "quote": "System User access tokens let your app perform programmatic, automated actions on Ad objects or Pages without requiring input from an app user or re-authentication."
+    },
+    "access": {
+      "url": "https://developers.facebook.com/docs/marketing-apis",
+      "quote": "Marketing API | Meta | Meta for Developers Build with us Docs Blog Resources"
+    },
+    "api_type": {
+      "url": "https://developers.facebook.com/docs/marketing-api/reference",
+      "quote": "This is a full list of root nodes for the Facebook Marketing API with links to reference docs for each."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Meta%20Ads%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository pipeboard-co/meta-ads-mcp (owner pipeboard-co, account type Organization, 1390 stars)"
+    }
+  },
+  "one_liner": "Meta Ads Marketing API lets developers manage ad campaigns, ad sets, creatives, and insights programmatically.",
+  "blocker_note": "Building an AI agent is possible using open-source community MCP servers or direct API calls with Meta Developer credentials, but production usage by people without an app role requires App Review.",
+  "id": "32",
+  "app": "Meta Ads",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "metaads",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.facebook.com/docs/marketing-apis",
+    "https://developers.facebook.com/docs/marketing-apis/get-started",
+    "https://developers.facebook.com/docs/facebook-login/access-tokens",
+    "https://developers.facebook.com/docs/marketing-api/reference",
+    "https://developers.facebook.com/docs/development/create-an-app",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Meta%20Ads&limit=50",
+    "https://api.github.com/search/repositories?q=Meta%20Ads%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:14:38+00:00"
+}

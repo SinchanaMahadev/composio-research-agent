@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "quote": "Both scopes use service user credentials ( cog_ prefix). See Authentication for setup."
+    },
+    "access": {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "quote": "For enterprise customers with RBAC, multi-org support, and advanced permissions."
+    },
+    "api_type": {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "quote": "Learn how to programmatically interact with Devin using our REST APIs"
+    },
+    "mcp": {
+      "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+      "quote": "Set up the official Devin MCP server so external AI tools can manage sessions, playbooks, knowledge, and repository docs."
+    }
+  },
+  "one_liner": "Devin is an autonomous AI software engineer that provides programmatic REST APIs and MCP servers for managing sessions, playbooks, knowledge, and integrations.",
+  "blocker_note": "Public API endpoints and token authentication are fully documented for building integrations.",
+  "id": "96",
+  "app": "Devin",
+  "hint": "docs.devin.ai (MCP)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "devin_mcp",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.devin.ai/api-reference/overview",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Devin&limit=50",
+    "https://api.github.com/search/repositories?q=Devin%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.devin.ai/work-with-devin/mcp",
+    "https://docs.devin.ai/work-with-devin/devin-mcp",
+    "https://docs.devin.ai/work-with-devin/devin-session-tools",
+    "https://docs.devin.ai/api-reference/authentication",
+    "https://docs.devin.ai/de/api-reference/authentication"
+  ],
+  "changed": [
+    "auth_methods",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:21:52+00:00"
+}

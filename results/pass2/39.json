@@ -1,0 +1,56 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.facebook.com/docs/threads/get-started",
+      "quote": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol."
+    },
+    "access": {
+      "url": "https://developers.facebook.com/docs/threads/get-started",
+      "quote": "To access the Threads API, create an app and pick the Threads use case."
+    },
+    "api_type": {
+      "url": "https://developers.facebook.com/docs/threads/overview",
+      "quote": "Calls to the Threads API are counted against the calling app's call count."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Threads%20%28Meta%29%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository oliverames/meta-mcp-server (owner oliverames, account type User, 73 stars): The most comprehensive MCP server for Meta's business platform."
+    }
+  },
+  "one_liner": "Use the Threads API to create and publish posts, retrieve media and profiles, moderate replies, and access insights.",
+  "blocker_note": "App review and publishing are required for general user access beyond test accounts.",
+  "id": "39",
+  "app": "Threads (Meta)",
+  "hint": "developers.facebook.com/docs/threads",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "threads",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.facebook.com/docs/threads/get-started",
+    "https://developers.facebook.com/docs/threads/overview",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Threads%20%28Meta%29&limit=50",
+    "https://api.github.com/search/repositories?q=Threads%20%28Meta%29%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.facebook.com/docs/threads/webhooks"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:56:07+00:00"
+}

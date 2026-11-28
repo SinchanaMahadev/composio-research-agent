@@ -1,0 +1,53 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "none_found",
+  "verdict": "needs_outreach",
+  "blocker": "thin_docs",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://fanbasis.com",
+      "quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates."
+    },
+    "access": {
+      "url": "https://fanbasis.com",
+      "quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates."
+    },
+    "api_type": {
+      "url": "https://fanbasis.com",
+      "quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fanbasis&limit=50",
+      "quote": "No server in the registry matches fanbasis."
+    }
+  },
+  "one_liner": "FanBasis (now Commas) is an all-in-one internet monetization and commerce platform featuring integrated checkouts, funnels, courses, webinars, and developer APIs.",
+  "blocker_note": "The provided pages mention APIs and an MCP beta, but lack technical documentation or endpoint details.",
+  "id": "50",
+  "app": "fanbasis",
+  "hint": "fanbasis.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "mcp: absence needs a human check; MCP is mentioned on https://fanbasis.com"
+  ],
+  "pages_read": [
+    "https://fanbasis.com",
+    "https://docs.fanbasis.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=fanbasis&limit=50",
+    "https://api.github.com/search/repositories?q=fanbasis%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:22:33+00:00"
+}

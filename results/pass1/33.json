@@ -1,0 +1,57 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+      "quote": "The LinkedIn API uses OAuth 2.0 for member (user) authorization and API authentication."
+    },
+    "access": {
+      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/getting-access",
+      "quote": "The Advertising API , Community Management API , Events Management API , Lead Sync API , Conversions API , and Matched Audiences API are open to all approved developers — apply through the standard process."
+    },
+    "api_type": {
+      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/getting-started?view=li-lms-2026-11",
+      "quote": "POST https://api.linkedin.com/rest/adAccounts"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=LinkedIn%20Ads%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository amekala/ads-mcp (owner amekala, account type User, 108 stars): MCP server for managing ad campaigns across Google Ads, Meta Ads, LinkedIn Ads, and TikTok Ads."
+    }
+  },
+  "one_liner": "LinkedIn Marketing APIs provide advertising, analytics, and campaign management capabilities for professional audiences.",
+  "blocker_note": "API access requires developer application approval and specific access criteria.",
+  "id": "33",
+  "app": "LinkedIn Ads",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "linkedin_ads",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://learn.microsoft.com/linkedin/marketing",
+    "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+    "https://learn.microsoft.com/en-us/linkedin/marketing/getting-access",
+    "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+    "https://learn.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow",
+    "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/getting-started?view=li-lms-2026-11",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=LinkedIn%20Ads&limit=50",
+    "https://api.github.com/search/repositories?q=LinkedIn%20Ads%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:14:57+00:00"
+}

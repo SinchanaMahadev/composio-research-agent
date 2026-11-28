@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "other",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+      "quote": "When you send a request, the request must include authentication information using either of the following: Using key pair authentication Using OAuth Using a programmatic access token (PAT) Using workload identity federation"
+    },
+    "access": {
+      "url": "https://docs.snowflake.com/en/user-guide/getting-started-tutorial",
+      "quote": "If you are using a 30-day trial account , which provides free credits, you won’t incur any costs."
+    },
+    "api_type": {
+      "url": "https://docs.snowflake.com/en/developer",
+      "quote": "Using the Snowflake RESTful SQL API, you can access and update data over HTTPS and REST."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Snowflake&limit=50",
+      "quote": "Server io.github.Snowflake-Labs/mcp: MCP Server for Snowflake from Snowflake Labs"
+    }
+  },
+  "one_liner": "Snowflake is a cloud-based data platform providing SQL and REST APIs, Python/Snowpark development capabilities, and Cortex AI features to manage data and build AI applications.",
+  "blocker_note": "none",
+  "id": "67",
+  "app": "Snowflake",
+  "hint": "docs.snowflake.com",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "snowflake",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.snowflake.com/en/user-guide-getting-started",
+    "https://docs.snowflake.com/en/developer",
+    "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Snowflake&limit=50",
+    "https://api.github.com/search/repositories?q=Snowflake%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.snowflake.com/en/user-guide/getting-started-tutorial",
+    "https://docs.snowflake.com/en/developer-guide/native-apps/ui-consumer-agents-mcp",
+    "https://docs.snowflake.com/en/reference",
+    "https://docs.snowflake.com/en/developer-guide/node-js/nodejs-driver-authenticate",
+    "https://docs.snowflake.com/en/developer-guide/native-apps/app-configuration-secret-authorization"
+  ],
+  "changed": [
+    "auth_methods",
+    "access"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:06:13+00:00"
+}

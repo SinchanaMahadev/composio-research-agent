@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "unknown",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.github.com/search/repositories?q=Gumroad%20mcp%20server&sort=stars&per_page=8",
+      "quote": "unknown"
+    },
+    "access": {
+      "url": "https://api.github.com/search/repositories?q=Gumroad%20mcp%20server&sort=stars&per_page=8",
+      "quote": "unknown"
+    },
+    "api_type": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Gumroad&limit=50",
+      "quote": "Server io.github.marstudio360/gumroad-dna-mcp: The Gumroad API v2 from chat"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Gumroad&limit=50",
+      "quote": "Server io.github.marstudio360/gumroad-dna-mcp: The Gumroad API v2 from chat: products, files, sales, refunds, licenses, plus niche scans."
+    }
+  },
+  "one_liner": "Gumroad provides an API to access products, sales, subscribers, licenses, and other creator data.",
+  "blocker_note": "Community MCP servers exist, but the provided pages do not contain official API documentation or authentication details.",
+  "id": "48",
+  "app": "Gumroad",
+  "hint": "gumroad.com/api",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "gumroad",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gumroad&limit=50",
+    "https://api.github.com/search/repositories?q=Gumroad%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:21:34+00:00"
+}

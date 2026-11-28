@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "quote": "Both scopes use service user credentials ( cog_ prefix). See Authentication for setup."
+    },
+    "access": {
+      "url": "https://docs.devin.ai/get-started/devin-intro",
+      "quote": "To access Devin, sign up at app.devin.ai . Individual and Teams plans are available."
+    },
+    "api_type": {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "quote": "Learn how to programmatically interact with Devin using our REST APIs"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Devin%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository TabularisDB/tabularis (owner TabularisDB, account type Organization, 5554 stars): Open-source desktop SQL workspace with 3 built-in database drivers and 29 shipped driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.."
+    }
+  },
+  "one_liner": "Devin is an autonomous AI software engineer that can write, run and test code to help engineering teams crush their backlogs.",
+  "blocker_note": "Public API endpoints and service user authentication are available for building integrations.",
+  "id": "96",
+  "app": "Devin",
+  "hint": "docs.devin.ai (MCP)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "devin_mcp",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "access: cited page was never fetched"
+  ],
+  "pages_read": [
+    "https://docs.devin.ai",
+    "https://docs.devin.ai/work-with-devin/browser-auth",
+    "https://docs.devin.ai/enterprise/getting-started/get-started",
+    "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+    "https://docs.devin.ai/api-reference/overview",
+    "https://docs.devin.ai/product-guides/oidc",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Devin&limit=50",
+    "https://api.github.com/search/repositories?q=Devin%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:39:31+00:00"
+}

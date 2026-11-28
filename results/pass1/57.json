@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.brightdata.com/api-reference/authentication",
+      "quote": "Authenticate with Bright Data using 1 of 2 methods: API Access with an API key or Native Access with proxy username and password."
+    },
+    "access": {
+      "url": "https://docs.brightdata.com/quickstart",
+      "quote": "New accounts get 5,000 free credits every month , no credit card required"
+    },
+    "api_type": {
+      "url": "https://docs.brightdata.com/quickstart-coding-agent",
+      "quote": "The CLI prints the run’s snapshot_id first and waits up to 600 seconds ( --timeout ) for the records."
+    },
+    "mcp": {
+      "url": "https://docs.brightdata.com",
+      "quote": "Bright Data MCP Free Fastest way to start"
+    }
+  },
+  "one_liner": "Bright Data provides web data infrastructure including proxy networks, scraper APIs, and an MCP server for AI agents to extract structured data from websites.",
+  "blocker_note": "",
+  "id": "57",
+  "app": "Bright Data",
+  "hint": "brightdata.com",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "brightdata",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "mcp: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://brightdata.com",
+    "https://docs.brightdata.com",
+    "https://docs.brightdata.com/api-reference/authentication",
+    "https://docs.brightdata.com/quickstart",
+    "https://docs.brightdata.com/quickstart-coding-agent",
+    "https://docs.brightdata.com/cn/api-reference/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Bright%20Data&limit=50",
+    "https://api.github.com/search/repositories?q=Bright%20Data%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/awsdataarchitect/financial-signals-dashboard"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:25:16+00:00"
+}

@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "other",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://ahrefs.com/api",
+      "quote": "Free test queries Try API endpoints without an Enterprise plan Explore endpoints Browse all available API endpoints API keys Create and manage your API keys"
+    },
+    "access": {
+      "url": "https://ahrefs.com/api",
+      "quote": "Free test queries Try API endpoints without an Enterprise plan"
+    },
+    "api_type": {
+      "url": "https://ahrefs.com/api",
+      "quote": "REST API Research keywords, analyze backlinks, track rankings, and monitor brand visibility across traditional search and AI platforms."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Ahrefs&limit=50",
+      "quote": "Server com.ahrefs/mcp: Official Ahrefs MCP server. Access SEO data, including backlinks, keywords, and competitor research."
+    }
+  },
+  "one_liner": "Access Ahrefs marketing and search data through APIs and developer tools to build custom integrations and workflows.",
+  "blocker_note": "Ahrefs provides a REST API, official MCP support, and developer documentation with API keys.",
+  "id": "53",
+  "app": "Ahrefs",
+  "hint": "ahrefs.com/api",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "ahrefs",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://ahrefs.com/api",
+    "https://ahrefs.com/academy/api-course",
+    "https://ahrefs.com/academy/api-course/lesson-1",
+    "https://ahrefs.com/academy/api-course/lesson-2",
+    "https://ahrefs.com/academy/api-course/lesson-3",
+    "https://ahrefs.com/certification",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Ahrefs&limit=50",
+    "https://api.github.com/search/repositories?q=Ahrefs%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/ahrefs/ahrefs-mcp-server"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:23:48+00:00"
+}

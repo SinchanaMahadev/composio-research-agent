@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.slack.com/authentication",
+      "quote": "Whether you’re handling OAuth 2.0 , verifying requests , or setting up Sign in with Slack , we’ve got you covered."
+    },
+    "access": {
+      "url": "https://api.slack.com",
+      "quote": "Some AI features need a paid plan; a free Developer Program sandbox has them."
+    },
+    "api_type": {
+      "url": "https://api.slack.com",
+      "quote": "Scaffold it with the Slack CLI (slack create agent), run it locally with slack run, and walk me through trying it in my workspace."
+    },
+    "mcp": {
+      "url": "https://github.com/slackapi/slack-skills-plugin",
+      "quote": "The plugin connects your AI tool to Slack's hosted MCP server :"
+    }
+  },
+  "one_liner": "Slack provides communication and collaboration tools with built-in AI agents, workflow automation, and an official MCP server for AI integration.",
+  "blocker_note": "",
+  "id": "21",
+  "app": "Slack",
+  "hint": "slack.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "slack",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://slack.com",
+    "https://api.slack.com/authentication",
+    "https://api.slack.com",
+    "https://api.slack.com/authentication/token-types",
+    "https://slack.com/intl/en-in/pricing",
+    "https://api.slack.com/authentication/basics",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Slack&limit=50",
+    "https://api.github.com/search/repositories?q=Slack%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/slackapi/slack-skills-plugin"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:09:31+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+      "quote": "Using OAuth 2.0 is necessary for developing apps that are available in the Pipedrive Marketplace."
+    },
+    "access": {
+      "url": "https://pipedrive.com",
+      "quote": "14-day free trial, no credit card required"
+    },
+    "api_type": {
+      "url": "https://developers.pipedrive.com/tutorials/get-deals-pipedrive-api",
+      "quote": "You'll then use cURL to send a GET request to the Pipedrive API to retrieve all deals associated with your account"
+    },
+    "mcp": {
+      "url": "https://www.pipedrive.com/en/features/mcp-server",
+      "quote": "Pipedrive is an official connector in Claude and ChatGPT."
+    }
+  },
+  "one_liner": "Pipedrive is a web-based sales CRM and pipeline management software designed to help teams track deals, manage leads, and automate sales processes.",
+  "blocker_note": "Pipedrive provides both a robust public API and an official native MCP server.",
+  "id": "3",
+  "app": "Pipedrive",
+  "hint": "pipedrive.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pipedrive",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://pipedrive.com",
+    "https://developers.pipedrive.com",
+    "https://developers.pipedrive.com/docs/api/v1/Oauth",
+    "https://www.pipedrive.com/en/marketplace",
+    "https://www.pipedrive.com/en/features/mcp-server",
+    "https://developers.pipedrive.com/tutorials/get-deals-pipedrive-api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pipedrive&limit=50",
+    "https://api.github.com/search/repositories?q=Pipedrive%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:03:20+00:00"
+}

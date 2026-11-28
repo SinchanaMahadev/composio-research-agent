@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "quote": "mongodb-atlas — connects to the MongoDB-hosted Atlas MCP server over OAuth. This does not require you to run anything locally, and is the recommended way to connect to MongoDB Atlas from your AI agent"
+    },
+    "access": {
+      "url": "https://www.mongodb.com/pricing",
+      "quote": "Yes, MongoDB Atlas offers a free-forever tier, the M0. Atlas’s free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second."
+    },
+    "api_type": {
+      "url": "https://mongodb.com/docs/atlas/api",
+      "quote": "Atlas Administration API Programmatically perform administrative tasks on your Atlas cluster outside of the Atlas UI with the Atlas Administration API."
+    },
+    "mcp": {
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "quote": "mongodb-js mongodb-mcp-server"
+    }
+  },
+  "one_liner": "MongoDB Atlas is a fully-managed cloud database platform providing administrative APIs, SDKs, CLI tools, and an official Model Context Protocol (MCP) server for AI agent integration.",
+  "blocker_note": "",
+  "id": "68",
+  "app": "MongoDB Atlas",
+  "hint": "mongodb.com/docs/atlas/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "mongodb",
+    "auth_schemes": [
+      "S2S_OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://mongodb.com/docs/atlas/api",
+    "https://www.mongodb.com/pricing",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=MongoDB%20Atlas&limit=50",
+    "https://api.github.com/search/repositories?q=MongoDB%20Atlas%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/mongodb-js/mongodb-mcp-server",
+    "https://www.mongodb.com/es/products/tools/mcp-server",
+    "https://www.mongodb.com/docs/voyageai/api-reference/overview/",
+    "https://www.mongodb.com/pt-br/products/tools/mcp-server",
+    "https://www.mongodb.com/docs/api/doc/atlas-embedding-and-reranking-api/",
+    "https://www.mongodb.com/docs/voyageai/management/api-keys/"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:06:39+00:00"
+}

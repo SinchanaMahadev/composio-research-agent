@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.brex.com/docs/mcp",
+      "quote": "The Brex MCP server supports two authentication methods. OAuth (recommended)"
+    },
+    "access": {
+      "url": "https://developer.brex.com/guides/quickstart",
+      "quote": "This guide assumes you are a Brex customer with admin access to your dashboard."
+    },
+    "api_type": {
+      "url": "https://developer.brex.com",
+      "quote": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs."
+    },
+    "mcp": {
+      "url": "https://developer.brex.com/docs/mcp",
+      "quote": "The Brex MCP server lets AI assistants interact directly with your Brex account: manage expenses, look up users, check cards, review banking transactions, track bills, and more through natural language."
+    }
+  },
+  "one_liner": "Brex is a fully unified spend platform offering global corporate cards, expense management, reimbursements, travel, and financial APIs.",
+  "blocker_note": "none",
+  "id": "88",
+  "app": "Brex",
+  "hint": "developer.brex.com",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "brex",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.brex.com",
+    "https://developer.brex.com/guides/quickstart",
+    "https://developer.brex.com/docs/mcp",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Brex&limit=50",
+    "https://api.github.com/search/repositories?q=Brex%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.brex.com/docs/authentication/",
+    "https://developer.brex.com/docs/zapier",
+    "https://developer.brex.com/docs/zapier_examples",
+    "https://developer.brex.com/guides/api-launch-stages"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:18:54+00:00"
+}

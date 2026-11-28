@@ -1,0 +1,70 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.datadoghq.com/api",
+      "quote": "Authenticate to the API with an API key using the header DD-API-KEY ."
+    },
+    "access": {
+      "url": "https://www.datadoghq.com/product/ai/mcp-server/",
+      "quote": "Start Free Trial"
+    },
+    "api_type": {
+      "url": "https://docs.datadoghq.com/api",
+      "quote": "The Datadog API is an HTTP REST API."
+    },
+    "mcp": {
+      "url": "https://github.com/datadog-labs/mcp-server",
+      "quote": "Official Datadog MCP Server"
+    }
+  },
+  "one_liner": "Datadog is an integrated monitoring and security platform providing an HTTP REST API and official MCP server for real-time observability data.",
+  "blocker_note": "",
+  "id": "69",
+  "app": "Datadog",
+  "hint": "docs.datadoghq.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "datadog",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY",
+      "BEARER_TOKEN"
+    ]
+  },
+  "problems": [
+    "access: quote too short to prove anything",
+    "mcp: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://docs.datadoghq.com/api",
+    "https://www.datadoghq.com/product/ai/mcp-server/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Datadog&limit=50",
+    "https://api.github.com/search/repositories?q=Datadog%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/datadog-labs/mcp-server",
+    "https://docs.datadoghq.com/getting_started/site/",
+    "https://docs.datadoghq.com/api/latest/authn-mappings/",
+    "https://docs.datadoghq.com/getting_started/application/",
+    "https://docs.datadoghq.com/api/latest/",
+    "https://docs.datadoghq.com/api/latest/cloud-authentication/"
+  ],
+  "changed": [
+    "access"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:06:56+00:00"
+}

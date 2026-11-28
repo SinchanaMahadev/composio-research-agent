@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "needs_outreach",
+  "blocker": "other",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.github.com/search/repositories?q=PitchBook%20mcp%20server&sort=stars&per_page=8",
+      "quote": "IBsuite — Investment Banking Excel MCP server (Model Context Protocol) for AI agents"
+    },
+    "access": {
+      "url": "https://api.github.com/search/repositories?q=PitchBook%20mcp%20server&sort=stars&per_page=8",
+      "quote": "IBsuite — Investment Banking Excel MCP server (Model Context Protocol) for AI agents"
+    },
+    "api_type": {
+      "url": "https://api.github.com/search/repositories?q=PitchBook%20mcp%20server&sort=stars&per_page=8",
+      "quote": "IBsuite — Investment Banking Excel MCP server (Model Context Protocol) for AI agents"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=PitchBook%20mcp%20server&sort=stars&per_page=8",
+      "quote": "IBsuite — Investment Banking Excel MCP server (Model Context Protocol) for AI agents"
+    }
+  },
+  "one_liner": "PitchBook provides a research API for financial and market data, while related ecosystem projects integrate Excel models for AI agents.",
+  "blocker_note": "The provided pages do not contain API documentation, authentication details, or access methods for the PitchBook research API.",
+  "id": "90",
+  "app": "PitchBook",
+  "hint": "pitchbook.com (research API)",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pitchbook",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=PitchBook&limit=50",
+    "https://api.github.com/search/repositories?q=PitchBook%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:36:50+00:00"
+}

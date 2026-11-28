@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://fathom.video",
+      "quote": "Build with the Fathom API New Programmatic access to your meeting data for custom workflows and integrations."
+    },
+    "access": {
+      "url": "https://fathom.video/pricing",
+      "quote": "Public API Build custom integrations and workflows. See more at developers.fathom.ai"
+    },
+    "api_type": {
+      "url": "https://fathom.video",
+      "quote": "Build with the Fathom API New Programmatic access to your meeting data for custom workflows and integrations."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Fathom&limit=50",
+      "quote": "Server ai.fathom.api/mcp: Give your AI assistant real meeting context via Fathom so every output grounded in your work"
+    }
+  },
+  "one_liner": "Fathom is an AI meeting assistant that records, transcribes, and summarizes video calls across platforms like Zoom, Google Meet, and Microsoft Teams.",
+  "blocker_note": "Fathom offers an official MCP server and public API, enabling AI agents to connect directly to meeting transcripts and summaries.",
+  "id": "93",
+  "app": "Fathom",
+  "hint": "fathom.video",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "fathom",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://fathom.video",
+    "https://fathom.video/pricing",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Fathom&limit=50",
+    "https://api.github.com/search/repositories?q=Fathom%20mcp%20server&sort=stars&per_page=8",
+    "https://fathom.video/pricing?plan=teams",
+    "https://github.com/fathom-video"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:20:59+00:00"
+}

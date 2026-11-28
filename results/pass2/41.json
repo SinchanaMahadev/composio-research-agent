@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "graphql"
+  ],
+  "api_breadth": "broad",
+  "mcp": "none_found",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://shopify.dev/docs/apps/auth",
+      "quote": "Shopify supports three, and which one applies depends on where your app runs and whose stores it acts on: Token exchange, for apps that run inside the Shopify admin. Your app exchanges an ID token for an access token without redirecting the merchant. Authorization code grant, for apps that run outside the Shopify admin."
+    },
+    "access": {
+      "url": "https://shopify.dev",
+      "quote": "Whether you're just getting started, deep in the development process, or ready to distribute and monetize your work, Shopify's docs, dev tools and frameworks make building easy and efficient."
+    },
+    "api_type": {
+      "url": "https://shopify.dev/docs/apps/auth",
+      "quote": "Shopify apps call the GraphQL Admin API to read and write store data on behalf of merchants."
+    },
+    "mcp": {
+      "url": "https://shopify.dev/docs/api/shopify-mcp",
+      "quote": "Shopify MCP isn't publicly available yet. This page shows where its documentation will live."
+    }
+  },
+  "one_liner": "Shopify provides developer tools, APIs, and AI toolkits to build apps, storefronts, and agentic shopping experiences.",
+  "blocker_note": "none",
+  "id": "41",
+  "app": "Shopify",
+  "hint": "shopify.dev",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "shopify",
+    "auth_schemes": [
+      "OAUTH2",
+      "S2S_OAUTH2"
+    ]
+  },
+  "problems": [
+    "mcp: absence needs a human check; MCP is mentioned on https://shopify.dev"
+  ],
+  "pages_read": [
+    "https://shopify.dev",
+    "https://shopify.dev/docs/apps/auth",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Shopify&limit=50",
+    "https://api.github.com/search/repositories?q=Shopify%20mcp%20server&sort=stars&per_page=8",
+    "https://shopify.dev/docs/api",
+    "https://shopify.dev/docs/api/usage/authentication",
+    "https://shopify.dev/docs/api/customer-authentication/multipass",
+    "https://shopify.dev/docs/api/shopify-mcp",
+    "https://shopify.dev/docs/api/web-mcp"
+  ],
+  "changed": [
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:57:37+00:00"
+}

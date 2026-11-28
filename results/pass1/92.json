@@ -1,0 +1,56 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "narrow",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://help.otter.ai/hc/en-us/articles/27616131311127-Connect-Otter-to-Zapier",
+      "quote": "If you have already created an API key, skip to step 6"
+    },
+    "access": {
+      "url": "https://help.otter.ai/hc/en-us/articles/27616131311127-Connect-Otter-to-Zapier",
+      "quote": "Plan : This feature is available for all Pro, Business, and Enterprise accounts."
+    },
+    "api_type": {
+      "url": "https://api.github.com/search/repositories?q=Otter%20AI%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository bcharleson/otter-cli (owner bcharleson, account type User, 1 stars): Agent-native CLI + MCP server for the Otter.ai API"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Otter%20AI%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository StanAngeloff/otter-mcp (owner StanAngeloff, account type User, 1 stars): Unofficial Otter.ai MCP server — list conversations, search, and export transcripts."
+    }
+  },
+  "one_liner": "Otter.ai provides an AI meeting assistant that records, transcribes, and summarizes meetings with support for integrations like Zapier.",
+  "blocker_note": "API access (developer tab for generating API keys) requires a paid subscription (Pro, Business, or Enterprise).",
+  "id": "92",
+  "app": "Otter AI",
+  "hint": "help.otter.ai (MCP server)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "otter_ai_mcp",
+    "auth_schemes": [
+      "DCR_OAUTH"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://help.otter.ai",
+    "https://help.otter.ai/hc/en-us/categories/360002285334-Getting-started",
+    "https://help.otter.ai/hc/en-us/articles/27616131311127-Connect-Otter-to-Zapier",
+    "https://help.otter.ai/hc/en-us/articles/360049722894-Otter-Quick-Start-Guide",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Otter%20AI&limit=50",
+    "https://api.github.com/search/repositories?q=Otter%20AI%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:38:08+00:00"
+}

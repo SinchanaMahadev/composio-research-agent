@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+      "quote": "HubSpot also provides local authentication tooling via the HubSpot CLI."
+    },
+    "access": {
+      "url": "https://developers.hubspot.com",
+      "quote": "Create developer account with a HubSpot Developer account"
+    },
+    "api_type": {
+      "url": "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+      "quote": "Service keys provide a way to query HubSpot’s REST APIs directly without having to use the CLI"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=HubSpot%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository HubSpot/mcp-server (owner HubSpot, account type Organization, 6 stars): MCP Server for HubSpot."
+    }
+  },
+  "one_liner": "HubSpot is an AI-powered customer platform offering CRM, marketing, sales, and service tools with official Model Context Protocol (MCP) servers.",
+  "blocker_note": "HubSpot provides free developer account creation, extensive REST APIs, and official Model Context Protocol (MCP) servers.",
+  "id": "2",
+  "app": "HubSpot",
+  "hint": "hubspot.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "hubspot",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.hubspot.com",
+    "https://developers.hubspot.com/ai-tools/mcp",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=HubSpot&limit=50",
+    "https://api.github.com/search/repositories?q=HubSpot%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.hubspot.com",
+    "https://developers.hubspot.com/developer-content-sign-up",
+    "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+    "https://developers.hubspot.com/docs/developer-tooling/overview",
+    "https://developers.hubspot.com/docs/getting-started/introduction"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:41:58+00:00"
+}

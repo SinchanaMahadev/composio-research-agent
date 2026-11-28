@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "other",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.bigcommerce.com",
+      "quote": "Copy and paste your store_hash and access_token into the form, then click Send ."
+    },
+    "access": {
+      "url": "https://developer.bigcommerce.com",
+      "quote": "Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data."
+    },
+    "api_type": {
+      "url": "https://developer.bigcommerce.com",
+      "quote": "Use REST and GraphQL APIs to manage products, orders, customers, and store settings programmatically."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=BigCommerce&limit=50",
+      "quote": "Server io.github.mrfentmen/bigcommerce-mcp: MCP server for BigCommerce: products, orders. Needs store API credentials."
+    }
+  },
+  "one_liner": "BigCommerce provides robust REST and GraphQL APIs and developer tools that empower you to build, customize, and scale ecommerce apps, stores, and headless solutions.",
+  "blocker_note": "APIs and documentation MCP servers are publicly available with self-serve sandbox creation.",
+  "id": "43",
+  "app": "BigCommerce",
+  "hint": "developer.bigcommerce.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "bigcommerce",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://developer.bigcommerce.com",
+    "https://developer.bigcommerce.com/developer/docs/storefront/guides/customer-authentication/customer-login",
+    "https://developer.bigcommerce.com/developer/docs/ai-agent-setup",
+    "https://developer.bigcommerce.com/developer/api-reference/about-our-apis",
+    "https://developer.bigcommerce.com/developer/docs/storefront/guides/customer-authentication/current-customer",
+    "https://developer.bigcommerce.com/developer/docs/storefront/getting-started",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=BigCommerce&limit=50",
+    "https://api.github.com/search/repositories?q=BigCommerce%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:19:51+00:00"
+}

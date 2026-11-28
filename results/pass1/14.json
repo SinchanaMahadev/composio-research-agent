@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "none_found",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://dev.frontapp.com/docs/authentication",
+      "quote": "The Core API uses Bearer tokens to authenticate its user. You MUST send the token for each request in the Authorization header."
+    },
+    "access": {
+      "url": "https://front.com/pricing",
+      "quote": "API Rate Limit Increase Increase your Core API rate limit to support the most complex workflows $200 per 100 API requests/min per month Available on all plans"
+    },
+    "api_type": {
+      "url": "https://front.com/product/integrations-api",
+      "quote": "Through our flexible, robust REST API and 160+ integrations, Front connects your CRM (including Salesforce), core apps, and external systems directly to customer conversations."
+    },
+    "mcp": {
+      "url": "https://front.com/pricing",
+      "quote": "MCP server Connect AI tools to Front so they can securely access your conversations and data"
+    }
+  },
+  "one_liner": "Front is a customer service platform powered by AI that brings teams and AI agents together to manage customer communication across multiple channels.",
+  "blocker_note": "none",
+  "id": "14",
+  "app": "Front",
+  "hint": "front.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "front",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: no answer found",
+    "mcp: absence needs a human check; MCP is mentioned on https://dev.frontapp.com/docs/authentication",
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://front.com",
+    "https://dev.frontapp.com/docs/authentication",
+    "https://front.com/pricing",
+    "https://front.com/product/integrations-api",
+    "https://help.front.com/en/articles/2077-where-can-i-find-my-api-token",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Front&limit=50",
+    "https://api.github.com/search/repositories?q=Front%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/agentfront/frontmcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:07:01+00:00"
+}

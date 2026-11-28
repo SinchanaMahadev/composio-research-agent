@@ -1,0 +1,68 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://higgsfield.ai/cli",
+      "quote": "2. Authenticate: run `higgsfield auth login` and complete the sign-in in the browser it opens."
+    },
+    "access": {
+      "url": "https://higgsfield.ai/pricing.md",
+      "quote": "| Free | 0 | Free | Free |"
+    },
+    "api_type": {
+      "url": "https://higgsfield.ai/higgsfield-api",
+      "quote": "const res = await fetch"
+    },
+    "mcp": {
+      "url": "https://higgsfield.ai/cli",
+      "quote": "Higgsfield uses MCP (Model Context Protocol), an open standard that gives AI agents access to external tools."
+    }
+  },
+  "one_liner": "Higgsfield provides a CLI, API, and Model Context Protocol (MCP) server enabling AI agents to generate images and videos.",
+  "blocker_note": "Can be built now using the free tier and official MCP/CLI tools.",
+  "id": "97",
+  "app": "higgsfield",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "higgsfield",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "access: quote too short to prove anything",
+    "api_type: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://higgsfield.ai/cli",
+    "https://higgsfield.ai/pricing.md",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=higgsfield&limit=50",
+    "https://api.github.com/search/repositories?q=higgsfield%20mcp%20server&sort=stars&per_page=8",
+    "https://higgsfield.ai/mcp/katana",
+    "https://higgsfield.ai/higgsfield-api",
+    "https://higgsfield.ai/mcp/monster",
+    "https://higgsfield.ai/ja/pricing",
+    "https://higgsfield.ai/de/pricing"
+  ],
+  "changed": [
+    "auth_methods",
+    "api_type",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:22:22+00:00"
+}

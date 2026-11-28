@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.copper.com/introduction/authentication.html",
+      "quote": "There are two ways to access the Copper Developer API: API keys and OAuth2.0 ."
+    },
+    "access": {
+      "url": "https://copper.com/pricing",
+      "quote": "Every plan starts with a 14-day free trial, and no credit card is required."
+    },
+    "api_type": {
+      "url": "https://developer.copper.com/",
+      "quote": "The Copper Developer API (\"Dev API\") provides a RESTful interface with JSON-formatted responses to access most Copper resources."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Copper&limit=50",
+      "quote": "Server dev.cotlet/copper-crm: Leads, deals, tasks and activities in your Copper CRM, for AI agents."
+    }
+  },
+  "one_liner": "Copper is a CRM software built to work inside Google Workspace for managing relationships, deals, and projects.",
+  "blocker_note": "",
+  "id": "9",
+  "app": "Copper",
+  "hint": "copper.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "copper",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "access: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://copper.com",
+    "https://developer.copper.com",
+    "https://developer.copper.com/introduction/authentication.html",
+    "https://developer.copper.com/introduction/oauth/index.html",
+    "https://copper.com/pricing",
+    "https://developer.copper.com/introduction/oauth/quickstart.html",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Copper&limit=50",
+    "https://api.github.com/search/repositories?q=Copper%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:05:06+00:00"
+}

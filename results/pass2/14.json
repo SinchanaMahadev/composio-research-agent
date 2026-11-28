@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "none_found",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://dev.frontapp.com/docs/authentication",
+      "quote": "There are two ways to get a Bearer token — through API tokens in your settings or through an OAuth implementation ."
+    },
+    "access": {
+      "url": "https://front.com/pricing",
+      "quote": "Our free 14-day trial offers all the features available in your Professional plan. You can get started without a credit card and can upgrade at any time during your trial."
+    },
+    "api_type": {
+      "url": "https://front.com/product/integrations-api",
+      "quote": "Through our flexible, robust REST API and 160+ integrations, Front connects your CRM"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Front&limit=50",
+      "quote": "Official MCP Registry search for Front: 50 matching servers."
+    }
+  },
+  "one_liner": "Front is a customer service platform powered by AI that brings teams and AI agents together to manage customer communication across multiple channels.",
+  "blocker_note": "none",
+  "id": "14",
+  "app": "Front",
+  "hint": "front.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "front",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: quote not found on cited page",
+    "mcp: absence needs a human check; MCP is mentioned on https://dev.frontapp.com/docs/authentication"
+  ],
+  "pages_read": [
+    "https://dev.frontapp.com/docs/authentication",
+    "https://front.com/pricing",
+    "https://front.com/product/integrations-api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Front&limit=50",
+    "https://api.github.com/search/repositories?q=Front%20mcp%20server&sort=stars&per_page=8",
+    "https://help.front.com/en/articles/2115-front-pricing-and-plans",
+    "https://github.com/search?q=org%3Afrontapp+mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "access"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:45:56+00:00"
+}

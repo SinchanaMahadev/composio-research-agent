@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "quote": "Zendesk supports using OAuth access tokens to authenticate API requests."
+    },
+    "access": {
+      "url": "https://developer.zendesk.com/api-reference/introduction/plan/",
+      "quote": "In most cases, Zendesk APIs align with the plan availability of the corresponding feature in the product UI."
+    },
+    "api_type": {
+      "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "quote": "curl https://obscura.zendesk.com/api/v2/users.json \\\n-H \"Authorization: Bearer gErypPlm4dOVgGRvA1ZzMH5MQ3nLo8bo\""
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Zendesk&limit=50",
+      "quote": "Server com.swifteq/zendesk-mcp-server: Connect Claude, ChatGPT or any AI assistant to Zendesk tickets, CSAT, macros and Help Center."
+    }
+  },
+  "one_liner": "Zendesk is an AI-powered customer and employee service platform offering tools for ticketing, messaging, knowledge base, and voice.",
+  "blocker_note": "Zendesk provides comprehensive REST APIs supporting OAuth and API tokens, and community-built MCP servers exist.",
+  "id": "11",
+  "app": "Zendesk",
+  "hint": "zendesk.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "zendesk",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://zendesk.com",
+    "https://developers.zendesk.com",
+    "https://developer.zendesk.com/documentation/authentication/",
+    "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "https://developer.zendesk.com/api-reference/",
+    "https://developer.zendesk.com/api-reference/introduction/plan/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Zendesk&limit=50",
+    "https://api.github.com/search/repositories?q=Zendesk%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:05:51+00:00"
+}

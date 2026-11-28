@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "access": {
+      "url": "https://twenty.com",
+      "quote": "Self-hosting the open source core is free."
+    },
+    "mcp": {
+      "url": "https://twenty.com",
+      "quote": "Every Cloud workspace ships with a native MCP server."
+    }
+  },
+  "one_liner": "Twenty is an open-source CRM platform providing technical teams with building blocks and extensible toolkits for custom CRM development.",
+  "blocker_note": "Twenty offers a native MCP server, open-source core, self-hosting options, and a TypeScript SDK making it readily buildable for AI agents.",
+  "id": "5",
+  "app": "Twenty",
+  "hint": "twenty.com (open-source CRM)",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "twenty",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: cited page was never fetched",
+    "api_type: cited page was never fetched"
+  ],
+  "pages_read": [
+    "https://twenty.com",
+    "https://docs.twenty.com",
+    "https://docs.twenty.com/ui/tokens",
+    "https://docs.twenty.com/developers/introduction",
+    "https://docs.twenty.com/ar/ui/tokens",
+    "https://docs.twenty.com/ui/getting-started",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Twenty&limit=50",
+    "https://api.github.com/search/repositories?q=Twenty%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:03:42+00:00"
+}

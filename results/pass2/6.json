@@ -1,0 +1,63 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.podio.com/index/api",
+      "quote": "OAuth2 is used for authorization and authentication."
+    },
+    "access": {
+      "url": "https://developers.podio.com/api-key",
+      "quote": "You just have to sign in or sign up with Podio, and go to the API key tab in your settings."
+    },
+    "api_type": {
+      "url": "https://developers.podio.com/index/api",
+      "quote": "The API is available at https://api.podio.com . It is RESTful and uses json as the exchange format."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Podio%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository Vuxified/podio-mcp-server (owner Vuxified, account type User, 0 stars): MCP server for the Podio API: items, search, comments, webhooks, files."
+    }
+  },
+  "one_liner": "Podio is a work management platform that provides a complete programmable REST API for building integrations and custom applications.",
+  "blocker_note": "API access is available self-serve, but only community MCP servers exist.",
+  "id": "6",
+  "app": "Podio",
+  "hint": "podio.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "podio",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.podio.com/api-key",
+    "https://developers.podio.com/index/api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Podio&limit=50",
+    "https://api.github.com/search/repositories?q=Podio%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.podio.com",
+    "https://developer.podio.com",
+    "https://developers.podio.com/doc",
+    "https://developers.podio.com/doc/items",
+    "https://developers.podio.com/doc/oauth-authorization"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:43:22+00:00"
+}

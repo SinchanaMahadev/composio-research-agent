@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.systeme.io",
+      "quote": "To authenticate with the Systeme.io Public API, your only option right now is to attach your API key to the X-API-Key header of each request."
+    },
+    "access": {
+      "url": "https://developer.systeme.io",
+      "quote": "Simply navigate to the profile settings within your Systeme.io dashboard, and generate a new key under the \"Public API keys\" section."
+    },
+    "api_type": {
+      "url": "https://developer.systeme.io",
+      "quote": "Adhering to RESTful conventions, our API ensures an intuitive and consistent interaction pattern for all users."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=systeme.io%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository snzeeee/mcp-server-systemeio (owner snzeeee, account type User, 3 stars): MCP Server for Systeme.io — manage contacts, tags, courses, and subscriptions through Claude."
+    }
+  },
+  "one_liner": "Systeme.io is an all-in-one marketing platform that combines sales funnels, email marketing, online courses, and automation.",
+  "blocker_note": "Public REST API and self-serve API keys are available for free accounts, and community MCP servers exist.",
+  "id": "37",
+  "app": "systeme.io",
+  "hint": "systeme.io (funnel builder)",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.systeme.io",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=systeme.io&limit=50",
+    "https://api.github.com/search/repositories?q=systeme.io%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.systeme.io/reference",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_id_get",
+    "https://developer.systeme.io/reference/api_automationrules_get_collection",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_id_delete",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_id_patch"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:55:11+00:00"
+}

@@ -66,6 +66,7 @@ def md(text):
     out, items = [], []
     flush = lambda: (out.append("<ul>" + "".join(items) + "</ul>"), items.clear()) if items else None
     inline = lambda s: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", e(s))
+    text = re.sub(r"\n[ \t]+(?=\S)", " ", text)      # an indented line continues the line above
     for line in text.splitlines():
         s = line.strip()
         if s.startswith(("- ", "* ")):
@@ -372,6 +373,8 @@ def main():
     run = (f"{link(repo, 'Source code and README')} · {link(repo.rstrip('/') + '/actions', 'Run the agent (GitHub Actions)')} · "
            if repo else "")
     verified = sum(r["stage"] != "pass1" for r in rows)
+    passes_text = ("the skeptical and recovery passes" if any(r["stage"] == "pass3" for r in rows)
+                   else "a second, skeptical pass")
     models = ", ".join(sorted({r.get("model", "unrecorded") for r in rows})) or "none yet"
     done = {r["id"] for r in rows}
     missing = [a["app"] for a in load_apps() if a["id"] not in done]
@@ -387,7 +390,7 @@ def main():
 <small>Case study · App research agent</small>
 <h1>Can these 100 apps become agent toolkits?</h1>
 <p class="lead">An AI agent researched {s['n']} of 100 apps: auth, self-serve vs gated access, API surface, MCP and
-buildability, each key answer backed by a quote from a real page. {verified} also went through the skeptical and recovery passes.
+buildability, each key answer backed by a quote from a real page. {verified} also went through {passes_text}.
 Code checks every quote; a human checks a sample.</p>
 <nav>{run}<a href="data.json">data.json (for agents)</a> · <a href="#patterns">Patterns</a> · <a href="#agent">Agent</a> ·
 <a href="#verification">Verification</a> · <a href="#results">All results</a></nav>{gap}

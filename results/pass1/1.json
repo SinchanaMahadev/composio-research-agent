@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+      "quote": "Both external client apps and connected apps request access to REST API resources on behalf of the client application."
+    },
+    "access": {
+      "url": "https://www.salesforce.com",
+      "quote": "Developer Edition Build enterprise-quality apps fast and get hands-on with Agentforce and Data Cloud."
+    },
+    "api_type": {
+      "url": "https://github.com/salesforcecli/mcp",
+      "quote": "The Salesforce DX local MCP server ( @salesforce/mcp ) reaches end of life on November 2nd, 2026."
+    },
+    "mcp": {
+      "url": "https://github.com/salesforcecli/mcp",
+      "quote": "Repository salesforcecli/mcp (owner salesforcecli, account type Organization, 493 stars): MCP Server for interacting with Salesforce instances."
+    }
+  },
+  "one_liner": "Salesforce is an AI CRM platform offering comprehensive sales, service, and marketing solutions integrated with AI agents and developer toolsets.",
+  "blocker_note": "",
+  "id": "1",
+  "app": "Salesforce",
+  "hint": "salesforce.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "salesforce",
+    "auth_schemes": [
+      "OAUTH2",
+      "S2S_OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: cited page was never fetched",
+    "mcp: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://salesforce.com",
+    "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+    "https://www.salesforce.com/in/agentforce/pricing/",
+    "https://developer.salesforce.com/blogs",
+    "https://www.salesforce.com/in/sales/pricing/",
+    "https://www.salesforce.com/in/service/pricing/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Salesforce&limit=50",
+    "https://api.github.com/search/repositories?q=Salesforce%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/salesforcecli/mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:02:10+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "other",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.vonage.com/en/verify/concepts/authentication",
+      "quote": "Verify API supports two types of authentication: Basic Authentication JWT"
+    },
+    "access": {
+      "url": "https://developer.vonage.com/voice/voice-api/getting-started?source=voice",
+      "quote": "To work with our APIs, you will need to sign up for an account ."
+    },
+    "api_type": {
+      "url": "https://developer.vonage.com/voice/voice-api/getting-started?source=voice",
+      "quote": "To place an outbound call, you make a POST request to https://api.nexmo.com/v1/calls ."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Vonage&limit=50",
+      "quote": "Server io.github.Vonage/vonage-documentation-mcp: MCP server for Vonage API documentation, code snippets, tutorials, and troubleshooting."
+    }
+  },
+  "one_liner": "Vonage provides communication and network APIs including voice, video, messaging, and authentication capabilities.",
+  "blocker_note": "none",
+  "id": "30",
+  "app": "Vonage",
+  "hint": "developer.vonage.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.vonage.com/voice/voice-api/getting-started?source=voice",
+    "https://developer.vonage.com/en/verify/concepts/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Vonage&limit=50",
+    "https://api.github.com/search/repositories?q=Vonage%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.vonage.com/en/getting-started-network/what-are-network-apis",
+    "https://developer.vonage.com/en/mcp-server/technical-details",
+    "https://developer.vonage.com/api/video",
+    "https://developer.vonage.com/en/verify/concepts/silent-authentication",
+    "https://developer.vonage.com/en/getting-started/concepts/authentication"
+  ],
+  "changed": [
+    "auth_methods",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:52:05+00:00"
+}

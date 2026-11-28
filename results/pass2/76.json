@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.monday.com/apps/docs/authorization-url",
+      "quote": "return res.redirect('https://auth.monday.com/oauth2/authorize?' + querystring.stringify({ client_id: process.env.CLIENT_ID, state: token }) );"
+    },
+    "access": {
+      "url": "https://developer.monday.com/apps/docs/quickstart-view",
+      "quote": "A monday.com account. If you don't have one, sign up for a free developer account here ."
+    },
+    "api_type": {
+      "url": "https://developer.monday.com/api-reference/docs/basics",
+      "quote": "The monday GraphQL API is part of the monday apps framework ."
+    },
+    "mcp": {
+      "url": "https://developer.monday.com/apps/docs/mcp-servers",
+      "quote": "monday.com provides two MCP servers: monday apps MCP Build, configure, and deploy monday apps through your preferred AI assistant monday platform MCP Manage boards, items, and workflows with AI"
+    }
+  },
+  "one_liner": "Monday.com is a work OS and AI work platform providing APIs and MCP servers to connect enterprise data and build workflows or AI agents.",
+  "blocker_note": "",
+  "id": "76",
+  "app": "Monday.com",
+  "hint": "developer.monday.com",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "monday",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.monday.com/apps/docs/authorization-url",
+    "https://developer.monday.com/apps/docs/quickstart-view",
+    "https://developer.monday.com/apps/docs/mcp-servers",
+    "https://developer.monday.com/api-reference/docs/basics",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Monday.com&limit=50",
+    "https://api.github.com/search/repositories?q=Monday.com%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.monday.com/apps/docs/plans-and-pricing",
+    "https://developer.monday.com/apps/docs/monday-apps-mcp",
+    "https://developer.monday.com/api-reference/reference/webhooks",
+    "https://developer.monday.com/api-reference/docs/authentication",
+    "https://developer.monday.com/apps/docs/integration-authorization"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:09:08+00:00"
+}

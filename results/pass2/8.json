@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.close.com/api/overview/api-key-authentication",
+      "quote": "Authentication with API keys How to authenticate Close API requests using API keys with HTTP Basic Auth."
+    },
+    "access": {
+      "url": "https://developer.close.com/integrations",
+      "quote": "Not a Close user — Integration partners who don’t use Close in their own sales process can request a free Dev organization"
+    },
+    "api_type": {
+      "url": "https://developer.close.com",
+      "quote": "REST API Reference Full endpoint docs with schemas, examples, and an interactive API explorer."
+    },
+    "mcp": {
+      "url": "https://developer.close.com",
+      "quote": "MCP Server Model Context Protocol for AI agents."
+    }
+  },
+  "one_liner": "Close is a sales CRM built for teams that sell with calling, email, SMS, pipeline management, reporting, and an AI sales agent.",
+  "blocker_note": "",
+  "id": "8",
+  "app": "Close",
+  "hint": "close.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "close",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.close.com",
+    "https://developer.close.com/api/overview/api-key-authentication",
+    "https://developer.close.com/integrations",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Close&limit=50",
+    "https://api.github.com/search/repositories?q=Close%20mcp%20server&sort=stars&per_page=8",
+    "https://close.com/pricing",
+    "https://developer.close.com/mcp/tools",
+    "https://developer.close.com/api/overview",
+    "https://developer.close.com/integrations/create-an-oauth-app",
+    "https://developer.close.com/api/overview/oauth-authentication"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:43:55+00:00"
+}

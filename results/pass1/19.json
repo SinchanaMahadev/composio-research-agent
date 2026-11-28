@@ -1,0 +1,48 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {},
+  "one_liner": "Gorgias is a conversational AI platform and helpdesk built for ecommerce customer support.",
+  "blocker_note": "Gorgias provides a broad REST API with public documentation, API keys for private apps, and existing community MCP servers.",
+  "id": "19",
+  "app": "Gorgias",
+  "hint": "gorgias.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "gorgias",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: cited page was never fetched",
+    "access: cited page was never fetched",
+    "api_type: cited page was never fetched",
+    "mcp: cited page was never fetched"
+  ],
+  "pages_read": [
+    "https://gorgias.com",
+    "https://developers.gorgias.com",
+    "https://docs.gorgias.com/en-US/add-two-factor-authentication-(2fa)-to-your-gorgias-account-2559246",
+    "https://developers.gorgias.com/docs",
+    "https://docs.gorgias.com/en-US/explore-gorgias-mcp-tools-9131180",
+    "https://developers.gorgias.com/reference/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gorgias&limit=50",
+    "https://api.github.com/search/repositories?q=Gorgias%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:08:47+00:00"
+}

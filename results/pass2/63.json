@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.netlify.com/api",
+      "quote": "Netlify uses OAuth2 for authentication. All requests must use HTTPS. To generate a personal access token"
+    },
+    "access": {
+      "url": "https://docs.netlify.com/api",
+      "quote": "Get started with the Netlify API"
+    },
+    "api_type": {
+      "url": "https://docs.netlify.com/api",
+      "quote": "Use the Netlify REST API to manage atomic deploys of your sites and apps"
+    },
+    "mcp": {
+      "url": "https://github.com/netlify/netlify-mcp",
+      "quote": "Repository netlify/netlify-mcp (owner netlify, account type Organization, 75 stars): Netlify's Official MCP server."
+    }
+  },
+  "one_liner": "Netlify provides a cloud platform and REST API for managing atomic web deployments, serverless functions, form submissions, and environment configuration.",
+  "blocker_note": "Netlify provides a public REST API, personal access tokens, OAuth2, and an official MCP server (@netlify/mcp) that can be used freely.",
+  "id": "63",
+  "app": "Netlify",
+  "hint": "docs.netlify.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "netlify_mcp",
+    "auth_schemes": [
+      "DCR_OAUTH"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote not found on cited page",
+    "mcp: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://docs.netlify.com/api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Netlify&limit=50",
+    "https://api.github.com/search/repositories?q=Netlify%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/netlify/netlify-mcp",
+    "https://docs.netlify.com/start/new-netlify-experience/quickstart/",
+    "https://docs.netlify.com/build/frameworks/frameworks-api",
+    "https://docs.netlify.com/start/quickstarts/deploy-from-repository/",
+    "https://docs.netlify.com/resources/troubleshooting/error-reference",
+    "https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:04:50+00:00"
+}

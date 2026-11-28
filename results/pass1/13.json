@@ -1,0 +1,58 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://support.freshdesk.com/en/support/solutions/articles/215517-how-to-find-your-api-key",
+      "quote": "Copy-paste this as required to authenticate third-party solutions."
+    },
+    "access": {
+      "url": "https://developers.freshdesk.com/api/",
+      "quote": "The number of API calls per minute is based on your plan."
+    },
+    "api_type": {
+      "url": "https://developers.freshdesk.com/api/",
+      "quote": "Freshdesk's APIs belong to the Representational State Transfer (REST) category."
+    },
+    "mcp": {
+      "url": "https://support.freshdesk.com/support/solutions/articles/50000014407-mcp-integration-frequently-asked-questions-faq-",
+      "quote": "The Model Context Protocol (MCP) is an open standard that enables AI assistants, such as Claude and Microsoft Copilot, to connect directly to Freshdesk."
+    }
+  },
+  "one_liner": "Freshdesk is a cloud-based customer support platform that provides ticketing, multichannel communication, self-service, and AI capabilities.",
+  "blocker_note": "none",
+  "id": "13",
+  "app": "Freshdesk",
+  "hint": "freshdesk.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "freshdesk",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://freshdesk.com",
+    "https://developers.freshdesk.com",
+    "https://support.freshdesk.com/en/support/solutions/articles/215517-how-to-find-your-api-key",
+    "https://developers.freshdesk.com/v2/docs/quick-start/",
+    "https://developers.freshdesk.com/api/",
+    "https://support.freshdesk.com/support/solutions/articles/50000014407-mcp-integration-frequently-asked-questions-faq-",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Freshdesk&limit=50",
+    "https://api.github.com/search/repositories?q=Freshdesk%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:06:39+00:00"
+}

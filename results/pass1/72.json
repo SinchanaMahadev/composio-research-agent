@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://airtable.com/developers/agents/mcp/getting-started",
+      "quote": "Our MCP server supports two authentication methods: OAuth (recommended for end-user connections) and Personal Access Tokens (PATs"
+    },
+    "access": {
+      "url": "https://airtable.com/developers/agents/mcp/getting-started",
+      "quote": "The server is available to all users on all plans."
+    },
+    "api_type": {
+      "url": "https://airtable.com/developers",
+      "quote": "Install via npm. npm install -g @airtable/mcp-cli"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Airtable&limit=50",
+      "quote": "Server com.airtable/mcp: Official Airtable MCP server — database and operations layer for agents."
+    }
+  },
+  "one_liner": "Airtable provides a structured data layer and official MCP server enabling AI agents to query bases, modify schemas, and manage records.",
+  "blocker_note": "none",
+  "id": "72",
+  "app": "Airtable",
+  "hint": "airtable.com/developers",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "airtable",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://airtable.com/developers",
+    "https://airtable.com/developers/agents/intro/quickstart",
+    "https://airtable.com/developers/agents/mcp/claude",
+    "https://airtable.com/developers/agents/mcp/getting-started",
+    "https://airtable.com/developers/agents/mcp/chatgpt",
+    "https://airtable.com/create/tokens",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Airtable&limit=50",
+    "https://api.github.com/search/repositories?q=Airtable%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:29:48+00:00"
+}

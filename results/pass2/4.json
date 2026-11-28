@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "other",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.attio.com/rest-api/guides/authentication",
+      "quote": "There are two ways to generate an access token:\nBy implementing an OAuth 2.0 flow\nBy generating an API key for your workspace"
+    },
+    "access": {
+      "url": "https://attio.com/pricing",
+      "quote": "Yes. The Free plan costs nothing for up to three users."
+    },
+    "api_type": {
+      "url": "https://docs.attio.com",
+      "quote": "The Attio Developer Platform consists of four parts: App SDK REST API MCP SQL"
+    },
+    "mcp": {
+      "url": "https://docs.attio.com/mcp/overview",
+      "quote": "Attio MCP is Attio’s hosted MCP server that gives AI tools secure access to your Attio workspace."
+    }
+  },
+  "one_liner": "Attio is a flexible CRM platform featuring a comprehensive developer API, app SDK, SQL capabilities, and a hosted Model Context Protocol (MCP) server designed for AI agents.",
+  "blocker_note": "Attio provides complete developer tools, open REST APIs, an App SDK, and an official hosted MCP server accessible with self-serve credentials.",
+  "id": "4",
+  "app": "Attio",
+  "hint": "attio.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "attio",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "api_type: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://attio.com",
+    "https://docs.attio.com",
+    "https://docs.attio.com/mcp/overview",
+    "https://docs.attio.com/rest-api/guides/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Attio&limit=50",
+    "https://api.github.com/search/repositories?q=Attio%20mcp%20server&sort=stars&per_page=8",
+    "https://attio.com/pricing",
+    "https://attio.com/platform/mcp",
+    "https://docs.attio.com/sdk/guides/authenticating-to-external-services",
+    "https://docs.attio.com/sdk/overview",
+    "https://docs.attio.com/docs/oauth/token"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:00:52+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "quote": "Build a working authentication flow based on OAuth 2 For full details on the OAuth process, review our guide on Scopes & Authentication ."
+    },
+    "access": {
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "quote": "Submit your request for trial access. Application requests are reviewed by Pinterest. You will receive an email notification after your app has been reviewed"
+    },
+    "api_type": {
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "quote": "Python SDK : Our SDK currently offers a Python library that supports campaign management and simplifies authentication and error handling."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Pinterest&limit=50",
+      "quote": "Server com.getmcpads/pinterest-ads: Pinterest Ads: 26 read tools and 5 write tools that preview before they apply."
+    }
+  },
+  "one_liner": "Pinterest provides an API and upcoming Model Context Protocol (MCP) server for managing pins, boards, ads, and product catalogs.",
+  "blocker_note": "App access requires submitting a request for trial access that is reviewed by Pinterest.",
+  "id": "38",
+  "app": "Pinterest",
+  "hint": "developers.pinterest.com",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pinterest",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.pinterest.com",
+    "https://developers.pinterest.com/docs/getting-started/authentication/",
+    "https://developers.pinterest.com/about-pinterest-mcp/",
+    "https://developers.pinterest.com/usecase/conversions/",
+    "https://developers.pinterest.com/usecase/content/",
+    "https://developers.pinterest.com/docs/developer-tools/quickstart-tools/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pinterest&limit=50",
+    "https://api.github.com/search/repositories?q=Pinterest%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:16:56+00:00"
+}

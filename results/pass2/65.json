@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://supabase.com/docs/reference/self-hosting-auth/introduction",
+      "quote": "It's based on OAuth2 and JWT and handles user signup, authentication, and custom user data."
+    },
+    "access": {
+      "url": "https://supabase.com/docs/guides/getting-started/api-keys",
+      "quote": "Find your keys Pick the path that matches where you are working. Every path below reads keys that already exist."
+    },
+    "api_type": {
+      "url": "https://supabase.com/docs/guides/api",
+      "quote": "Supabase auto-generates an API directly from your database schema allowing you to connect to your database through a restful interface, directly from the browser."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Supabase&limit=50",
+      "quote": "Server com.supabase/mcp: MCP server for interacting with the Supabase platform"
+    }
+  },
+  "one_liner": "Supabase provides an open source backend platform with a full Postgres database, authentication, storage, and auto-generated REST APIs.",
+  "blocker_note": "Supabase offers a self-serve free tier, extensive API support, and an official MCP server for agent integration.",
+  "id": "65",
+  "app": "Supabase",
+  "hint": "supabase.com/docs",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "supabase",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://supabase.com/docs/guides/api",
+    "https://supabase.com/docs/guides/getting-started/api-keys",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Supabase&limit=50",
+    "https://api.github.com/search/repositories?q=Supabase%20mcp%20server&sort=stars&per_page=8",
+    "https://supabase.com/docs/guides/getting-started/the-supabase-way-to-build",
+    "https://supabase.com/docs/guides/ai-tools/mcp",
+    "https://supabase.com/docs/guides/graphql",
+    "https://supabase.com/docs/guides/getting-started/migrating-to-new-api-keys",
+    "https://supabase.com/docs/reference/self-hosting-auth/introduction"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:05:25+00:00"
+}

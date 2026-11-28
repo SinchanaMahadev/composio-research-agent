@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://help.getharvest.com/api-v2",
+      "quote": "Authentication Authentication See all docs"
+    },
+    "access": {
+      "url": "https://harvestapp.com",
+      "quote": "Free 30-day trial No credit card Cancel anytime"
+    },
+    "api_type": {
+      "url": "https://help.getharvest.com/api-v2",
+      "quote": "Harvest API V2 Documentation API V2 Documentation Contact Us Request new API Welcome to the Harvest API v2 Help Center"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Harvest%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository taiste/harvest-mcp-server (owner taiste, account type Organization, 37 stars): MCP Server for Harvest."
+    }
+  },
+  "one_liner": "Harvest provides time tracking, invoicing, reporting, and project management software for professional teams.",
+  "blocker_note": "Harvest has a broad REST API and multiple existing community MCP servers available.",
+  "id": "80",
+  "app": "Harvest",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "harvest",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://harvestapp.com",
+    "https://help.getharvest.com/api-v2",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Harvest&limit=50",
+    "https://api.github.com/search/repositories?q=Harvest%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:33:15+00:00"
+}

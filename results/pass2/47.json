@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api-docs.ecwid.com",
+      "quote": "Build with Ecwid apps"
+    },
+    "access": {
+      "url": "https://api-docs.ecwid.com",
+      "quote": "Build with Ecwid apps"
+    },
+    "api_type": {
+      "url": "https://api-docs.ecwid.com",
+      "quote": "REST API Reference"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Ecwid&limit=50",
+      "quote": "Server io.usefulapi/ecwid: Read store products, orders, customers, categories and coupons"
+    }
+  },
+  "one_liner": "Ecwid provides ecommerce APIs and tools to build apps, customize stores, and automate integrations.",
+  "blocker_note": "A community-built MCP server exists, but auth methods and access details are not fully specified in the provided text.",
+  "id": "47",
+  "app": "Ecwid",
+  "hint": "api-docs.ecwid.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://api-docs.ecwid.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Ecwid&limit=50",
+    "https://api.github.com/search/repositories?q=Ecwid%20mcp%20server&sort=stars&per_page=8",
+    "https://api-docs.ecwid.com/api-reference",
+    "https://github.com/Ecwid"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:59:37+00:00"
+}

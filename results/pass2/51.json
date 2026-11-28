@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.dataforseo.com/v3/auth/",
+      "quote": "DataForSEO is using the Basic Authentication , which makes it possible to call our APIs with almost any programming language, Postman app, REST API platforms, and all major frameworks."
+    },
+    "access": {
+      "url": "https://docs.dataforseo.com/v3/auth/",
+      "quote": "Create a free account with DataForSEO, then go to the API Access tab in the account dashboard"
+    },
+    "api_type": {
+      "url": "https://docs.dataforseo.com",
+      "quote": "DataForSEO API is using the REST technology for interchanging data between your application and our service."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=DataForSEO%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository dataforseo/mcp-server-typescript (owner dataforseo, account type Organization, 262 stars): DataForSEO API modelcontextprotocol server ."
+    }
+  },
+  "one_liner": "DataForSEO provides comprehensive SEO and digital marketing data APIs for search engine results, backlinks, keywords, and market analysis.",
+  "blocker_note": "none",
+  "id": "51",
+  "app": "DataForSEO",
+  "hint": "docs.dataforseo.com",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "dataforseo",
+    "auth_schemes": [
+      "BASIC"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.dataforseo.com",
+    "https://docs.dataforseo.com/v3/auth/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=DataForSEO&limit=50",
+    "https://api.github.com/search/repositories?q=DataForSEO%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/dataforseo/mcp-server-typescript",
+    "https://docs.dataforseo.com/v3/app_data/google/app_reviews/tasks_ready/",
+    "https://dataforseo.com/help-center/dataforseo-api-explorer",
+    "https://docs.dataforseo.com/v3/app_data/google/app_reviews/task_get/advanced/",
+    "https://dataforseo.com/help-center/using-filters",
+    "https://dataforseo.com/help-center/analyze-web-presence-authority-of-any-website"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:01:33+00:00"
+}

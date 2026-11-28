@@ -1,0 +1,59 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.sentry.io/api/auth/",
+      "quote": "Authentication tokens are passed using an auth header, and are used to authenticate as a user or organization account with the API."
+    },
+    "access": {
+      "url": "https://docs.sentry.io/api/guides/create-auth-token/",
+      "quote": "A Sentry account with an organization-level role of Manager or Admin."
+    },
+    "api_type": {
+      "url": "https://docs.sentry.io/api",
+      "quote": "The Sentry web API is used to access the Sentry platform programmatically."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Sentry%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository MCP-100/mcp-sentry (owner MCP-100, account type Organization, 23 stars): A Model Context Protocol server for retrieving and analyzing issues from Sentry.io."
+    }
+  },
+  "one_liner": "Sentry's web API allows developers to access and manage the Sentry platform programmatically, including account resources, error data, and integrations.",
+  "blocker_note": "none",
+  "id": "70",
+  "app": "Sentry",
+  "hint": "docs.sentry.io/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "sentry",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.sentry.io/api",
+    "https://docs.sentry.io/api/auth/",
+    "https://docs.sentry.io/api/ratelimits/",
+    "https://docs.sentry.io/platforms/javascript/guides/bun/mcp-monitoring/",
+    "https://docs.sentry.io/platforms/",
+    "https://docs.sentry.io/api/guides/create-auth-token/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Sentry&limit=50",
+    "https://api.github.com/search/repositories?q=Sentry%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:29:29+00:00"
+}

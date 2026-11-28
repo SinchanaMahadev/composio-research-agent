@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://api.github.com/search/repositories?q=GoHighLevel%20mcp%20server&sort=stars&per_page=8",
+      "quote": "An open source Model Context Protocol server for GoHighLevel API v2 with OAuth"
+    },
+    "access": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=GoHighLevel&limit=50",
+      "quote": "Server ai.makebox.mcp/gohighlevel: GoHighLevel CRM: contacts, SMS, calendar, sales, workflows."
+    },
+    "api_type": {
+      "url": "https://api.github.com/search/repositories?q=GoHighLevel%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Model Context Protocol (MCP) server for GoHighLevel API - Complete access to contacts"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=GoHighLevel&limit=50",
+      "quote": "Server ai.makebox.mcp/gohighlevel: GoHighLevel CRM: contacts, SMS, calendar, sales, workflows."
+    }
+  },
+  "one_liner": "GoHighLevel provides API access and community-built MCP servers for CRM, marketing, calendars, and workflows.",
+  "blocker_note": "MCP servers are available from community publishers with broad API toolsets.",
+  "id": "34",
+  "app": "GoHighLevel",
+  "hint": "highlevel.stoplight.io",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "highlevel_agency",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: no answer found"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=GoHighLevel&limit=50",
+    "https://api.github.com/search/repositories?q=GoHighLevel%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:54:18+00:00"
+}

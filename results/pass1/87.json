@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.xero.com/faq/getting-started",
+      "quote": "Our API uses OAuth 2.0 which means you need to register your app to get a client id and client secret which you use to access the API."
+    },
+    "access": {
+      "url": "https://developer.xero.com/faq/getting-started",
+      "quote": "The first step is to sign up for a free Xero account . Once you have done that, you have two options as to how you can begin development without incurring any cost"
+    },
+    "api_type": {
+      "url": "https://github.com/XeroAPI/xero-mcp-server",
+      "quote": "It provides a bridge between the MCP protocol and Xero's API, allowing for standardized access to Xero's accounting and business features."
+    },
+    "mcp": {
+      "url": "https://github.com/api.github.com/search/repositories?q=Xero%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository XeroAPI/xero-mcp-server (owner XeroAPI, account type Organization, 397 stars): An MCP server that integrates with the MCP protocol."
+    }
+  },
+  "one_liner": "Xero provides accounting and business APIs with cloud-based software tools for small businesses.",
+  "blocker_note": "none",
+  "id": "87",
+  "app": "Xero",
+  "hint": "developer.xero.com",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "xero",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "mcp: cited page was never fetched",
+    "mcp: 'official' but the cited repository belongs to 'api.github.com'"
+  ],
+  "pages_read": [
+    "https://developer.xero.com",
+    "https://developer.xero.com/faq/pricing-and-policy-updates",
+    "https://developer.xero.com/faq/remote-mcp",
+    "https://developer.xero.com/faq/oauth2",
+    "https://developer.xero.com/pricing",
+    "https://developer.xero.com/faq/getting-started",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Xero&limit=50",
+    "https://api.github.com/search/repositories?q=Xero%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/XeroAPI/xero-mcp-server"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:35:54+00:00"
+}

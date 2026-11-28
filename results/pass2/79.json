@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://www.smartsheet.com/content-center/managing-work/it-management/authentication-mastery-smartsheet-api",
+      "quote": "Personal Access Tokens (PATs) are the right choice for internal tools, scripts, and automation that runs on behalf of a single user."
+    },
+    "access": {
+      "url": "https://www.smartsheet.com/content-center/smartsheet-mcp-server-now-generally-available",
+      "quote": "To use the Smartsheet MCP Server, you'll need: A Smartsheet Business or Enterprise plan An MCP-compliant AI tool"
+    },
+    "api_type": {
+      "url": "https://smartsheet.com/developers",
+      "quote": "C# (smartsheet-csharp-sdk) Java (smartsheet-java-sdk) Node.js (smartsheet-javascript-sdk) Python (smartsheet-python-sdk)"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Smartsheet%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository smartsheet-platform/smar-mcp (owner smartsheet-platform, account type Organization, 26 stars): Smartsheet MCP Server."
+    }
+  },
+  "one_liner": "Smartsheet is a work management platform featuring APIs, SDKs, and an official MCP server for integrating project data with AI tools.",
+  "blocker_note": "Using the Smartsheet MCP Server requires a Business or Enterprise plan.",
+  "id": "79",
+  "app": "Smartsheet",
+  "hint": "smartsheet.com/developers",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "smartsheet",
+    "auth_schemes": [
+      "OAUTH2",
+      "BEARER_TOKEN"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://smartsheet.com/developers",
+    "https://www.smartsheet.com/pricing",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Smartsheet&limit=50",
+    "https://api.github.com/search/repositories?q=Smartsheet%20mcp%20server&sort=stars&per_page=8",
+    "https://www.smartsheet.com/getting-started-work-breakdown-structures-wbs",
+    "https://www.smartsheet.com/content-center/smartsheet-mcp-server-now-generally-available",
+    "https://www.smartsheet.com/content-center/managing-work/it-management/authentication-mastery-smartsheet-api",
+    "https://www.smartsheet.com/technology-roadmapping-getting-started-and-staying-focused",
+    "https://www.smartsheet.com/hospital-vendor-credentialing"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:10:16+00:00"
+}

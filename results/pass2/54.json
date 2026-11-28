@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+      "quote": "Authentication OAuth 2.1; do not configure a static header API key fallback If a client cannot complete OAuth, create an API key"
+    },
+    "access": {
+      "url": "https://docs.mrscraper.com/docs/getting-started/billing",
+      "quote": "The Free plan includes 100 tokens per month with no credit card required."
+    },
+    "api_type": {
+      "url": "https://docs.mrscraper.com/docs/api/overview",
+      "quote": "Built on REST principles, our API offers predictable resource-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses"
+    },
+    "mcp": {
+      "url": "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+      "quote": "MrScraper MCP is the official Model Context Protocol server for MrScraper."
+    }
+  },
+  "one_liner": "MrScraper provides AI-powered web scraping, browser rendering, and residential proxies accessible via APIs, SDKs, and an official MCP server.",
+  "blocker_note": "none",
+  "id": "54",
+  "app": "MrScraper",
+  "hint": "docs.mrscraper.com",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "mrscraper",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.mrscraper.com/docs/getting-started/mcp-server",
+    "https://docs.mrscraper.com/docs/getting-started/billing",
+    "https://docs.mrscraper.com/docs/getting-started/quickstart",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=MrScraper&limit=50",
+    "https://api.github.com/search/repositories?q=MrScraper%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.mrscraper.com/docs/getting-started/overview",
+    "https://docs.mrscraper.com/docs/features/bulk-scraping",
+    "https://docs.mrscraper.com/docs/guides/optimizing-cost",
+    "https://docs.mrscraper.com/docs/getting-started/web-search",
+    "https://docs.mrscraper.com/docs/api/overview"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:02:35+00:00"
+}

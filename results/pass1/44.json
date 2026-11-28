@@ -1,0 +1,57 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "other",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+      "quote": "The JWT access tokens for both SCAPI Admin APIs and Shopper APIs are included in your API requests as an HTTP header that follows the Bearer authentication scheme ."
+    },
+    "access": {
+      "url": "https://developer.salesforce.com/docs/commerce",
+      "quote": "Commerce Cloud | Developer The Trailblazer Community in Slack is now in Open Beta–join and connect in real time."
+    },
+    "api_type": {
+      "url": "https://developer.salesforce.com/docs/commerce",
+      "quote": "Use these SDKs and our CLI to speed up development. Developer Guide B2C Commerce API (SCAPI)"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Salesforce%20Commerce%20Cloud%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository brinzl/commercecloud-mcp-server (owner brinzl, account type User, 8 stars): 🤖 An MCP server that helps connect your AI applications with your Salesforce Commerce Cloud instance."
+    }
+  },
+  "one_liner": "Salesforce Commerce Cloud offers distinct solutions and APIs for B2B, D2C, and B2C commerce, enabling developers to build personalized ecommerce experiences.",
+  "blocker_note": "MCP servers for Commerce Cloud exist via third-party community repositories rather than being officially published by Salesforce.",
+  "id": "44",
+  "app": "Salesforce Commerce Cloud",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "access: no answer found"
+  ],
+  "pages_read": [
+    "https://developer.salesforce.com/docs/commerce",
+    "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+    "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/quick-start-landing-page.html",
+    "https://developer.salesforce.com/docs/commerce/commerce-api/guide",
+    "https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-commerce-ocapi/get-started-with-ocapi.html",
+    "https://developer.salesforce.com/docs/commerce/einstein-api/guide",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Salesforce%20Commerce%20Cloud&limit=50",
+    "https://api.github.com/search/repositories?q=Salesforce%20Commerce%20Cloud%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:20:15+00:00"
+}

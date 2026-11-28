@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.notion.com/guides/connections-and-tokens/overview",
+      "quote": "A token you create for yourself. An API token for the connection. Access tokens obtained through OAuth."
+    },
+    "access": {
+      "url": "https://developers.notion.com",
+      "quote": "Step 1: Get a personal access token A personal access token (PAT) lets you authenticate API requests as yourself without setting up a connection or completing an OAuth flow."
+    },
+    "api_type": {
+      "url": "https://developers.notion.com/reference/intro",
+      "quote": "Use the JavaScript SDK , curl, or any client that can send HTTPS requests."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Notion&limit=50",
+      "quote": "Server com.notion/mcp: Official Notion MCP server"
+    }
+  },
+  "one_liner": "Notion is a collaborative workspace platform that provides an API and Model Context Protocol (MCP) server for managing projects, tasks, and documents.",
+  "blocker_note": "none",
+  "id": "71",
+  "app": "Notion",
+  "hint": "developers.notion.com",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "notion",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.notion.com",
+    "https://developers.notion.com/guides/mcp/enterprise-managed-authorization",
+    "https://developers.notion.com/guides/mcp/overview",
+    "https://developers.notion.com/reference/intro",
+    "https://developers.notion.com/guides/connections-and-tokens/overview",
+    "https://developers.notion.com/reference/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Notion&limit=50",
+    "https://api.github.com/search/repositories?q=Notion%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/makenotion/notion-mcp-server"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T20:00:31+00:00"
+}

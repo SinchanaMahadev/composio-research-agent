@@ -1,0 +1,57 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://seranking.com/api/data/getting-started/",
+      "quote": "Include an Authorization header in your request, with the value Token YOUR_API_KEY"
+    },
+    "access": {
+      "url": "https://seranking.com/pricing.html",
+      "quote": "Start free 14-day trial"
+    },
+    "api_type": {
+      "url": "https://seranking.com/api/",
+      "quote": "Retrieve instant, structured JSON responses with up to 10 requests per second."
+    },
+    "mcp": {
+      "url": "https://github.com/seranking/seo-skills",
+      "quote": "Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server."
+    }
+  },
+  "one_liner": "SE Ranking provides an SEO and digital marketing API with keyword, backlink, domain, and audit data, along with an official MCP server for AI assistants.",
+  "blocker_note": "none",
+  "id": "52",
+  "app": "SE Ranking",
+  "hint": "seranking.com/api",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://seranking.com/api/",
+    "https://seranking.com/api/data/getting-started/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=SE%20Ranking&limit=50",
+    "https://api.github.com/search/repositories?q=SE%20Ranking%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/seranking/seo-skills",
+    "https://seranking.com/pricing.html",
+    "https://seranking.com/api.html",
+    "https://seranking.com/mcp.html",
+    "https://seranking.com/api/integrations/mcp/"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-27T21:01:52+00:00"
+}
