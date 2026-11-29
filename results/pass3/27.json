@@ -1,0 +1,78 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "other",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "other",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://core.telegram.org/api/auth",
+      "quote": "Authorization is associated with a client's encryption key identifier: auth_key_id ."
+    },
+    "access": {
+      "url": "https://core.telegram.org",
+      "quote": "You are welcome to use both APIs free of charge."
+    },
+    "api_type": {
+      "url": "https://core.telegram.org",
+      "quote": "You communicate with this server via a simple HTTPS interface that offers a simplified version of the Telegram API."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Telegram&limit=50",
+      "quote": "Server ai.awraiter/telegram: Telegram channels you administer: analytics, content plans, scheduled publishing. No userbot"
+    }
+  },
+  "one_liner": "Telegram provides APIs and libraries such as the Bot API, TDLib, and MTProto API to build customized messaging apps and bots.",
+  "blocker_note": "APIs are free and self-serve, but require manual registration and handling specific telegram auth/token flows.",
+  "id": "27",
+  "app": "Telegram",
+  "hint": "core.telegram.org",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "telegram",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://core.telegram.org",
+    "https://core.telegram.org/api/auth",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Telegram&limit=50",
+    "https://api.github.com/search/repositories?q=Telegram%20mcp%20server&sort=stars&per_page=8",
+    "https://core.telegram.org/mcp",
+    "https://telegram.org/mcp",
+    "https://telegram.org/mcp?setln=id",
+    "https://docs.telegram.org/mcp",
+    "https://core.telegram.org/api",
+    "https://core.telegram.org/api/srp",
+    "https://core.telegram.org/api/obtaining_api_id",
+    "https://core.telegram.org/api/url-authorization"
+  ],
+  "recovered_pages": [
+    "https://core.telegram.org/mcp",
+    "https://telegram.org/mcp",
+    "https://telegram.org/mcp?setln=id",
+    "https://docs.telegram.org/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:33:47+00:00"
+}

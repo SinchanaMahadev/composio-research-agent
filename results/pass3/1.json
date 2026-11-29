@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+      "quote": "To implement this authorization, use either an external client app or a connected app and an OAuth 2.0 authorization flow."
+    },
+    "access": {
+      "url": "https://www.salesforce.com/in/form/developer-signup/?d=pb",
+      "quote": "Developer Edition Build enterprise-quality apps fast and get hands-on with Agentforce and Data Cloud."
+    },
+    "api_type": {
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+      "quote": "For a client application to access REST API resources, it must be authorized as a safe visitor."
+    },
+    "mcp": {
+      "url": "https://github.com/salesforcecli/mcp",
+      "quote": "The Salesforce DX local MCP server ( @salesforce/mcp ) reaches end of life on November 2nd, 2026."
+    }
+  },
+  "one_liner": "Salesforce is a cloud-based customer relationship management (CRM) platform providing sales, service, marketing, and developer tools.",
+  "blocker_note": "",
+  "id": "1",
+  "app": "Salesforce",
+  "hint": "salesforce.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "salesforce",
+    "auth_schemes": [
+      "OAUTH2",
+      "S2S_OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Salesforce&limit=50",
+    "https://api.github.com/search/repositories?q=Salesforce%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/salesforcecli/mcp",
+    "https://www.salesforce.com/in/form/developer-signup/?d=pb",
+    "https://salesforce.com",
+    "https://www.salesforce.com/in/agentforce/pricing/",
+    "https://developer.salesforce.com/blogs",
+    "https://www.salesforce.com/in/sales/pricing/",
+    "https://www.salesforce.com/in/service/pricing/",
+    "https://developer.salesforce.com/docs",
+    "https://www.salesforce.com/in/marketing/pricing/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:27:40+00:00"
+}

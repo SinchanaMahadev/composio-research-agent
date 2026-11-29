@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.brightdata.com/api-reference/authentication",
+      "quote": "Authenticate with Bright Data using 1 of 2 methods: API Access with an API key or Native Access with proxy username and password."
+    },
+    "access": {
+      "url": "https://docs.brightdata.com/quickstart",
+      "quote": "New accounts get 5,000 free credits every month , no credit card required"
+    },
+    "api_type": {
+      "url": "https://docs.brightdata.com/api-reference/authentication",
+      "quote": "Authenticate and interact with the Bright Data platform using an API key/token."
+    },
+    "mcp": {
+      "url": "https://docs.brightdata.com/products/mcp-server/overview",
+      "quote": "Use the Bright Data MCP server to give AI agents real-time access to public web data with 5,000 free requests per month and zero infrastructure setup."
+    }
+  },
+  "one_liner": "Bright Data provides web data infrastructure including proxy networks, scraper APIs, and an MCP server for AI agents to extract structured data from websites.",
+  "blocker_note": "",
+  "id": "57",
+  "app": "Bright Data",
+  "hint": "brightdata.com",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "brightdata",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.brightdata.com/api-reference/authentication",
+    "https://docs.brightdata.com/quickstart",
+    "https://docs.brightdata.com/quickstart-coding-agent",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Bright%20Data&limit=50",
+    "https://api.github.com/search/repositories?q=Bright%20Data%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.brightdata.com/products/mcp-server/overview",
+    "https://brightdata.com",
+    "https://docs.brightdata.com",
+    "https://docs.brightdata.com/cn/api-reference/authentication",
+    "https://github.com/awsdataarchitect/financial-signals-dashboard",
+    "https://docs.brightdata.com/api-reference/SDK",
+    "https://docs.brightdata.com/api-reference/SDK-JS"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:41:22+00:00"
+}

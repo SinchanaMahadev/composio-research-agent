@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://vercel.com/docs/rest-api",
+      "quote": "Vercel Access Tokens are required to authenticate and use the Vercel API. Include the token in the Authorization header: Authorization: Bearer <TOKEN>"
+    },
+    "access": {
+      "url": "https://vercel.com/docs/getting-started-with-vercel",
+      "quote": "Prerequisites A Vercel account . Your first deploy doesn't need one: see Deploying without logging in ."
+    },
+    "api_type": {
+      "url": "https://vercel.com/docs/rest-api",
+      "quote": "Interact programmatically with your Vercel account using the SDK or direct HTTP requests."
+    },
+    "mcp": {
+      "url": "https://vercel.com/docs/mcp",
+      "quote": "Yes. Vercel MCP is Vercel's official remote MCP server at https://mcp.vercel.com , and it authorizes clients with OAuth."
+    }
+  },
+  "one_liner": "Interact programmatically with your Vercel account using the SDK or direct HTTP requests to deploy web applications and manage resources.",
+  "blocker_note": "",
+  "id": "62",
+  "app": "Vercel",
+  "hint": "vercel.com/docs/rest-api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "vercel",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://vercel.com/docs/rest-api",
+    "https://vercel.com/docs/mcp",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Vercel&limit=50",
+    "https://api.github.com/search/repositories?q=Vercel%20mcp%20server&sort=stars&per_page=8",
+    "https://vercel.com/docs/rest-api/ai-gateway/create-a-byok-credential",
+    "https://vercel.com/docs/getting-started-with-vercel",
+    "https://vercel.com/docs/ai-sdk",
+    "https://vercel.com/docs/rest-api/authentication/sso-token-exchange",
+    "https://vercel.com/docs/rest-api/getting-started",
+    "https://vercel.com/docs/cli/mcp",
+    "https://vercel.com/docs/two-factor-authentication",
+    "https://vercel.com/docs/rest-api/domains-registrar/get-domain-availability-and-pricing"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:44:19+00:00"
+}

@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+      "quote": "A. No, you cannot authenticate using your own API keys or Auth access tokens. We only support OAuth for authentication."
+    },
+    "access": {
+      "url": "https://clickup.com/api",
+      "quote": "Build integrations and apps with our Public API."
+    },
+    "api_type": {
+      "url": "https://clickup.com/api",
+      "quote": "API Browse our Public API specification."
+    },
+    "mcp": {
+      "url": "https://clickup.com/api",
+      "quote": "Connect your AI with ClickUp using our MCP Server."
+    }
+  },
+  "one_liner": "ClickUp is a project management platform providing a public REST API and an official Model Context Protocol (MCP) server for AI tool integration.",
+  "blocker_note": "none",
+  "id": "77",
+  "app": "ClickUp",
+  "hint": "clickup.com/api",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "clickup",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://clickup.com/api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=ClickUp&limit=50",
+    "https://api.github.com/search/repositories?q=ClickUp%20mcp%20server&sort=stars&per_page=8",
+    "https://feedback.clickup.com/public-api/",
+    "https://clickup.com/zapier",
+    "https://feedback.clickup.com/public-api/?category=authorization",
+    "https://feedback.clickup.com/public-api/p/clickup-mcp-high-token-usage",
+    "https://feedback.clickup.com/public-api/p/time-estimate-per-day",
+    "https://clickup.com/pricing",
+    "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:46:39+00:00"
+}

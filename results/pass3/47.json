@@ -1,0 +1,74 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.ecwid.com/api-reference",
+      "quote": "We use OAuth 2.0 authorization simplified for single-store customizations, JSON-formatted data, and a clear structure."
+    },
+    "access": {
+      "url": "https://ecwid.com/pricing",
+      "quote": "Starter For beginners $ 5 € /month Get started Start selling fast with: Up to 10 products"
+    },
+    "api_type": {
+      "url": "https://docs.ecwid.com/api-reference",
+      "quote": "Ecwid REST API allows you to access and manage any store data, payment and shipping methods, and storefront settings."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Ecwid&limit=50",
+      "quote": "Server io.usefulapi/ecwid: Read store products, orders, customers, categories and coupons"
+    }
+  },
+  "one_liner": "Ecwid provides ecommerce APIs and tools to build apps, customize stores, and automate integrations.",
+  "blocker_note": "",
+  "id": "47",
+  "app": "Ecwid",
+  "hint": "api-docs.ecwid.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "access: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://api-docs.ecwid.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Ecwid&limit=50",
+    "https://api.github.com/search/repositories?q=Ecwid%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.ecwid.com/api-documentation",
+    "https://developers.ecwid.com/",
+    "https://docs.ecwid.com/api-reference",
+    "https://ecwid.com/pricing",
+    "https://docs.ecwid.com/build-apps/contact-ecwid-api-support-team",
+    "https://api-docs.ecwid.com/api-reference",
+    "https://github.com/Ecwid"
+  ],
+  "recovered_pages": [
+    "https://developers.ecwid.com/api-documentation",
+    "https://developers.ecwid.com/",
+    "https://docs.ecwid.com/api-reference",
+    "https://ecwid.com/pricing"
+  ],
+  "recovery_reasons": [
+    "auth",
+    "access",
+    "api",
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "verdict"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:38:51+00:00"
+}

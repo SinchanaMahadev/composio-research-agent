@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "quote": "To access the Intercom API, you have two authentication options depending on whether you app is public or private."
+    },
+    "access": {
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started/",
+      "quote": "Development workspaces are free and intended for development purposes only. You can create as many development workspaces as you would like."
+    },
+    "api_type": {
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started/",
+      "quote": "You can do this by making a POST request to https://api.intercom.io/contacts"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Intercom%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository intercom/intercom-mcp-server (owner intercom, account type Organization, 8 stars): Intercom MCP Server documentation."
+    }
+  },
+  "one_liner": "Intercom is a complete customer service platform that combines a helpdesk and an AI agent to handle queries across multiple channels.",
+  "blocker_note": "Intercom provides official Model Context Protocol server support, comprehensive REST APIs, and free development workspaces for testing.",
+  "id": "12",
+  "app": "Intercom",
+  "hint": "intercom.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "intercom",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.intercom.com/docs/build-an-integration/getting-started/",
+    "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Intercom&limit=50",
+    "https://api.github.com/search/repositories?q=Intercom%20mcp%20server&sort=stars&per_page=8",
+    "https://intercom.com",
+    "https://docs.intercom.com",
+    "https://developers.intercom.com/docs/guides/fin-custom-helpdesk/authentication",
+    "https://developers.intercom.com/docs/guides/mcp",
+    "https://github.com/intercom/intercom-mcp-server",
+    "https://developers.intercom.com",
+    "https://developers.intercom.com/docs/build-an-integration/getting-started/build-an-app-for-your-messenger/",
+    "https://developers.intercom.com/docs/build-an-integration/learn-more/fin-mcp-connectors"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:29:57+00:00"
+}

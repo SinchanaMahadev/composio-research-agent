@@ -1,0 +1,86 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.gorgias.com/reference/limitations",
+      "quote": "OAuth2 apps can make 80 requests in a 20 second window API key integrations can make 40 requests in a 20 second window"
+    },
+    "access": {
+      "url": "https://developers.gorgias.com/reference/overview",
+      "quote": "Get Gorgias Sandbox to test your app: create a trial account and reach out to support@gorgias.com to convert it into a Sandbox account."
+    },
+    "api_type": {
+      "url": "https://developers.gorgias.com/reference",
+      "quote": "The Gorgias API is structured with REST in mind."
+    },
+    "mcp": {
+      "url": "https://docs.gorgias.com/en-US/explore-gorgias-mcp-tools-9131180",
+      "quote": "When you ask your AI assistant to do something in Gorgias, it uses tools in the Gorgias MCP."
+    }
+  },
+  "one_liner": "Gorgias is an AI-first customer support platform built for ecommerce teams.",
+  "blocker_note": "none",
+  "id": "19",
+  "app": "Gorgias",
+  "hint": "gorgias.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "gorgias",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "access: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gorgias&limit=50",
+    "https://api.github.com/search/repositories?q=Gorgias%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.gorgias.com",
+    "https://developers.gorgias.com/reference/getting-started",
+    "https://developers.gorgias.com/reference",
+    "https://developers.gorgias.com/reference/limitations",
+    "https://developers.gorgias.com/reference/overview",
+    "https://gorgias.com",
+    "https://developers.gorgias.com",
+    "https://docs.gorgias.com/en-US/add-two-factor-authentication-(2fa)-to-your-gorgias-account-2559246",
+    "https://developers.gorgias.com/docs",
+    "https://docs.gorgias.com/en-US/explore-gorgias-mcp-tools-9131180"
+  ],
+  "recovered_pages": [
+    "https://developers.gorgias.com/reference/getting-started",
+    "https://developers.gorgias.com/reference",
+    "https://developers.gorgias.com/reference/limitations",
+    "https://developers.gorgias.com/reference/overview"
+  ],
+  "recovery_reasons": [
+    "auth",
+    "access",
+    "api",
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "api_type",
+    "api_breadth",
+    "mcp",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:31:21+00:00"
+}

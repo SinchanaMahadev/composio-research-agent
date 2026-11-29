@@ -1,0 +1,77 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "quote": "Build a working authentication flow based on OAuth 2"
+    },
+    "access": {
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "quote": "Submit your request for trial access. Application requests are reviewed by Pinterest."
+    },
+    "api_type": {
+      "url": "https://developers.pinterest.com/docs/mcp/",
+      "quote": "The Pinterest API allows developers to build experiences and apps for creators, advertisers, and merchants."
+    },
+    "mcp": {
+      "url": "https://developers.pinterest.com/about-pinterest-mcp/",
+      "quote": "Pinterest MCP Server brings the power of Pinterest data directly into the AI assistants"
+    }
+  },
+  "one_liner": "Pinterest provides a REST API and SDK for managing ads, product catalogs, content, and analytics.",
+  "blocker_note": "Application requests for trial access are reviewed by Pinterest.",
+  "id": "38",
+  "app": "Pinterest",
+  "hint": "developers.pinterest.com",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pinterest",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.pinterest.com/docs/getting-started/authentication/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pinterest&limit=50",
+    "https://api.github.com/search/repositories?q=Pinterest%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.pinterest.com/mcp",
+    "https://developers.pinterest.com/docs/mcp",
+    "https://pinterest.com/mcp",
+    "https://pinterest.com/mcp/_created/",
+    "https://developers.pinterest.com",
+    "https://developers.pinterest.com/about-pinterest-mcp/",
+    "https://developers.pinterest.com/usecase/conversions/",
+    "https://developers.pinterest.com/usecase/content/",
+    "https://developers.pinterest.com/docs/developer-tools/quickstart-tools/"
+  ],
+  "recovered_pages": [
+    "https://developers.pinterest.com/mcp",
+    "https://developers.pinterest.com/docs/mcp",
+    "https://pinterest.com/mcp",
+    "https://pinterest.com/mcp/_created/"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "api_type",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:36:20+00:00"
+}

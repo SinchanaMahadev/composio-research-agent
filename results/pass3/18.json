@@ -1,0 +1,71 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://helpscout.com/pricing/",
+      "quote": "Webhooks & OAuth apps Support"
+    },
+    "access": {
+      "url": "https://helpscout.com/pricing/",
+      "quote": "API access Read/write data and connect more key systems with Help Scout."
+    },
+    "api_type": {
+      "url": "https://developer.helpscout.com",
+      "quote": "Inbox API - read and write data to Help Scout inboxes"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Help%20Scout%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository drewburchfield/help-scout-mcp-server (owner drewburchfield, account type User, 46 stars): MCP server for Help Scout"
+    }
+  },
+  "one_liner": "Help Scout is a customer support platform providing shared inboxes, help desks, knowledge bases, and developer tools.",
+  "blocker_note": "API access requires a paid plan, and the available MCP servers are community-created rather than officially published by Help Scout.",
+  "id": "18",
+  "app": "Help Scout",
+  "hint": "helpscout.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "help_scout",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote too short to prove anything"
+  ],
+  "pages_read": [
+    "https://helpscout.com/pricing/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Help%20Scout&limit=50",
+    "https://api.github.com/search/repositories?q=Help%20Scout%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.helpscout.com",
+    "https://helpscout.com",
+    "https://docs.helpscout.com",
+    "https://docs.helpscout.com/article/907-set-up-two-factor-authentication",
+    "https://docs.helpscout.com/article/1542-google-and-yahoo-email-authentication-requirements",
+    "https://docs.helpscout.com/article/726-use-google-oauth-to-send-from-help-scout",
+    "https://docs.helpscout.com/collection/1543-getting-started",
+    "https://docs.helpscout.com/category/1560-apps",
+    "https://developer.helpscout.com/apps/getting-started/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "auth",
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:31:04+00:00"
+}

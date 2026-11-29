@@ -1,0 +1,54 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {},
+  "one_liner": "Consensus is an AI search engine and research platform that allows users to search, analyze, and retrieve information from hundreds of millions of scholarly articles and peer-reviewed research papers.",
+  "blocker_note": "Consensus provides a public REST API with a self-serve free plan and an official hosted Model Context Protocol (MCP) server supporting API key and OAuth authentication.",
+  "id": "94",
+  "app": "Consensus",
+  "hint": "consensus.app (OAuth requested)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "consensus",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: cited page was never fetched",
+    "access: cited page was never fetched",
+    "api_type: cited page was never fetched",
+    "mcp: cited page was never fetched"
+  ],
+  "pages_read": [
+    "https://docs.consensus.app/consensus-mcp",
+    "https://docs.consensus.app/api-get-started",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Consensus&limit=50",
+    "https://api.github.com/search/repositories?q=Consensus%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.consensus.app",
+    "https://docs.consensus.app/search-basics/research-an-author",
+    "https://docs.consensus.app/api-quickstart-papers",
+    "https://docs.consensus.app/api-quickstart-search",
+    "https://github.com/Consensus-NLP/consensus-mcp",
+    "https://docs.consensus.app/core-features/mcp",
+    "https://docs.consensus.app/enterprise/connection-reference",
+    "https://docs.consensus.app/api-quickstart-threads"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:50:27+00:00"
+}

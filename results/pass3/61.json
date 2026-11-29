@@ -1,0 +1,69 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "quote": "You can create a personal access token, generate a token with a GitHub App, or use the built-in GITHUB_TOKEN in a GitHub Actions workflow."
+    },
+    "access": {
+      "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "quote": "If you want to use the GitHub REST API for personal use, you can create a personal access token."
+    },
+    "api_type": {
+      "url": "https://docs.github.com/en/rest",
+      "quote": "GitHub REST API documentation Create integrations, retrieve data, and automate your workflows with the GitHub REST API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=GitHub%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository github/github-mcp-server (owner github, account type Organization, 34805 stars): GitHub's official MCP Server."
+    }
+  },
+  "one_liner": "GitHub REST API and official Model Context Protocol server enable AI agents to interact with repositories, manage issues and pull requests, and automate workflows.",
+  "blocker_note": "none",
+  "id": "61",
+  "app": "GitHub",
+  "hint": "docs.github.com/rest",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "github",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=GitHub&limit=50",
+    "https://api.github.com/search/repositories?q=GitHub%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.github.com/en/rest",
+    "https://docs.github.com/rest",
+    "https://docs.github.com/en/rest/quickstart",
+    "https://docs.github.com/en/rest/authentication/keeping-your-api-credentials-secure",
+    "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api",
+    "https://docs.github.com/en/rest/authentication/endpoints-available-for-github-app-installation-access-tokens",
+    "https://github.com/github/github-mcp-server",
+    "https://docs.github.com/en/rest/about-the-rest-api/about-the-rest-api",
+    "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:44:12+00:00"
+}

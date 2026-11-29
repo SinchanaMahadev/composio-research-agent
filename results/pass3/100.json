@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "moderate",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.grain.com/authentication.html",
+      "quote": "Tokens with the personal scope, including Personal Access Tokens, also authenticate the Grain MCP server at https://api.grain.com/_/mcp ."
+    },
+    "access": {
+      "url": "https://developers.grain.com",
+      "quote": "Generate one here: https://grain.com/app/settings/integrations?tab=api"
+    },
+    "api_type": {
+      "url": "https://developers.grain.com",
+      "quote": "Here's Token Info , using an example token: Copy curl -X GET"
+    },
+    "mcp": {
+      "url": "https://developers.grain.com/mcp/",
+      "quote": "Official Grain MCP Server: Quick Start Guide — Grain Developers / MCP Docs"
+    }
+  },
+  "one_liner": "Grain is an AI notetaker and conversation intelligence platform that captures meetings and connects with AI tools like Claude and ChatGPT.",
+  "blocker_note": "Grain provides public API access via Personal Access Tokens and OAuth2, along with an official MCP server.",
+  "id": "100",
+  "app": "Grain",
+  "hint": "grain.com (meeting notes)",
+  "category": "AI, Research and Media-native",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "grain",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.grain.com",
+    "https://developers.grain.com/authentication.html",
+    "https://developers.grain.com/mcp/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Grain&limit=50",
+    "https://api.github.com/search/repositories?q=Grain%20mcp%20server&sort=stars&per_page=8",
+    "https://grain.com",
+    "https://developers.grain.com/rate-limits.html",
+    "https://grain.com/pricing"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:51:31+00:00"
+}

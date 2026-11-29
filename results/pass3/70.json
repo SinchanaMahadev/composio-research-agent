@@ -1,0 +1,70 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "none_found",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.sentry.io/api/auth/",
+      "quote": "Authentication tokens are passed using an auth header, and are used to authenticate as a user or organization account with the API."
+    },
+    "access": {
+      "url": "https://docs.sentry.io/api/guides/create-auth-token/",
+      "quote": "A Sentry account with an organization-level role of Manager or Admin."
+    },
+    "api_type": {
+      "url": "https://docs.sentry.io/api",
+      "quote": "The Sentry web API is used to access the Sentry platform programmatically."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Sentry&limit=50",
+      "quote": "Server com.mcparmory/sentry: Track errors, manage performance alerts, and configure dashboards and monitors"
+    }
+  },
+  "one_liner": "The Sentry web API is used to access the Sentry platform programmatically, allowing developers to manage account resources, organizations, teams, and data.",
+  "blocker_note": "none",
+  "id": "70",
+  "app": "Sentry",
+  "hint": "docs.sentry.io/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "sentry",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "mcp: absence needs a human check; MCP is mentioned on https://docs.sentry.io/platforms/javascript/guides/eve/mcp-monitoring/"
+  ],
+  "pages_read": [
+    "https://docs.sentry.io/api",
+    "https://docs.sentry.io/api/auth/",
+    "https://docs.sentry.io/api/guides/create-auth-token/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Sentry&limit=50",
+    "https://api.github.com/search/repositories?q=Sentry%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.sentry.io/platforms/javascript/guides/eve/mcp-monitoring/",
+    "https://docs.sentry.io/api/ratelimits/",
+    "https://docs.sentry.io/platforms/javascript/guides/bun/mcp-monitoring/",
+    "https://docs.sentry.io/platforms/",
+    "https://docs.sentry.io/platforms/javascript/guides/deno/mcp-monitoring/",
+    "https://docs.sentry.io/api/pagination/",
+    "https://docs.sentry.io/platforms/javascript/guides/flue/mcp-monitoring/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "api_type",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:45:50+00:00"
+}

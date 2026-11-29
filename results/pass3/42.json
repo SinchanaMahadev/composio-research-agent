@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "quote": "Copy the Consumer Key and Consumer Secret and enter them in the application you are connecting to."
+    },
+    "access": {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "quote": "This documentation is about the free, core WooCommerce plugin , for which support is provided in our community forums on WordPress.org"
+    },
+    "api_type": {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "quote": "The WooCommerce REST API connects your store to external systems and services."
+    },
+    "mcp": {
+      "url": "https://woocommerce.com/posts/woocommerce-mcp/",
+      "quote": "I’ve been deep diving into something really exciting in WooCommerce: the Model Context Protocol integration (MCP)."
+    }
+  },
+  "one_liner": "WooCommerce connects online stores to external systems and services using keys and APIs to manage products, orders, and data.",
+  "blocker_note": "none",
+  "id": "42",
+  "app": "WooCommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://woocommerce.com/document/woocommerce-rest-api",
+    "https://woocommerce.com/posts/woocommerce-mcp/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=WooCommerce&limit=50",
+    "https://api.github.com/search/repositories?q=WooCommerce%20mcp%20server&sort=stars&per_page=8",
+    "https://woocommerce.com/posts/manual-authorization-capture-payments/",
+    "https://woocommerce.com/products/",
+    "https://developer.woocommerce.com/2024/01/17/the-woocommerce-legacy-rest-api-extension-is-now-available-in-wordpress-org/",
+    "https://woocommerce.com/posts/introducing-strong-customer-authentication-sca/",
+    "https://woocommerce.com/documentation/woocommerce/getting-started/",
+    "https://woocommerce.com/posts/pressable-mcp-woocommerce/",
+    "https://developer.woocommerce.com/",
+    "https://woocommerce.com/product-update/authenticate-your-sending-domain-before-your-next-campaign-with-mailpoet-5-43-0/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:37:19+00:00"
+}

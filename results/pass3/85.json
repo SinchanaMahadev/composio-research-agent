@@ -1,0 +1,55 @@
+{
+  "auth_methods": [
+    "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library"
+  ],
+  "api_breadth": "narrow",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/Ipayx-stellar/mcp-fx-audit",
+      "quote": "\"IPAYX_API_KEY\" : \" optional_for_live_provider_quotes \""
+    },
+    "access": {
+      "url": "https://github.com/Ipayx-stellar/mcp-fx-audit",
+      "quote": "For live provider comparisons , get a free key at ipayx.ai ."
+    },
+    "api_type": {
+      "url": "https://github.com/Ipayx-stellar/mcp-fx-audit",
+      "quote": "\"command\" : \" npx \" , \"args\" : [ \" -y \" , \" @ipayx/mcp-fx-audit \""
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=iPayX&limit=50",
+      "quote": "Server io.github.iPAYX-Technologies/mcp-fx-audit: FX forensic audit MCP."
+    }
+  },
+  "one_liner": "iPayX provides an MCP server for auditing FX fees, comparing currency conversion margins, and scoring cross-border invoices in AI clients.",
+  "blocker_note": "An MCP server is available and can be used immediately with optional free API keys.",
+  "id": "85",
+  "app": "iPayX",
+  "hint": "ipayx.ai/docs",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=iPayX&limit=50",
+    "https://api.github.com/search/repositories?q=iPayX%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/Ipayx-stellar/mcp-fx-audit"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:48:24+00:00"
+}

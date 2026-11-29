@@ -1,0 +1,69 @@
+{
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "moderate",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "This addon lets you generate an API key that allows you to send messages, reactions, and more via simple HTTP requests."
+    },
+    "access": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "Available on all plans By using the Pumble API addon, you can interact with Pumble’s API documentation without using any complex authentication processes."
+    },
+    "api_type": {
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+      "quote": "This addon lets you generate an API key that allows you to send messages, reactions, and more via simple HTTP requests."
+    },
+    "mcp": {
+      "url": "https://pumble.com/mcp",
+      "quote": "Connect your AI agent with the Pumble MCP"
+    }
+  },
+  "one_liner": "Pumble is a team communication and collaboration app that provides messaging, video calls, file sharing, and API integration.",
+  "blocker_note": "none",
+  "id": "25",
+  "app": "Pumble",
+  "hint": "pumble.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pumble",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "mcp: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pumble&limit=50",
+    "https://api.github.com/search/repositories?q=Pumble%20mcp%20server&sort=stars&per_page=8",
+    "https://pumble.com",
+    "https://pumble.com/pricing",
+    "https://pumble.com/mcp",
+    "https://pumble.com/features/notification-preferences",
+    "https://pumble.com/pro-plan",
+    "https://pumble.com/business-plan"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:32:53+00:00"
+}

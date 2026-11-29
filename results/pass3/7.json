@@ -1,0 +1,70 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v2/oauth-overview.html",
+      "quote": "The Zoho CRM API uses the OAuth2.0 protocol for authentication."
+    },
+    "access": {
+      "url": "https://www.zoho.com/crm/pricing.html",
+      "quote": "Zoho CRM Free Edition Leads, deals, workflows, reports, and a mobile app — your complete CRM starter kit. Free forever for 3 users."
+    },
+    "api_type": {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v2/modules-api.html",
+      "quote": "Using Zoho CRM REST API, you can retrieve the list of available modules through the Get List of Modules API."
+    },
+    "mcp": {
+      "url": "https://zoho.com/mcp",
+      "quote": "Meet Zoho MCP (Model Context Protocol), which enables developers to instantly transform business apps into intelligent, agent-ready systems"
+    }
+  },
+  "one_liner": "Zoho CRM is a sales CRM software that offers workflow automation, pipeline tracking, and customizable teamspaces with built-in AI.",
+  "blocker_note": "",
+  "id": "7",
+  "app": "Zoho CRM",
+  "hint": "zoho.com/crm",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "zoho",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://zoho.com/crm",
+    "https://www.zoho.com/crm/developer/docs/api/v2/oauth-overview.html",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Zoho%20CRM&limit=50",
+    "https://api.github.com/search/repositories?q=Zoho%20CRM%20mcp%20server&sort=stars&per_page=8",
+    "https://www.zoho.com/crm/developer/docs/api/v2/modules-api.html",
+    "https://zoho.com/mcp",
+    "https://zoho.com/crm/zohocrm-pricing.html?source_from=crm_home",
+    "https://www.zoho.com/crm/developer/docs/api/v2/multi-dc.html",
+    "https://www.zoho.com/crm/developer/docs/api/v2/register-client.html",
+    "https://www.zoho.com/crm/developer/docs/api/v2/api-limits.html",
+    "https://www.zoho.com/crm/pricing.html",
+    "https://www.zoho.com/developer/terms.html"
+  ],
+  "recovered_pages": [
+    "https://zoho.com/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:28:59+00:00"
+}

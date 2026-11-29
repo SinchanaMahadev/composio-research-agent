@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "",
+      "quote": ""
+    },
+    "access": {
+      "url": "",
+      "quote": ""
+    },
+    "api_type": {
+      "url": "",
+      "quote": ""
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Binance&limit=50",
+      "quote": "Server io.github.junct-bot/binance-mcp: Binance MCP server — 340 tools for AI agent integration."
+    }
+  },
+  "one_liner": "Binance provides cryptocurrency exchange APIs and documentation for building trading and market data applications.",
+  "blocker_note": "Community-built MCP servers exist on the MCP Registry and GitHub for integrating Binance with AI agents.",
+  "id": "83",
+  "app": "Binance",
+  "hint": "binance-docs.github.io",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Binance&limit=50",
+    "https://api.github.com/search/repositories?q=Binance%20mcp%20server&sort=stars&per_page=8",
+    "https://github.io/mcp"
+  ],
+  "recovered_pages": [
+    "https://github.io/mcp"
+  ],
+  "recovery_reasons": [
+    "auth",
+    "access",
+    "api",
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:47:57+00:00"
+}

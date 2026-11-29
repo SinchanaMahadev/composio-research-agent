@@ -1,0 +1,70 @@
+{
+  "auth_methods": [
+    "basic",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_trial",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "quote": "Zendesk supports using OAuth access tokens to authenticate API requests."
+    },
+    "access": {
+      "url": "https://developer.zendesk.com/documentation/api-basics/",
+      "quote": "You can try out the Zendesk platform with a free, 14-day trial account."
+    },
+    "api_type": {
+      "url": "https://developer.zendesk.com",
+      "quote": "Zendesk's APIs are organized around REST principles."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Zendesk&limit=50",
+      "quote": "Server com.swifteq/zendesk-mcp-server: Connect Claude, ChatGPT or any AI assistant to Zendesk tickets, CSAT, macros and Help Center."
+    }
+  },
+  "one_liner": "Zendesk is a customer service platform offering tools for ticketing, messaging, knowledge base, and voice.",
+  "blocker_note": "REST API access is available via trial accounts with OAuth and token authentication, and community-built MCP servers exist.",
+  "id": "11",
+  "app": "Zendesk",
+  "hint": "zendesk.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "zendesk",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Zendesk&limit=50",
+    "https://api.github.com/search/repositories?q=Zendesk%20mcp%20server&sort=stars&per_page=8",
+    "https://developer.zendesk.com",
+    "https://developer.zendesk.com/documentation/api-basics/",
+    "https://developers.zendesk.com/docs/mcp",
+    "https://zendesk.com",
+    "https://developers.zendesk.com",
+    "https://developer.zendesk.com/documentation/authentication/",
+    "https://developer.zendesk.com/api-reference/",
+    "https://developer.zendesk.com/api-reference/introduction/plan/",
+    "https://developers.zendesk.com/in/pricing/"
+  ],
+  "recovered_pages": [
+    "https://developers.zendesk.com/docs/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:29:50+00:00"
+}

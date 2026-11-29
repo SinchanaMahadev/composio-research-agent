@@ -1,0 +1,69 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/access-tokens",
+      "quote": "System user access tokens (“system tokens”) represent you, your business, organization, or people within your business or organization."
+    },
+    "access": {
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/access-tokens",
+      "quote": "To generate a system token, access the Business settings ⁠ panel and then click System Users"
+    },
+    "api_type": {
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "quote": "url = \"https://graph.facebook.com/<API_VERSION>/<WHATSAPP_BUSINESS_PHONE_NUMBER_ID>/messages\""
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=WhatsApp%20Business%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository wassengerhq/whatsapp-mcp (owner wassengerhq, account type Organization, 6 stars): WhatsApp MCP server for the official WhatsApp Business API"
+    }
+  },
+  "one_liner": "WhatsApp Business Platform provides enterprise-grade APIs for messaging and calling.",
+  "blocker_note": "Requires system user access tokens and asset permissions configured through Business settings.",
+  "id": "28",
+  "app": "WhatsApp Business",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "whatsapp",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://developers.facebook.com/docs/whatsapp",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/access-tokens",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=WhatsApp%20Business&limit=50",
+    "https://api.github.com/search/repositories?q=WhatsApp%20Business%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/direct-send/api-reference",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/authentication-international-rates",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/direct-send/send-utility-and-authentication-messages",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/calling/reference",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+    "https://developers.facebook.com/documentation/business-messaging/whatsapp/groups/reference"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:34:02+00:00"
+}

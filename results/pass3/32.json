@@ -1,0 +1,69 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.facebook.com/docs/facebook-login/access-tokens",
+      "quote": "System User access tokens let your app perform programmatic, automated actions on Ad objects or Pages without requiring input from an app user or re-authentication."
+    },
+    "access": {
+      "url": "https://developers.facebook.com/docs/development/create-an-app",
+      "quote": "To create an app with Meta, you must first register as a developer and be logged into your developer account."
+    },
+    "api_type": {
+      "url": "https://github.com/facebook/facebook-php-business-sdk",
+      "quote": "The Api object is now available through singleton $ api = Api :: instance (); Once instantiated, the Api object will allow you to start making requests to the Graph API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Meta%20Ads%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository pipeboard-co/meta-ads-mcp (owner pipeboard-co, account type Organization, 1390 stars)"
+    }
+  },
+  "one_liner": "Meta Ads Marketing API lets developers manage ad campaigns, ad sets, creatives, and insights programmatically.",
+  "blocker_note": "Building an AI agent is possible using open-source community MCP servers or direct API calls with Meta Developer credentials, but production usage by people without an app role requires App Review.",
+  "id": "32",
+  "app": "Meta Ads",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "metaads",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.facebook.com/docs/marketing-apis",
+    "https://developers.facebook.com/docs/facebook-login/access-tokens",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Meta%20Ads&limit=50",
+    "https://api.github.com/search/repositories?q=Meta%20Ads%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/facebook/facebook-php-business-sdk",
+    "https://developers.facebook.com/docs/marketing-apis/get-started",
+    "https://developers.facebook.com/docs/marketing-api/reference",
+    "https://developers.facebook.com/docs/development/create-an-app",
+    "https://developers.facebook.com/docs/marketing-apis/overview",
+    "https://developers.facebook.com/docs/apps/review",
+    "https://developers.facebook.com/docs/marketing-apis/reference"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:34:46+00:00"
+}

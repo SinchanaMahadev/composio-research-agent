@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+      "quote": "Auth: OAuth 2.0 or an API token."
+    },
+    "access": {
+      "url": "https://usepylon.com/integrations/mcp",
+      "quote": "The pricing Features by tier table lists the Pylon MCP server on Professional, Advanced, and Enterprise."
+    },
+    "api_type": {
+      "url": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+      "quote": "API reference Documentation on available endpoints."
+    },
+    "mcp": {
+      "url": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+      "quote": "The Pylon MCP Server exposes Pylon data to AI tools that support the Model Context Protocol"
+    }
+  },
+  "one_liner": "Pylon is an agentic B2B support platform that lets humans and AI agents collaborate on customer work across multiple channels.",
+  "blocker_note": "none",
+  "id": "15",
+  "app": "Pylon",
+  "hint": "usepylon.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "pylon_mcp",
+    "auth_schemes": [
+      "DCR_OAUTH"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Pylon&limit=50",
+    "https://api.github.com/search/repositories?q=Pylon%20mcp%20server&sort=stars&per_page=8",
+    "https://usepylon.com/integrations/mcp",
+    "https://usepylon.com",
+    "https://docs.usepylon.com",
+    "https://docs.usepylon.com/pylon-docs/knowledge-base/custom-authentication",
+    "https://docs.usepylon.com/pylon-docs/getting-started/publish-your-docs",
+    "https://docs.usepylon.com/pylon-docs/customer-portal/custom-authentication",
+    "https://github.com/pylonapi/pylon-mcp",
+    "https://docs.usepylon.com/pylon-docs/developer/api/api-reference",
+    "https://docs.usepylon.com/pylon-docs/getting-started/setup"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "api"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:30:34+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "auth_methods": [
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "moderate",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://gumroad.com/muse",
+      "quote": "The hosted MCP server supports OAuth with PKCE."
+    },
+    "access": {
+      "url": "https://gumroad.com/mcp",
+      "quote": "You’ll need a Gumroad account and an assistant that supports MCP."
+    },
+    "api_type": {
+      "url": "https://gumroad.com/.well-known/mcp.json",
+      "quote": "api\":\"https://gumroad.com/api"
+    },
+    "mcp": {
+      "url": "https://gumroad.com/mcp",
+      "quote": "Gumroad MCP Connect your Gumroad store to the AI assistant you already use."
+    }
+  },
+  "one_liner": "Gumroad provides an API to access products, sales, subscribers, licenses, and other creator data.",
+  "blocker_note": "none",
+  "id": "48",
+  "app": "Gumroad",
+  "hint": "gumroad.com/api",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "gumroad",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gumroad&limit=50",
+    "https://api.github.com/search/repositories?q=Gumroad%20mcp%20server&sort=stars&per_page=8",
+    "https://gumroad.com/mcp",
+    "https://gumroad.com/claude",
+    "https://gumroad.com/muse",
+    "https://gumroad.com/.well-known/mcp.json",
+    "https://github.com/topics/gumroad-api",
+    "https://github.com/search?q=gumroad+mcp",
+    "https://github.com/modelcontextprotocol/servers"
+  ],
+  "recovered_pages": [
+    "https://gumroad.com/mcp",
+    "https://gumroad.com/claude",
+    "https://gumroad.com/muse",
+    "https://gumroad.com/.well-known/mcp.json"
+  ],
+  "recovery_reasons": [
+    "auth",
+    "access",
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "access",
+    "api_breadth",
+    "mcp",
+    "verdict",
+    "blocker"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:39:05+00:00"
+}

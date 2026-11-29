@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "none"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library"
+  ],
+  "api_breadth": "narrow",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/sherlock-project/sherlock",
+      "quote": "To search for only one user: sherlock user123 To search for more than one user: sherlock user1 user2 user3"
+    },
+    "access": {
+      "url": "https://github.com/sherlock-project/sherlock",
+      "quote": "pipx install sherlock-project pip or uv may be used in place of pipx docker run -it --rm sherlock/sherlock dnf install sherlock-project"
+    },
+    "api_type": {
+      "url": "https://github.com/sherlock-project/sherlock",
+      "quote": "$ sherlock --help usage: sherlock [-h] [--version] [--verbose] [--folderoutput FOLDEROUTPUT]"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Sherlock%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository Burnsedia/sherlock-mcp (owner Burnsedia, account type User, 8 stars): Sherlock MCP Server: Find truth and counter propaganda through ethical OSINT."
+    }
+  },
+  "one_liner": "Hunt down social media accounts by username across social networks.",
+  "blocker_note": "Sherlock is an open-source CLI and Python library tool with no native web API or official MCP server, but community-created MCP servers exist.",
+  "id": "58",
+  "app": "Sherlock",
+  "hint": "github.com/sherlock-project/sherlock",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://github.com/sherlock-project/sherlock",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Sherlock&limit=50",
+    "https://api.github.com/search/repositories?q=Sherlock%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/mcp",
+    "https://github.com/mcp/microsoft/markitdown",
+    "https://github.com/mcp/netdata/mcp-server",
+    "https://github.com/sherlock-project/sherlock/blob/master/LICENSE",
+    "https://github.com/sherlock-project/sherlock#installation",
+    "https://github.com/sherlock-project/sherlock/tree/master/sherlock_project",
+    "https://github.com/sherlock-project/sherlock/issues"
+  ],
+  "recovered_pages": [
+    "https://github.com/mcp",
+    "https://github.com/mcp/microsoft/markitdown",
+    "https://github.com/mcp/netdata/mcp-server"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:41:39+00:00"
+}

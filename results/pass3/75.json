@@ -1,0 +1,65 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.asana.com/docs/authentication",
+      "quote": "Asana’s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that’s best for your app."
+    },
+    "access": {
+      "url": "https://developers.asana.com/docs/quick-start",
+      "quote": "The quickest method to do so is by using a personal access token (PAT), which you can think of as your unique password for accessing the API."
+    },
+    "api_type": {
+      "url": "https://developers.asana.com/docs/quick-start",
+      "quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features"
+    },
+    "mcp": {
+      "url": "https://developers.asana.com/docs/mcp-server",
+      "quote": "Asana offers a Model Context Protocol (MCP) server, accessible via app integration, which allows AI assistants and other applications to access the Asana Work Graph"
+    }
+  },
+  "one_liner": "Asana is a work management platform with a developer API for integrating tools, automating actions, and managing tasks and workflows.",
+  "blocker_note": "none",
+  "id": "75",
+  "app": "Asana",
+  "hint": "developers.asana.com",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "asana",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.asana.com/docs/authentication",
+    "https://developers.asana.com/docs/quick-start",
+    "https://developers.asana.com/docs/mcp-server",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Asana&limit=50",
+    "https://api.github.com/search/repositories?q=Asana%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.asana.com",
+    "https://developers.asana.com/reference",
+    "https://developers.asana.com/docs/rate-limits",
+    "https://developers.asana.com/docs/personal-access-token",
+    "https://asana.com/developers",
+    "https://developers.asana.com/docs/oauth",
+    "https://forum.asana.com/c/forum-en/api/24"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:46:25+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "api_key"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.systeme.io",
+      "quote": "To authenticate with the Systeme.io Public API, your only option right now is to attach your API key to the X-API-Key header of each request."
+    },
+    "access": {
+      "url": "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+      "quote": "Scroll down to the Public API keys section and click Create (3)."
+    },
+    "api_type": {
+      "url": "https://developer.systeme.io",
+      "quote": "Adhering to RESTful conventions, our API ensures an intuitive and consistent interaction pattern for all users."
+    },
+    "mcp": {
+      "url": "https://systeme.io/mcp",
+      "quote": "systeme.io includes a built-in MCP server that lets you connect AI tools like ChatGPT or Claude directly to your account"
+    }
+  },
+  "one_liner": "Systeme.io is an all-in-one marketing platform that combines sales funnels, email marketing, online courses, and automation.",
+  "blocker_note": "Public REST API, API keys, and an official built-in MCP server are available across all plans.",
+  "id": "37",
+  "app": "systeme.io",
+  "hint": "systeme.io (funnel builder)",
+  "category": "Marketing, Ads, Email and Social",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.systeme.io",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=systeme.io&limit=50",
+    "https://api.github.com/search/repositories?q=systeme.io%20mcp%20server&sort=stars&per_page=8",
+    "https://systeme.io/mcp",
+    "https://systeme.io",
+    "https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_get_collection",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_post",
+    "https://help.systeme.io/category/11216-model-context-protocol-mcp",
+    "https://developer.systeme.io/reference",
+    "https://developer.systeme.io/reference/api_paymentprice-plans_id_get",
+    "https://developer.systeme.io/reference/api_automationrules_get_collection"
+  ],
+  "recovered_pages": [
+    "https://systeme.io/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "auth_methods",
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:35:58+00:00"
+}

@@ -1,0 +1,69 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "quote": "you will need to provide the Responses API with an API token that has the scopes"
+    },
+    "access": {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "quote": "Some features may require a paid Cloudflare Workers plan."
+    },
+    "api_type": {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "quote": "Get analytics data using Cloudflare's GraphQL API"
+    },
+    "mcp": {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "quote": "Repository cloudflare/mcp-server-cloudflare (owner cloudflare, account type Organization, 4499 stars): Product specific Cloudflare MCP servers."
+    }
+  },
+  "one_liner": "Cloudflare API allows developers and AI agents to programmatically manage account settings, security, performance, and developer products.",
+  "blocker_note": "none",
+  "id": "64",
+  "app": "Cloudflare",
+  "hint": "developers.cloudflare.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "cloudflare",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "mcp: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Cloudflare&limit=50",
+    "https://api.github.com/search/repositories?q=Cloudflare%20mcp%20server&sort=stars&per_page=8",
+    "https://github.com/cloudflare/mcp-server-cloudflare",
+    "https://developers.cloudflare.com/api",
+    "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens",
+    "https://developers.cloudflare.com/api/resources/billing/subresources/rate_plans",
+    "https://developers.cloudflare.com/api/resources/zero_trust/subresources/access/subresources/ai_controls/subresources/mcp",
+    "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/list",
+    "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/get",
+    "https://developers.cloudflare.com/api/resources/billing/subresources/rate_plans/methods/get",
+    "https://developers.cloudflare.com/api/resources/zero_trust/subresources/access/subresources/ai_controls/subresources/mcp/subresources/portals",
+    "https://developers.cloudflare.com/api/resources/zones/subresources/plans"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:44:50+00:00"
+}

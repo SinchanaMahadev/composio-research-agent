@@ -1,0 +1,62 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "graphql"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.linear.app",
+      "quote": "Use OAuth 2.0 or personal API keys to authenticate your requests to the Linear API"
+    },
+    "access": {
+      "url": "https://linear.app/pricing",
+      "quote": "API and webhook access Included Included Included Included"
+    },
+    "api_type": {
+      "url": "https://developers.linear.app",
+      "quote": "Learn how to use the GraphQL API to query and mutate your data"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Linear&limit=50",
+      "quote": "Server app.linear/linear: MCP server for Linear project management and issue tracking"
+    }
+  },
+  "one_liner": "Linear is an issue tracking and project management tool that provides a GraphQL API for building apps and integrations.",
+  "blocker_note": "Free access, public GraphQL API, and official MCP support allow immediate integration.",
+  "id": "73",
+  "app": "Linear",
+  "hint": "developers.linear.app",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "linear",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.linear.app",
+    "https://linear.app/pricing",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Linear&limit=50",
+    "https://api.github.com/search/repositories?q=Linear%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.linear.app/developers/oauth-2-0-authentication"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "auth_methods",
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:46:11+00:00"
+}

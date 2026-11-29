@@ -1,0 +1,72 @@
+{
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://stripe.com/docs/api",
+      "quote": "The Stripe API uses API keys to authenticate requests."
+    },
+    "access": {
+      "url": "https://stripe.com/docs/api",
+      "quote": "You can use the Stripe API in sandboxes without affecting your live data or interacting with banking networks."
+    },
+    "api_type": {
+      "url": "https://stripe.com/docs/api",
+      "quote": "The Stripe API is organized around REST ."
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Stripe&limit=50",
+      "quote": "Server com.stripe/mcp: MCP server integrating with Stripe - tools for customers, products, payments, and more."
+    }
+  },
+  "one_liner": "Stripe provides a comprehensive financial infrastructure API for managing online payments, billing, subscriptions, and financial services.",
+  "blocker_note": "",
+  "id": "81",
+  "app": "Stripe",
+  "hint": "stripe.com/docs/api",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "stripe",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [
+    "auth_methods: Composio's existing toolkit uses OAuth2, which this answer lacks"
+  ],
+  "pages_read": [
+    "https://stripe.com/docs/api",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Stripe&limit=50",
+    "https://api.github.com/search/repositories?q=Stripe%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.stripe.com/api/authentication",
+    "https://docs.stripe.com/api/plans",
+    "https://docs.stripe.com/api/v2/core/account-tokens",
+    "https://docs.stripe.com/api/errors",
+    "https://docs.stripe.com/api/v2/core/person-tokens",
+    "https://docs.stripe.com/api",
+    "https://docs.stripe.com/api/expanding_objects",
+    "https://docs.stripe.com/api/three-d-secure/authentication",
+    "https://docs.stripe.com/api/idempotent_requests"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "auth_methods",
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:47:23+00:00"
+}

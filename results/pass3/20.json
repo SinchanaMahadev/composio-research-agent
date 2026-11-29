@@ -1,0 +1,64 @@
+{
+  "auth_methods": [
+    "basic"
+  ],
+  "access": "paid_plan",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "paid_plan",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Gladly API uses token-based Basic Authentication . API tokens are associated with designated Gladly users."
+    },
+    "access": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Gladly Administrators can set API permissions on an agent-by-agent basis."
+    },
+    "api_type": {
+      "url": "https://developer.gladly.com/rest/",
+      "quote": "Clients can access the REST API via HTTPS at your organization's Gladly domain"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Gladly&limit=50",
+      "quote": "Server dev.cotlet/gladly: Conversations, customer profiles, topics and tasks in Gladly, worked by your agent."
+    }
+  },
+  "one_liner": "Gladly is an agentic commerce platform and customer service solution that provides REST APIs and app platform integrations for managing customer profiles, conversations, and support workflows.",
+  "blocker_note": "API access requires a paid subscription plan and administrative configuration in Gladly.",
+  "id": "20",
+  "app": "Gladly",
+  "hint": "gladly.com",
+  "category": "Support and Helpdesk",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer.gladly.com/rest/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Gladly&limit=50",
+    "https://api.github.com/search/repositories?q=Gladly%20mcp%20server&sort=stars&per_page=8",
+    "https://gladly.com",
+    "https://developer.gladly.com",
+    "https://developer.gladly.com/chat/",
+    "https://developer.gladly.com/ios-sdk/",
+    "https://developer.gladly.com/android-sdk/",
+    "https://gladly.com/pricing/",
+    "https://help.gladly.com/developer-tutorials/docs",
+    "https://help.gladly.com/developer-tutorials/docs/app-platform-overview",
+    "https://gladly.com/partners/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:31:35+00:00"
+}

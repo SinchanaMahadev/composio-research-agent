@@ -1,0 +1,67 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "admin_approval",
+  "api_type": [
+    "graphql",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_with_caveats",
+  "blocker": "admin_or_app_review",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications",
+      "quote": "Rotate your Application's LWA Credentials LWA Credentials FAQ View your Application Information and Credentials"
+    },
+    "access": {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications",
+      "quote": "Step 2: Create a Solution Provider Portal Account Step 3: Create a Developer Profile"
+    },
+    "api_type": {
+      "url": "https://developer-docs.amazon.com/sp-api",
+      "quote": "Learn how to get started and build applications with Amazon's REST-based SP-API."
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Amazon%20Selling%20Partner%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository bhavykhatri/amazon-seller-mcp (owner bhavykhatri, account type User, 5 stars): MCP server for the Amazon Selling Partner API (SP-API): listings, orders, reports, feeds, pricing. Works with any marketplace/region.."
+    }
+  },
+  "one_liner": "Amazon Selling Partner API provides REST-based integration for selling partners to manage listings, orders, fulfillment, and reports.",
+  "blocker_note": "Requires creating a Solution Provider Portal account, developer profile, and registration steps before calling the API.",
+  "id": "49",
+  "app": "Amazon Selling Partner",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developer-docs.amazon.com/sp-api",
+    "https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Amazon%20Selling%20Partner&limit=50",
+    "https://api.github.com/search/repositories?q=Amazon%20Selling%20Partner%20mcp%20server&sort=stars&per_page=8",
+    "https://developer-docs.amazon.com/docs/mcp",
+    "https://developers.amazon.com/mcp",
+    "https://developer-docs.amazon.com/sp-api/docs/aplus-api-rate-limits",
+    "https://developer-docs.amazon.com/sp-api/docs/reauthorize-applications",
+    "https://developer-docs.amazon.com/sp-api/docs/action-plans-api-overview",
+    "https://developer-docs.amazon.com/sp-api/docs/reactivate-authorizations",
+    "https://developer-docs.amazon.com/sp-api/docs",
+    "https://developer-docs.amazon.com/sp-api/docs/catalog-items-api-rate-limits"
+  ],
+  "recovered_pages": [
+    "https://developer-docs.amazon.com/docs/mcp",
+    "https://developers.amazon.com/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:39:26+00:00"
+}

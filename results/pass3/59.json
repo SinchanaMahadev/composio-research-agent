@@ -1,0 +1,66 @@
+{
+  "auth_methods": [
+    "api_key"
+  ],
+  "access": "partner_gated",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "needs_outreach",
+  "blocker": "partnership",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.waterfall.io/v1/authentication",
+      "quote": "Authenticate data and account API requests with your Waterfall API key in the x-api-key header."
+    },
+    "access": {
+      "url": "https://docs.waterfall.io/v1/authentication",
+      "quote": "Contact the team for API access and pricing."
+    },
+    "api_type": {
+      "url": "https://waterfall.io",
+      "quote": "curl --location 'https://api.waterfall.io/v1/prospector'"
+    },
+    "mcp": {
+      "url": "https://docs.waterfall.io/mcp",
+      "quote": "{\"server\": {\"name\": \"Waterfall.io API Documentation\", \"version\": \"1.0.0\", \"transport\": \"http\"}"
+    }
+  },
+  "one_liner": "Waterfall.io aggregates multiple data vendors to provide a GTM API for prospecting, contact/company enrichment, email verification, and job change tracking.",
+  "blocker_note": "API access requires contacting the team for pricing and enablement.",
+  "id": "59",
+  "app": "Waterfall.io",
+  "hint": "waterfall.io (contact/company intel)",
+  "category": "Data, SEO and Scraping",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [],
+  "pages_read": [
+    "https://waterfall.io",
+    "https://docs.waterfall.io/v1/authentication",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Waterfall.io&limit=50",
+    "https://api.github.com/search/repositories?q=Waterfall.io%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.waterfall.io/mcp",
+    "https://docs.waterfall.io",
+    "https://docs.waterfall.io/v1/quickstart",
+    "https://docs.waterfall.io/v1/api-keys-overview",
+    "https://docs.waterfall.io/v1/api-keys-list",
+    "https://docs.waterfall.io/v1/rate-limit",
+    "https://docs.waterfall.io/v1/introduction",
+    "https://docs.waterfall.io/v1/api-keys-create"
+  ],
+  "recovered_pages": [
+    "https://docs.waterfall.io/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "mcp"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:43:45+00:00"
+}

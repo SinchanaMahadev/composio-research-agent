@@ -1,0 +1,70 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "cli_or_library",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+      "quote": "HubSpot supports OAuth 2.0."
+    },
+    "access": {
+      "url": "https://developers.hubspot.com",
+      "quote": "Create developer account with a HubSpot Developer account"
+    },
+    "api_type": {
+      "url": "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+      "quote": "Service keys provide a way to query HubSpot’s REST APIs directly without having to use the CLI"
+    },
+    "mcp": {
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "quote": "HubSpot offers two distinct MCP (Model Context Protocol) servers"
+    }
+  },
+  "one_liner": "HubSpot is an AI-powered customer platform offering CRM, marketing, sales, and service tools with official Model Context Protocol (MCP) servers.",
+  "blocker_note": "HubSpot provides free developer account creation, extensive REST APIs, and official Model Context Protocol (MCP) servers.",
+  "id": "2",
+  "app": "HubSpot",
+  "hint": "hubspot.com",
+  "category": "CRM and Sales",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "hubspot",
+    "auth_schemes": [
+      "OAUTH2",
+      "API_KEY"
+    ]
+  },
+  "problems": [
+    "auth_methods: quote not found on cited page"
+  ],
+  "pages_read": [
+    "https://developers.hubspot.com",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=HubSpot&limit=50",
+    "https://api.github.com/search/repositories?q=HubSpot%20mcp%20server&sort=stars&per_page=8",
+    "https://knowledge.hubspot.com/integrations/how-do-i-get-my-hubspot-api-key",
+    "https://hubspot.com",
+    "https://www.hubspot.com/products/marketing",
+    "https://developers.hubspot.com/ai-tools/mcp",
+    "https://www.hubspot.com/products/sales",
+    "https://www.hubspot.com/products/service",
+    "https://github.com/HubSpot/mcp-server",
+    "https://developer.hubspot.com",
+    "https://developers.hubspot.com/developer-content-sign-up"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:27:47+00:00"
+}

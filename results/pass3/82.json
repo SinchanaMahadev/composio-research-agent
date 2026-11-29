@@ -1,0 +1,68 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://plaid.com/docs/api/",
+      "quote": "Almost all Plaid API endpoints require a client_id and secret ."
+    },
+    "access": {
+      "url": "https://plaid.com/docs/quickstart/",
+      "quote": "You'll need API keys, which you can receive by signing up in the Dashboard ."
+    },
+    "api_type": {
+      "url": "https://plaid.com/docs/api/",
+      "quote": "The Plaid API is JSON over HTTP. Requests are POST requests, and responses are JSON"
+    },
+    "mcp": {
+      "url": "https://github.com/plaid/ai-coding-toolkit",
+      "quote": "Build your Plaid integration in record time with a development toolkit for your AI coding tools, including prompts, sandbox data, and an MCP server."
+    }
+  },
+  "one_liner": "Plaid offers financial data APIs connecting bank accounts for verification, transfers, and insights.",
+  "blocker_note": "none",
+  "id": "82",
+  "app": "Plaid",
+  "hint": "plaid.com/docs",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "plaid",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://plaid.com/docs/quickstart/",
+    "https://plaid.com/docs/resources/mcp/",
+    "https://plaid.com/docs/api/",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Plaid&limit=50",
+    "https://api.github.com/search/repositories?q=Plaid%20mcp%20server&sort=stars&per_page=8",
+    "https://plaid.com/docs",
+    "https://plaid.com/docs/auth/",
+    "https://plaid.com/core-exchange/docs/authentication/",
+    "https://github.com/plaid/ai-coding-toolkit",
+    "https://plaid.com/docs/quickstart/glossary/",
+    "https://plaid.com/core-exchange/docs/data-partner-mcp/",
+    "https://plaid.com/docs/liabilities/"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:47:42+00:00"
+}

@@ -1,0 +1,68 @@
+{
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "official",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+      "quote": "Then, depending on your development needs, authenticate requests by using an API key or OAuth access token."
+    },
+    "access": {
+      "url": "https://developers.squarespace.com/changes/self-service-oauth-credential-management",
+      "quote": "Instant Credential Generation: Generate OAuth client IDs and secrets immediately for development and testing."
+    },
+    "api_type": {
+      "url": "https://developers.squarespace.com",
+      "quote": "Commerce APIs Read and write orders, products, inventory, and transactions. REST endpoints, webhooks for order events"
+    },
+    "mcp": {
+      "url": "https://developers.squarespace.com/mcp/overview",
+      "quote": "The Squarespace MCP server connects AI assistants to Squarespace. It's built on the Model Context Protocol"
+    }
+  },
+  "one_liner": "Squarespace provides Commerce and Reseller APIs as well as an MCP server to build external applications and integrate with AI assistants.",
+  "blocker_note": "none",
+  "id": "46",
+  "app": "Squarespace",
+  "hint": "developers.squarespace.com",
+  "category": "Ecommerce",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "squarespace",
+    "auth_schemes": [
+      "API_KEY",
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://developers.squarespace.com",
+    "https://developers.squarespace.com/changes/self-service-oauth-credential-management",
+    "https://developers.squarespace.com/mcp/overview",
+    "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Squarespace&limit=50",
+    "https://api.github.com/search/repositories?q=Squarespace%20mcp%20server&sort=stars&per_page=8",
+    "https://developers.squarespace.com/quick-start",
+    "https://developers.squarespace.com/commerce-apis",
+    "https://developers.squarespace.com/reseller/products-and-pricing",
+    "https://developers.squarespace.com/mcp/connect-a-client",
+    "https://developers.squarespace.com/reseller",
+    "https://developers.squarespace.com/commerce-apis/oauth"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [],
+  "changed": [
+    "auth_methods"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:38:36+00:00"
+}

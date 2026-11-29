@@ -8,8 +8,9 @@
   without a search engine (vendor docs site, sitemap, Gemini-suggested pages that must load, MCP Registry,
   GitHub search) and to keep Composio for its toolkit catalogue as a cross-check.
 - **Model and quota.** Passes 1 and 2 used gemini-3.5-flash-lite. The free daily quotas of the stronger models
-  ran out after 13 and 24 apps of pass 3, so those partial pass 3 runs were set aside and pass 3 is re-run on
-  gemini-3.5-flash-lite after the daily quota reset. Each row records its model.
+  (gemini-3.5-flash, gemini-2.5-flash) ran out after 13 and 24 apps of pass 3, and one attempt died when the PC
+  slept. Those partial runs were set aside and pass 3 was re-run for all 100 apps on gemini-3.5-flash-lite after
+  the daily quota reset, so every pass uses one model throughout. Each row records its model.
 - **Composio toolkit matching.** The first version matched names exactly and missed toolkits such as `monday`,
   `mongodb` and `zoho`. I widened the match (filler words like ".com", "Atlas", "CRM") and recomputed the column.
 
@@ -30,9 +31,11 @@
   `human_check.csv`. All five scored fields were filled for every app.
 
 ## Where the agent was wrong or was defeated
-- Apps whose docs could not be read (login walls, JavaScript-only pages, blocked requests or a vague hint)
-  stay mostly "unknown" and are flagged on the page: Gorgias, Zoho Cliq, Ecwid, Gumroad, fanbasis, Binance,
-  Paygent Connect (the hint names no website; the search found a different company), QuickBooks, Ramp, PitchBook.
-- Access is the hardest field: the agent often called Meta APIs self-serve although real use needs app review,
-  and confused free trials with free plans (Front, DataForSEO).
+- After pass 2, 10 apps were mostly "unknown" because their docs could not be read (login walls, JavaScript-only
+  pages, blocked requests). Pass 3's wider search recovered 6 of them. Still mostly unknown and flagged on the page:
+  fanbasis, Binance, Ramp and Paygent Connect (the hint names no website; the search found a different company).
+- Auth labels are the weakest field even after pass 3 (6/20 on the sample): vendors call the same credential a
+  "key" in one place and a "token" in another, and pass 3's stricter rules fixed some apps but broke others.
+- Access was hard for Meta's APIs (self-serve sign-up, but app review before real use) and for free trials vs free
+  plans (Front, DataForSEO).
 - Rows with open automatic flags should be read by a human before anyone builds on them.

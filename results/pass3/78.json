@@ -1,0 +1,61 @@
+{
+  "auth_methods": [
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://coda.io/developers",
+      "quote": "headers = { 'Authorization' : 'Bearer <your API token>' }"
+    },
+    "access": {
+      "url": "https://coda.io/developers",
+      "quote": "We make the Superhuman Docs API available to all of our users free of charge, in both free and paid workspaces."
+    },
+    "api_type": {
+      "url": "https://coda.io/developers",
+      "quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs"
+    },
+    "mcp": {
+      "url": "https://api.github.com/search/repositories?q=Coda%20mcp%20server&sort=stars&per_page=8",
+      "quote": "Repository orellazri/coda-mcp (owner orellazri, account type User, 62 stars): MCP Server for Coda."
+    }
+  },
+  "one_liner": "Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs.",
+  "blocker_note": "none",
+  "id": "78",
+  "app": "Coda",
+  "hint": "coda.io/developers",
+  "category": "Productivity and Project Management",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "coda",
+    "auth_schemes": [
+      "API_KEY"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://coda.io/developers",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Coda&limit=50",
+    "https://api.github.com/search/repositories?q=Coda%20mcp%20server&sort=stars&per_page=8",
+    "https://coda.io/apis/v1/openapi.yaml",
+    "https://coda.io/apis/v1/openapi.json",
+    "https://github.com/codacy/codacy-mcp-server",
+    "https://coda.io/developers/apis/v1"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:46:53+00:00"
+}

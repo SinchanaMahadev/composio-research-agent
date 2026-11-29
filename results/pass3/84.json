@@ -1,0 +1,60 @@
+{
+  "auth_methods": [
+    "unknown"
+  ],
+  "access": "unknown",
+  "api_type": [
+    "unknown"
+  ],
+  "api_breadth": "unknown",
+  "mcp": "none_found",
+  "verdict": "unknown",
+  "blocker": "unknown",
+  "evidence": {
+    "auth_methods": {
+      "url": "",
+      "quote": ""
+    },
+    "access": {
+      "url": "",
+      "quote": ""
+    },
+    "api_type": {
+      "url": "",
+      "quote": ""
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Paygent%20Connect&limit=50",
+      "quote": "Official MCP Registry search for Paygent Connect: 0 matching servers."
+    }
+  },
+  "one_liner": "Paygent Connect API information is not provided in the given pages.",
+  "blocker_note": "unknown",
+  "id": "84",
+  "app": "Paygent Connect",
+  "hint": "paygent (NMI-powered)",
+  "category": "Finance and Fintech",
+  "composio_toolkit": {
+    "status": "none_found"
+  },
+  "problems": [
+    "auth_methods: no answer found",
+    "access: no answer found",
+    "api_type: no answer found",
+    "mcp: absence needs a human check"
+  ],
+  "pages_read": [
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Paygent%20Connect&limit=50",
+    "https://api.github.com/search/repositories?q=Paygent%20Connect%20mcp%20server&sort=stars&per_page=8"
+  ],
+  "recovered_pages": [],
+  "recovery_reasons": [
+    "auth",
+    "access",
+    "api",
+    "mcp"
+  ],
+  "changed": [],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:48:09+00:00"
+}

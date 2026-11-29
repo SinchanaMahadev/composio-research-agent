@@ -1,0 +1,72 @@
+{
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "access": "self_serve_free",
+  "api_type": [
+    "other",
+    "rest"
+  ],
+  "api_breadth": "broad",
+  "mcp": "community",
+  "verdict": "buildable_now",
+  "blocker": "none",
+  "evidence": {
+    "auth_methods": {
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "quote": "Two Ways to Authenticate Bot Token When you create a bot user in the Developer Portal, Discord generates a bot token ."
+    },
+    "access": {
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "quote": "First, you’ll need to create an app in the developer portal if you don’t have one already:"
+    },
+    "api_type": {
+      "url": "https://docs.discord.com/developers/quick-start/overview-of-apps",
+      "quote": "The HTTP API is a REST API that lets you interact and modify core Discord resources like channels"
+    },
+    "mcp": {
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?search=Discord&limit=50",
+      "quote": "Server ai.smithery/Danushkumar-V-mcp-discord: An MCP server that integrates with Discord to provide AI-powered features."
+    }
+  },
+  "one_liner": "Discord is a group chat and social platform providing APIs, SDKs, and developer tools to build bots, embedded activities, and rich integrations.",
+  "blocker_note": "Discord offers free self-serve developer accounts, extensive documentation, and robust REST and WebSocket APIs for building bots and integrations.",
+  "id": "26",
+  "app": "Discord",
+  "hint": "discord.com",
+  "category": "Communications and Messaging",
+  "composio_toolkit": {
+    "status": "exists",
+    "slug": "discord",
+    "auth_schemes": [
+      "OAUTH2"
+    ]
+  },
+  "problems": [],
+  "pages_read": [
+    "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+    "https://docs.discord.com/developers/quick-start/overview-of-apps",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=Discord&limit=50",
+    "https://api.github.com/search/repositories?q=Discord%20mcp%20server&sort=stars&per_page=8",
+    "https://docs.discord.com/mcp",
+    "https://discord.com",
+    "https://docs.discord.com",
+    "https://docs.discord.com/developers/topics/oauth2",
+    "https://docs.discord.com/developers/discord-social-sdk/core-concepts/oauth2-scopes",
+    "https://docs.discord.com/developers",
+    "https://docs.discord.com/developers/topics/rate-limits",
+    "https://docs.discord.com/developers/quick-start/getting-started"
+  ],
+  "recovered_pages": [
+    "https://docs.discord.com/mcp"
+  ],
+  "recovery_reasons": [
+    "mcp"
+  ],
+  "changed": [
+    "api_type"
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-11-29T12:33:09+00:00"
+}
